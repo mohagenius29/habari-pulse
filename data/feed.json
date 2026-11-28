@@ -1,6 +1,118 @@
 {
- "updated": "2026-11-28T17:51:56.760264+00:00",
+ "updated": "2026-11-28T18:57:33.516891+00:00",
  "items": [
+  {
+   "id": "73f44d865de3",
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The code is part of Samsung’s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Re",
+   "text": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you’ve taken it. The code is part of Samsung’s Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nSamsung is testing a feature that changes the angle of photos you’ve already taken\nA new AI Recompose feature for One UI could let you reframe photos in 3D.\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nAnd:\nMove this slider to make background objects appear closer or farther away.\nThe Photo Assistant’s move and erase settings also say you can “change the angle and perspective of your photos.”\nAndroid Authority says that the feature works by using a separate Spatial Core app to turn the photo into a 3D rendering using a depth map. Users can then change the perspective in 3D before Photo Editor sends the image to the cloud, where generative AI would be used to fill in the missing parts of the image.",
+   "source": "The Verge AI",
+   "category": "AI",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+   "time": "2026-11-28T18:54:58+00:00",
+   "buzz": 1,
+   "ts": 1795892098,
+   "hot": false
+  },
+  {
+   "id": "521fdbda48a7",
+   "title": "From jeers to European dreams - how Farke transformed Leeds",
+   "summary": "From jeers to European dreams - how Farke transformed Leeds\n- Published\nThere is a song Leeds United supporters sing during games about passports and Daniel Farke.\nIt is about dreaming of a return to Europe and is usually heard when the German's side are winning.\nAt a rain-soaked Elland Road on Satu",
+   "text": "From jeers to European dreams - how Farke transformed Leeds\n- Published\nThere is a song Leeds United supporters sing during games about passports and Daniel Farke.\nIt is about dreaming of a return to Europe and is usually heard when the German's side are winning.\nAt a rain-soaked Elland Road on Saturday, fans belted it out time and time again as their side turned on the style to dispose of Coventry City 3-0 and climb to sixth in the Premier League, having sealed a third-straight top-flight win for the first time since 2021.\nTwo goals from Sean Longstaff - after Dominic Calvert-Lewin had opened the scoring - secured the points and maintained Leeds' winning momentum after back-to-back victories over Tottenham and Chelsea.\nThe Whites have not competed in Europe since 2002, but Farke has got supporters believing a return to continental action might not be far away.\n\"They deserve to dream, think big,\" Farke told BBC Sport about fans' European dreams. \"They should feel the joy.\"\nHowever, the Leeds boss insisted he would not be allowing his players to get carried away - despite their impressive form.\n\"We are in our second season after promotion, second season is normally tough. We will stay focused and concentrated,\" Farke added.\n'Phenomenal and relentless'\nLeeds' transformation over the past 12 months has been nothing short of remarkable.\nThey turned up at Manchester City on 29 November 2025 having lost five of their previous six league games, and lost again 3-2 at Etihad Stadium to remain stuck in the relegation zone.\nHowever, Farke changed the shape of the team at half-time - switching to a three-man central defence - and an improved second-half performance in Manchester bought the under-pressure manager some time.\nSince then Leeds have gone from strength to strength - and return to Etihad Stadium on Wednesday having picked up 56 points from the past 37 games.\n\"Leeds have been phenomenal - they are so aggressive and so difficult to beat,\" former Leeds keeper Kasper Schmeichel, who watched the Coventry game for BBC Sport, said.\n\"Daniel Farke's side just do the basics really well and have been relentless.\"\nSince Farke switched to that three-man central defence, Leeds have reached an FA Cup semi-final, won 13 Premier League games, drawn 17 and lost just seven.\nIn the closing stages against Coventry, Farke's name echoed around Elland Road.\n\"The early days of Farke were functional and he felt like someone who would get us out of the Championship and maybe no further,\" said Michael Normanton, from the Square Ball Leeds United fan podcast.\n\"But the way it has gone over the last 12 months, I think maybe now there's still a chance of us moving beyond that.\"\n'Leeds is the perfect place for me'\nAnother reason for Leeds' upturn in fortunes has been the form of Calvert-Lewin, who celebrated his new contract by heading the opener against Coventry - his sixth league goal of the season.\nIt was his 20th in 47 Premier League games since the former Everton forward joined Leeds on a free transfer in August 2025. No other English player has scored more in the past 15 months in the top flight.\nLeeds fans celebrated Calvert-Lewin's latest goal by chanting \"England's number nine\".\n\"I'm loving my football at the minute,\" Calvert-Lewin, who featured in England's 3-2 Nations League win over Spain in Madrid earlier this month, told BBC Final Score.\n\"The manager has been great with me. He gives me confidence and ownership when I go on the pitch. The people and the club and the culture, it's the perfect place for me and I love it.\"\nAsked about Leeds' chances of qualifying for Europe, Calvert-Lewin added: \"Who knows?\n\"I think the Premier League is the most competitive league in the world and you're only two or three match weeks away from being in a different position.\n\"You have to stay focused.\"\n'Far too early to talk about Europe'\nThese are exciting times for Leeds.\nOff the pitch a stadium expansion is taking place which will raise the capacity to 53,000.\nMeanwhile, Farke is said to be close to signing a new contract to add to the feel-good factor around the club.\nOn the pitch they have turned Elland Road into a fortress, with Leeds unbeaten in front of their own fans since 3 March.\nHowever, caution remains the key word inside the dressing room.\n\"It's still far too early for that,\" Longstaff told BBC Sport when asked about the chances of Leeds playing in Europe next season.\n\"Three wins in a row is massive, it brings confidence and hopefully the sky is the limit. Hopefully it's a springboard for us.\n\"We're finding where we are as a team and it does not get any tougher than for the next match [at Manchester City on Wednesday].\"\nThe difference this time is Leeds will make the midweek trip to Manchester City with confidence sky high - instead of trepidation.\nFollow Leeds United on BBC Sounds\nPre-match, post-match and topical Whites content\nSubscribe and listen for everything you love about Leeds",
+   "source": "BBC Football",
+   "category": "Football",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png",
+   "time": "2026-11-28T18:51:44+00:00",
+   "buzz": 1,
+   "ts": 1795891904,
+   "hot": false
+  },
+  {
+   "id": "e789aa2de034",
+   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "summary": "Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.\nAlbanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was sto",
+   "text": "Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.\nAlbanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José and not allowed to enter the country, and was transferred to a hotel before she travelled to Mexico on Saturday.\nThe UN human rights office said that Albanese had been stopped from entering the country on “national security grounds”. Costa Rica’s migration office said its decision had been made after she was the subject of an “alert” over alleged ties to terrorism.\nThe UN high commissioner for human rights, Volker Türk, said he was “deeply concerned” by the decision to deny Albanese entry. “This is difficult to reconcile with Costa Rica’s longstanding commitment to human rights,” he said.\nAlbanese shared a picture on X of her suitcase by an airport bench, where she was meant to stay the night. “Second night in the airport. Guarded by security at every step. Uncomfortable chairs. Noise. Bright light,” she posted.\nAlbanese, who acts as an independent expert appointed by the UN human rights council, has been outspoken on Israeli abuses in Gaza and the West Bank. She has drawn ire from Israel and its allies for being one of the first, most prominent officials to accuse Israel of committing genocide in Gaza – which Israel denies.\nThe US placed sanctions on Albanese and revoked her visa for her work on Palestine in the summer of 2025, cutting her off from the global financial system. The sanctions make daily life a struggle for Albanese, who has no access to western banks or credit cards.\nAlbanese called for an investigation into whether her denial of entry into Costa Rica was connected to the US sanctions, speaking remotely at the ceremony for the acceptance of her honorary doctorate.\nCosta Rica’s government, headed by the rightwing president Laura Fernández, is close to the Trump administration and has cooperated with it on security and immigration issues. The government has also intensified its ties with Israel.\nIsrael’s envoy to the UN, Danny Danon, praised Costa Rica for its decision, accusing Albanese of using her UN position to spread propaganda against Israel.\nAlbanese arrived at Mexico City’s international airport at about 10.30am local time (4.30pm GMT) on Saturday, where supporters with Palestinian flags offered her a bouquet of flowers and met her with a regional musical band.\nShe delivered Friday’s university keynote lecture remotely while being held for two nights at San José airport.\n“Goodbye, for now,” Albanese posted on social media early on Saturday with a photo of herself on a plane holding her passport. “I’ll be back, I promise, when Costa Rica is again free.”",
+   "source": "The Guardian",
+   "category": "World",
+   "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "image": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9178d41bd6c362b5b0b4f3568f6028d9",
+   "time": "2026-11-28T18:44:41+00:00",
+   "buzz": 1,
+   "ts": 1795891481,
+   "hot": false
+  },
+  {
+   "id": "fafd5c369087",
+   "title": "Harambee Stars midfielder clocks 90 in CAF Champions League defeat",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2ZTcVhqV0ZSWWc3cjdHUnZIOS1pV21OdThlVUNLa2pzXzdyZ3cyTEZyRHhHbzA1NEhzeV9PSDM1RDRPZU9iUUhYTEg1NEt5ZUFnWkRqQW9ZejBLR18yTzFQVUx5QTU5elR3SXotNnFqMWNGdV9hdWp5YUs1aGFpZ2g4UzdrNkJhb2x6UUt3VnAzMjN1RU50RjcySWJWRmE0dWFVd2N2ZGl6REdZdklPR0R4eF9VekRF?o",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2ZTcVhqV0ZSWWc3cjdHUnZIOS1pV21OdThlVUNLa2pzXzdyZ3cyTEZyRHhHbzA1NEhzeV9PSDM1RDRPZU9iUUhYTEg1NEt5ZUFnWkRqQW9ZejBLR18yTzFQVUx5QTU5elR3SXotNnFqMWNGdV9hdWp5YUs1aGFpZ2g4UzdrNkJhb2x6UUt3VnAzMjN1RU50RjcySWJWRmE0dWFVd2N2ZGl6REdZdklPR0R4eF9VekRF?oc=5\" target=\"_blank\">Harambee Stars midfielder clocks 90 in CAF Champions League defeat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mozzart Sport Kenya</font>",
+   "source": "Mozzart Sport Kenya",
+   "category": "Football",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2ZTcVhqV0ZSWWc3cjdHUnZIOS1pV21OdThlVUNLa2pzXzdyZ3cyTEZyRHhHbzA1NEhzeV9PSDM1RDRPZU9iUUhYTEg1NEt5ZUFnWkRqQW9ZejBLR18yTzFQVUx5QTU5elR3SXotNnFqMWNGdV9hdWp5YUs1aGFpZ2g4UzdrNkJhb2x6UUt3VnAzMjN1RU50RjcySWJWRmE0dWFVd2N2ZGl6REdZdklPR0R4eF9VekRF?oc=5",
+   "image": null,
+   "time": "2026-11-28T18:39:49+00:00",
+   "buzz": 1,
+   "ts": 1795891189,
+   "hot": false
+  },
+  {
+   "id": "6b0cc64c5692",
+   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+   "summary": "US civil rights group challenges ICE subpoenas as attack on speech\nThe ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.\nThe Trump administration is abusing the grand jury process in an effort to unmask social media users anonymously crit",
+   "text": "US civil rights group challenges ICE subpoenas as attack on speech\nThe ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.\nThe Trump administration is abusing the grand jury process in an effort to unmask social media users anonymously criticising its immigration enforcement tactics, civil rights lawyers have claimed.\nA federal class action filed on Friday, backed by the American Civil Liberties Union (ACLU), seeks a court order enjoining the Departments of Justice and Homeland Security from conducting a “bad-faith investigation” that violates the anonymous individuals’ First Amendment free speech rights.\nThe scope of the investigation remains a mystery, but the ACLU says government lawyers have issued dozens of grand jury subpoenas seeking to identify critics and provide their personal information to US Immigration and Customs Enforcement (ICE) investigators.\nACLU lawyers sued on behalf of four unnamed social media users, asking the district court in Washington to block subpoenas seeking account information for users of social media companies, including Meta, Bluesky and X, formerly known as Twitter. Chief Judge James Boasberg ordered the ACLU case’s unsealing on Wednesday.\nBoasberg scheduled a January 6 hearing for arguments on the ACLU’s request for a preliminary injunction against the government. The administration has until December 14 to respond in writing to the ACLU’s allegations.\nSpokespeople for DHS and US Attorney Jeanine Pirro’s office in Washington did not immediately respond to The Associated Press’s requests for comment. Pirro, Attorney General Todd Blanche and DHS Secretary Markwayne Mullin are named as defendants in the ACLU’s lawsuit.\nACLU lawyers say Pirro’s office has used the term “Investigation 18” to describe efforts to identify and obtain the personal information.\n“The investigation,” the ACLU says, “is a bad-faith fishing expedition initiated to gather intrusive intelligence and facilitate retaliation against dissenters.”\nThe ACLU says its lawsuit in Washington is the “first systemic civil challenge, and the first case that will be litigated in public view, to the Trump administration’s abuse of grand jury unmasking subpoenas.”\n“The government is weaponizing the grand jury process to retaliate against people for expressing their political views online,” Laura Moraff, staff lawyer with the ACLU, said in a statement. “The First Amendment guarantees our right to criticize the government, including anonymously, and no one should fear being investigated for disagreeing with the president. This crackdown on dissent is antithetical to our nation’s core values.”\nThe ACLU argues that the subpoenas to social media platforms are part of a broader pattern of intimidation. DHS has sent hundreds of administrative subpoenas to tech companies in the past year to seek information about online ICE critics, the ACLU says.\nThe civil rights organisation says the Trump administration has shifted to using grand jury subpoenas — a more secretive process — after encountering pushback to the administrative subpoenas from users and tech companies.\nThe ACLU lawsuit’s plaintiffs include a Bluesky user who wrote about an ICE-related shooting in New York by posting: “Burn ICE to the ground. Burn DHS to the ground. Salt the earth.” Another plaintiff is a college student whose posts on X included an expletive directed at DHS, ICE and Trump.\n“Defendants’ rampant use of subpoenas to unmask critics of the federal government is occurring against the backdrop of repeated suggestions that Defendants are building a database of dissenters,” ACLU lawyers wrote.\nLaura Follansbee, staff lawyer with the ACLU of DC, claimed the use of grand jury subpoenas was “an alarming abuse of power”.\n“The use of subpoenas to punish social media users for their speech is chilling not only for our clients but for others who fear being targeted because of their political beliefs,” Follansbee said.",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1730892cd-1795888944.jpg?resize=1920%2C1289",
+   "time": "2026-11-28T18:27:22+00:00",
+   "buzz": 1,
+   "ts": 1795890442,
+   "hot": false
+  },
+  {
+   "id": "e15bbb437197",
+   "title": "Weaving Influence: How Jakarta Mixes Batik With Business in Kenya",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNGxOeEFYMlRqNzd3NEQ0LWNiXzgwZXdNZklYUThneVlpRG96aGJ2WlFURktkZ2k4Nk1OVVVvY2tYWEduNS1rVkFTOWtpN2h6d0MzNzhKbUI1TnpjS1hZbjJSalRGMThSWjFjUGgzVWdWa1hFdVJVeTg2eXNTekxMWGlKWW9CcDlSa2M1Y29LcG1OcDdHQ3g3a2ZFeThyZw?oc=5\" target=\"_blank\">Weaving Influ",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNGxOeEFYMlRqNzd3NEQ0LWNiXzgwZXdNZklYUThneVlpRG96aGJ2WlFURktkZ2k4Nk1OVVVvY2tYWEduNS1rVkFTOWtpN2h6d0MzNzhKbUI1TnpjS1hZbjJSalRGMThSWjFjUGgzVWdWa1hFdVJVeTg2eXNTekxMWGlKWW9CcDlSa2M1Y29LcG1OcDdHQ3g3a2ZFeThyZw?oc=5\" target=\"_blank\">Weaving Influence: How Jakarta Mixes Batik With Business in Kenya</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kenyan Foreign Policy</font>",
+   "source": "Kenyan Foreign Policy",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGxOeEFYMlRqNzd3NEQ0LWNiXzgwZXdNZklYUThneVlpRG96aGJ2WlFURktkZ2k4Nk1OVVVvY2tYWEduNS1rVkFTOWtpN2h6d0MzNzhKbUI1TnpjS1hZbjJSalRGMThSWjFjUGgzVWdWa1hFdVJVeTg2eXNTekxMWGlKWW9CcDlSa2M1Y29LcG1OcDdHQ3g3a2ZFeThyZw?oc=5",
+   "image": null,
+   "time": "2026-11-28T18:25:07+00:00",
+   "buzz": 1,
+   "ts": 1795890307,
+   "hot": false
+  },
+  {
+   "id": "f25774a0b413",
+   "title": "Ukraine restricts reporting on impact of Russian strikes",
+   "summary": "To display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nVideo content Video\nUkraine restricts reporting on",
+   "text": "To display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nVideo content Video\nUkraine restricts reporting on impact of Russian strikes\nIssued on: Modified:\nShare\nUkraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments ahead of winter. \"The idea is to maximize the difficulty that the Russians will have in understanding how successful their hits have been,\" FRANCE 24's Ukraine correspondent Gulliver Cragg said, reporting live from Kyiv.",
+   "source": "France 24",
+   "category": "World",
+   "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+   "image": "https://s.france24.com/media/display/1800e8dc-eb57-11f1-a749-81bc2b1dcd65/w:1280/p:16x9/EN-20261128-180246-180738-CS.jpg",
+   "time": "2026-11-28T18:18:41+00:00",
+   "buzz": 1,
+   "ts": 1795889921,
+   "hot": false
+  },
+  {
+   "id": "4332f341f942",
+   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "summary": "Russia and Ukraine strike energy infrastructure, as attacks kill 10\nRussia-Ukraine attacks have become more regular, and hybrid, as the war closes in on its fifth anniversary.\nRussia and Ukraine have continued to trade attacks on each other’s energy infrastructure.\nRussian drones killed at least 10",
+   "text": "Russia and Ukraine strike energy infrastructure, as attacks kill 10\nRussia-Ukraine attacks have become more regular, and hybrid, as the war closes in on its fifth anniversary.\nRussia and Ukraine have continued to trade attacks on each other’s energy infrastructure.\nRussian drones killed at least 10 civilians across Ukraine, officials said, while Russia reported the downing of a near-record number of Ukrainian drones overnight.\nUkraine’s military struck a Russian oil refinery in the Rostov region and two other oil facilities in the Samara region and Bashkortostan, the Ukrainian Defence Ministry said on ‌‌‌‌Saturday.\nThe Novoshakhtinsk oil refinery was hit for the second time in the last five days. Ukrainian troops also hit LPDS Samara, a major crude oil transportation, storage and blending hub in the Samara region and LPDS Nurlino, a ‌‌‌‌key oil pipeline pumping station ‌‌‌‌in ‌‌‌‌Bashkortostan, the ministry said on Telegram.\nRussian forces struck a critical infrastructure facility in Kyiv, mayor Vitali Klitschko said on Saturday, according to the Interfax news agency.\nThat meant “there may be disruptions to electricity and water supplies in some parts of the city, Klitschko wrote on his Telegram channel.\nExplosions and drone attacks were heard in Kyiv during an air raid alert earlier on Saturday, Interfax reported.\nRussia’s Defence Ministry confirmed hitting a substation in Kyiv and a thermal power station ‌‌‌‌in the Kyiv region. A vessel carrying military cargo in ‌‌‌‌the Black Sea was also struck, added the ministry.\nIn Ukraine’s northern Chernihiv region, seven people were killed and seven wounded in a Russian attack on an enterprise in Nizhyn, said the State Emergency Service, while one woman was killed and four others wounded in Kyiv.\nIn Russian-occupied Ukraine, a nurse and a driver were killed and two others were wounded when a Ukrainian drone struck a hospital vehicle in the southern Zaporizhzhia region, according to the Kremlin-installed authorities. They said that the frontline hospital’s chief physician was among those hurt.\nZaporizhzhia is one of four Ukrainian regions that Moscow has formally annexed and tried to fully occupy. Ivan Fedorov, head of the Zaporizhzhia military administration, said on Saturday that more than 700 Russian drones were fired at the region over the past 24 hours, with one person killed and five injured. Russia’s Defence Ministry said it had attacked military-linked targets.\nRussia’s Defence Ministry said its forces shot down 1,246 Ukrainian drones overnight, one of the highest numbers reported since the start of the war. It did not say how many were launched or how many reached their targets.\nOver eight hours, 123 Ukrainian drones were shot down approaching Moscow, Mayor Sergei Sobyanin reported. He said 462 drones had approached the wider Moscow region since Friday evening and most had been eliminated.\nAttacks have become more regular and hybrid as the fifth anniversary of the invasion nears. US efforts to mediate an end to hostilities have failed to reach any accord, except for prisoner exchanges.",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440",
+   "time": "2026-11-28T18:06:10+00:00",
+   "buzz": 1,
+   "ts": 1795889170,
+   "hot": false
+  },
   {
    "id": "3e3d48672209",
    "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
@@ -338,6 +450,34 @@
    "hot": false
   },
   {
+   "id": "47c41af52d94",
+   "title": "Kilmarnock ease fears with thumping win at fellow strugglers St Mirren",
+   "summary": "St Mirren vs Kilmarnock; Scottish Premiership\nSt Mirren vs Kilmarnock. Scottish Premiership.\nThe Marbill Coaches StadiumAttendance6,482.\nSt Mirren 1\n- E Sule (42nd minute)\nKilmarnock 4\n- T John-Jules (25th minute, 61st minute)\n- J Hugill (63rd minute)\n- C McCarthy (68th minute)\nSt Mirren 1-4 Kilmarn",
+   "text": "St Mirren vs Kilmarnock; Scottish Premiership\nSt Mirren vs Kilmarnock. Scottish Premiership.\nThe Marbill Coaches StadiumAttendance6,482.\nSt Mirren 1\n- E Sule (42nd minute)\nKilmarnock 4\n- T John-Jules (25th minute, 61st minute)\n- J Hugill (63rd minute)\n- C McCarthy (68th minute)\nSt Mirren 1-4 Kilmarnock: Tyreece John-Jules scores twice as away side ease relegation fears with big win in Paisley\nReport as Kilmarnock earn emphatic win against fellow strugglers St Mirren; Tyreece John-Jules scores twice with Joe Hugill and Cathal McCarthy also on target for Kilmarnock; Eseosa Sule scored for the home side\nSaturday 28 November 2026 18:29, UK\nKilmarnock eased their relegation fears with a big 4-1 win over fellow strugglers St Mirren in Paisley.\nA double from Tyreece John-Jules and second-half goals from Joe Hugill and Cathal McCarthy secured a first victory for Neil McCann's side in six attempts.\nKilmarnock remain bottom of the Premiership but are now only two points behind St Mirren who had drawn level just before half-time through Eseosa Sule.\n- Teams | Stats\n- Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores\n- Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract\nSaints had the first chance but Killian Phillips' weak header failed to trouble Nico Mantl. Killie were next to threaten but Hugill's long-range effort was gathered by Jacob Chapman during an uneventful opening period.\nThe visitors, though, did move in front after 25 minutes. Phillips conceded a soft corner and, from Greg Kiltie's delivery, John-Jules was unmarked to head past Chapman.\nThe away team then nearly repeated the trick, with Robbie Deas' header from Kiltie's corner saved on the line.\nHugill had another chance to stretch Kilmarnock's lead but his effort was saved by Chapman.\nSt Mirren should have drawn level after 38 minutes. Ismeal Kabia's cutback picked out Phillips only for the Irishman to strike the crossbar. Samuel Ramos leapt to meet the bouncing ball but also headed against the frame of the goal.\nSaints did finally break through shortly before half-time. Ramos laid the ball off to Sule who finished well.\nThe home side began the second half on the attack with Phillips again heading into Mantl's arms.\nKillie threatened again with Kiltie's run and shot diverted wide by Phillips before Ryan Carr nodded George Stanger's header off the line.\nThe visitors, though, would not be denied and scored three times in just six minutes to make sure of the victory. The first went to John-Jules who applied a composed finish after the St Mirren defence had failed to deal with a ball into their box.\nBarely a minute later and Kilmarnock found themselves 3-1 ahead when Hugill sprinted clear before executing a precise lob over the goalkeeper.\nIt was all Kilmarnock now and a fourth goal made sure of the win. St Mirren again failed to deal with a corner, and after John-Jules sent a header against the crossbar, McCarthy was able to nod in from close range.\nWhat the managers said...\nKilmarnock boss Neil McCann:\n\"I'm really pleased for everybody. It has been a tough time. I've never shied away from that. I don't think we've got enough points that probably our players deserved at times but you need to stitch it together.\n\"I'm so happy for the guys because it's not easy playing under pressure. You've got to embrace it as a professional athlete because it's going to come.\n\"I've been steadfast, as we all have as a staff, that this sort of performance has been coming.\n\"We understand the nature of it and the gap that could have opened up between ourselves and St Mirren (to eight points). The reason why we're celebrating is because everybody worked so hard for that today.\"\nSt Mirren manager Craig McLeish:\n\"I feel their (the supporters) frustration and their anger.\n\"They're paying fans and they've got every right to vent that towards me. I understand that, but no one's hurting with it more than I am.\n\"I know what we've been doing right now hasn't been good enough and it's up to me to fix that. But I also understand how it works.\n\"I keep belief in my ability, what we can do and what we can bring to it. And the players are feeling the same.\n\"We know that that wasn't good enough. We have to rectify it but we have to do it quickly.\"",
+   "source": "Sky Sports",
+   "category": "Football",
+   "url": "https://www.skysports.com/football/st-mirren-vs-kilmarnock/report/558422",
+   "image": "https://e0.365dm.com/26/11/1600x900/skysports-cathal-mccarthy-kilmarnock_7419024.jpg?20261128175957&outputformat=webp",
+   "time": "2026-11-28T16:50:00+00:00",
+   "buzz": 1,
+   "ts": 1795884600,
+   "hot": false
+  },
+  {
+   "id": "12f33f164313",
+   "title": "Frick wins first match at Pittodrie as Aberdeen beat Dundee",
+   "summary": "Aberdeen vs Dundee; Scottish Premiership\nAberdeen vs Dundee. Scottish Premiership.\nPittodrie StadiumAttendance15,334.\nAberdeen 2-0 Dundee: Hicham Mahou and Kevin Nisbet strike to give new boss Mario Frick win on Pittodrie bow\nReport as new Aberdeen boss Mario Frick wins his first home game in charge",
+   "text": "Aberdeen vs Dundee; Scottish Premiership\nAberdeen vs Dundee. Scottish Premiership.\nPittodrie StadiumAttendance15,334.\nAberdeen 2-0 Dundee: Hicham Mahou and Kevin Nisbet strike to give new boss Mario Frick win on Pittodrie bow\nReport as new Aberdeen boss Mario Frick wins his first home game in charge; goals from Hicham Mahou and Kevin Nisbet give Aberdeen a 2-0 Scottish Premiership victory against Dundee\nSaturday 28 November 2026 18:05, UK\nNew Aberdeen boss Mario Frick made a winning Pittodrie debut as they beat Dundee 2-0 in an entertaining game played in awful conditions.\nHicham Mahou and Kevin Nisbet netted either side of the break as Aberdeen moved ahead of their visitors in the Scottish Premiership, while Nisbet also saw a first-half penalty saved.\nFrick made two changes from the 3-2 defeat at Ibrox in midweek, the injured Nesta Guinness-Walker replaced by Mitchell Frame, while Mahou came in for Ayoub Mouloua.\nDundee also swapped out two men from their narrow defeat at Hibs, Idris Odutayo and Callum Jones replacing Matai Akinmboni and Joe Bevan.\n- Teams | Stats\n- Watch FREE Scottish Prem highlights | Latest Scottish Prem news | Latest scores\n- Not got Sky? Latest Sky Sports deals or stream the Scottish Prem with no contract\nA win for the visitors could, with results elsewhere, have moved Steven Pressley's side into the top six, and the visitors started well in horrendous conditions.\nJoe Westley was slipped in by Jones as he seized on hesitation in the Aberdeen midfield, but Marius Muller pushed the low effort away strongly. The German goalkeeper denied the same player at the near post after just eight minutes, with Findlay Marshall testing Owen Goodman at the other end.\nAberdeen settled into the game and became more of a threat, and they should have been in front on 13 minutes when Marshall burst forward and slipped in Alexander Briedl, whose angled effort came back off the inside of the post.\nWestley had another opportunity after slack play from Afeez Aremu, however the midfielder recovered well to spark a counter from which Brad Lyons' effort from distance was pushed away by a full-stretch Goodman.\nAberdeen were handed a golden opportunity to take the lead from the penalty spot midway through the first half. A VAR review concluded - perhaps somewhat harshly - Imari Samuels had handled in the area, and maybe there was a sense of justice done when Goodman denied the usually-reliable Nisbet.\nThe goalmouth action dried up for a while, but Aberdeen deservedly took the lead two minutes from the interval. A swift break forward saw Briedl pick out a slide-rule pass for Mahou, and the pacy Frenchman angled through Goodman's legs to open the scoring.\nThe lead was doubled early in the second half. Marshall was heavily involved, pulling back from the right for Nisbet who saw his shot spin away off a post. The play stayed alive and Briedl pulled back from the left for Marshall, who saw his effort parried away before Nisbet headed in from close range.\nDundee responded immediately and Samuels' strong run saw him go past Muller, but took him wide allowing Nicky Devlin to get back and clear off the line.\nJust after the hour, Ashley Hay clashed with Jack Milne in the box - play initially went on before another VAR review confirmed no penalty to be awarded.\nMilne was involved again a few minutes later, his wayward header from a Dundee corner being hooked away off the line by Frame.\nAberdeen were awarded a second penalty three minutes from time as Mouloua went down under what looked minimal contact at best from Joe Wright, but referee Ross Hardie was called over to review and overturned the on-field decision.\nWhat the managers said...\nAberdeen boss Mario Frick:\n\"It was very cold! I am very happy about the win, and the first clean sheet is very important because we said we want to improve our defending.\n\"I think it is a well-deserved win because we had a missed penalty and hit the post twice.\n\"I am very happy for the whole team, I think now it is turning also the confidence, but now we can enjoy the win.\n\"The boys defended with all they had so I am happy also for the back four. We conceded a lot of goals in the last games so it was very important and deserved our first clean sheet.\"\nDundee boss Steven Pressley:\n\"I'm not going to sit here and try to pretend the results at present have been good enough. I accept that, but if I'm honest there was a lot out there that I really liked.\n\"I said on Tuesday that we restored some pride without being outstanding in any particular area, and I think we took another step forward today. I thought our energy and the intensity of our performance were good.\n\"Our confidence on the ball grew which is something we definitely need to improve on, but we created a lot of good moments against a very good Aberdeen team.\n\"I think we've played a lot worse than that and won games.\"",
+   "source": "Sky Sports",
+   "category": "Football",
+   "url": "https://www.skysports.com/football/aberdeen-vs-dundee/report/558417",
+   "image": "https://e0.365dm.com/26/11/1600x900/skysports-hicham-mahou-aberdeen_7418997.jpg?20261128175048&outputformat=webp",
+   "time": "2026-11-28T16:50:00+00:00",
+   "buzz": 1,
+   "ts": 1795884600,
+   "hot": false
+  },
+  {
    "id": "e71ee303a896",
    "title": "Burnley claim second win of season at free-falling Millwall",
    "summary": "Millwall vs Burnley; EFL Championship\nMillwall vs Burnley. EFL Championship.\nThe Den.\nMillwall 0-1 Burnley: Jaydon Banel strike gives Clarets second win of the season as Alex Neil's side continues to free-fall\nReport and free match highlights from the Sky Bet Championship match between Millwall and",
@@ -419,6 +559,20 @@
    "time": "2026-11-28T16:30:00+00:00",
    "buzz": 1,
    "ts": 1795883400,
+   "hot": false
+  },
+  {
+   "id": "a6b9e70e81df",
+   "title": "Why Is Claude So Slow? 6 Causes and the Settings That Fix Them",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE45cE1qbzA0UzVNVXdGSnMwWlh3aXBmWFhjVTc1dzVCR0J0Rk9MTERfMjAyRzA2cldFeXJ5MkdqSGxseDdkUXVUczM5X19VYzBWempqYQ?oc=5\" target=\"_blank\">Why Is Claude So Slow? 6 Causes and the Settings That Fix Them</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</fon",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE45cE1qbzA0UzVNVXdGSnMwWlh3aXBmWFhjVTc1dzVCR0J0Rk9MTERfMjAyRzA2cldFeXJ5MkdqSGxseDdkUXVUczM5X19VYzBWempqYQ?oc=5\" target=\"_blank\">Why Is Claude So Slow? 6 Causes and the Settings That Fix Them</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
+   "source": "Fello AI",
+   "category": "AI",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45cE1qbzA0UzVNVXdGSnMwWlh3aXBmWFhjVTc1dzVCR0J0Rk9MTERfMjAyRzA2cldFeXJ5MkdqSGxseDdkUXVUczM5X19VYzBWempqYQ?oc=5",
+   "image": null,
+   "time": "2026-11-28T16:24:18+00:00",
+   "buzz": 1,
+   "ts": 1795883058,
    "hot": false
   },
   {
@@ -786,6 +940,20 @@
    "hot": false
   },
   {
+   "id": "f35783ddd7da",
+   "title": "Sh1.6B project targets 10,000 youths for jobs and business opportunities",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhqQmV5YlF1STZZSG9qWkdjLTdkNVdOWFFUWWNsS1lPTFhGU1FKX09HeGd3cTcycy1fbFFmeXRLc1JyX3hTdVY1VTRwTU05SkY0VXo4TjZIWEpuUkNNQWUwbHBkRTZaYnN4a05KdDBVNmRQbE9UVThKOTBXT1p1amk0TjVxam9sU2d1MTlqd0V5aldHWHZMNnpFbnVpUTk5c0E?oc=5\" target=\"_blank\">Sh1.6B p",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhqQmV5YlF1STZZSG9qWkdjLTdkNVdOWFFUWWNsS1lPTFhGU1FKX09HeGd3cTcycy1fbFFmeXRLc1JyX3hTdVY1VTRwTU05SkY0VXo4TjZIWEpuUkNNQWUwbHBkRTZaYnN4a05KdDBVNmRQbE9UVThKOTBXT1p1amk0TjVxam9sU2d1MTlqd0V5aldHWHZMNnpFbnVpUTk5c0E?oc=5\" target=\"_blank\">Sh1.6B project targets 10,000 youths for jobs and business opportunities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kenya News Agency</font>",
+   "source": "Kenya News Agency",
+   "category": "Jobs",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDhqQmV5YlF1STZZSG9qWkdjLTdkNVdOWFFUWWNsS1lPTFhGU1FKX09HeGd3cTcycy1fbFFmeXRLc1JyX3hTdVY1VTRwTU05SkY0VXo4TjZIWEpuUkNNQWUwbHBkRTZaYnN4a05KdDBVNmRQbE9UVThKOTBXT1p1amk0TjVxam9sU2d1MTlqd0V5aldHWHZMNnpFbnVpUTk5c0E?oc=5",
+   "image": null,
+   "time": "2026-11-28T14:37:04+00:00",
+   "buzz": 1,
+   "ts": 1795876624,
+   "hot": false
+  },
+  {
    "id": "b60093c72770",
    "title": "Taipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race",
    "summary": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\n        Video\n    \nTaipei's Kuomintang mayor Chiang Wan-an re-elected in tight election race\n        Video\n    \nAsia / Pacific",
@@ -828,6 +996,20 @@
    "hot": false
   },
   {
+   "id": "db5576c02181",
+   "title": "State Department for Wildlife plants 21,000 trees in Kakamega Forest",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOVzdrci1RcVBWVEVOa3JCdS01OThVaUtFY0tIOVh6VU5pdnR3Rnl6RnJUblFXYm5FeHJoVjZFOHJZck5UdU9LMkJ3Q2N5djdEUjVfdGE0RXlGWkF1X0Ffd3F1TjdjQTVQUGtwbEpVY1BfNDV5QUFoaTE1Y2lrb0pBOURORFFyZHhBYXlNdTNCNmRDaWlibG1XTmxSZTk?oc=5\" target=\"_blank\">State Department",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOVzdrci1RcVBWVEVOa3JCdS01OThVaUtFY0tIOVh6VU5pdnR3Rnl6RnJUblFXYm5FeHJoVjZFOHJZck5UdU9LMkJ3Q2N5djdEUjVfdGE0RXlGWkF1X0Ffd3F1TjdjQTVQUGtwbEpVY1BfNDV5QUFoaTE1Y2lrb0pBOURORFFyZHhBYXlNdTNCNmRDaWlibG1XTmxSZTk?oc=5\" target=\"_blank\">State Department for Wildlife plants 21,000 trees in Kakamega Forest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kenya News Agency</font>",
+   "source": "Kenya News Agency",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVzdrci1RcVBWVEVOa3JCdS01OThVaUtFY0tIOVh6VU5pdnR3Rnl6RnJUblFXYm5FeHJoVjZFOHJZck5UdU9LMkJ3Q2N5djdEUjVfdGE0RXlGWkF1X0Ffd3F1TjdjQTVQUGtwbEpVY1BfNDV5QUFoaTE1Y2lrb0pBOURORFFyZHhBYXlNdTNCNmRDaWlibG1XTmxSZTk?oc=5",
+   "image": null,
+   "time": "2026-11-28T14:29:56+00:00",
+   "buzz": 1,
+   "ts": 1795876196,
+   "hot": false
+  },
+  {
    "id": "fb398fd43b21",
    "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
    "summary": "COP31 climate talks fail to reach an agreement on fossil fuel language U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.\n- <iframe src=\"https://www.npr.org/player/embed/nx-s1-605",
@@ -867,6 +1049,20 @@
    "time": "2026-11-28T14:13:00+00:00",
    "buzz": 1,
    "ts": 1795875180,
+   "hot": false
+  },
+  {
+   "id": "542cd3295f3c",
+   "title": "Sifuna dismisses Ksh.6B presidential campaign budget, calls on youth support",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTBUVFZzNzlKWExOUlg4NmhUb0FLUkdieHRYV1JhajJvR2VZajlzdHQ0UG1US1gxdGpwS0hoMzMtVVNIaThfb3dYZWlUZ0luVXNBclFqZlBoQlF5MDQyT2d2WGRYUk9ISUphUUZpUXVqRDBJMVFYTXlPOWdUUFRxS3ByZFlPbXVIN1RYVVR4bnNDOElEYTlaWGpHNEFPV01raHFtS1R6Z0JGVVVyRmVnRXptZVc?oc=5\"",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTBUVFZzNzlKWExOUlg4NmhUb0FLUkdieHRYV1JhajJvR2VZajlzdHQ0UG1US1gxdGpwS0hoMzMtVVNIaThfb3dYZWlUZ0luVXNBclFqZlBoQlF5MDQyT2d2WGRYUk9ISUphUUZpUXVqRDBJMVFYTXlPOWdUUFRxS3ByZFlPbXVIN1RYVVR4bnNDOElEYTlaWGpHNEFPV01raHFtS1R6Z0JGVVVyRmVnRXptZVc?oc=5\" target=\"_blank\">Sifuna dismisses Ksh.6B presidential campaign budget, calls on youth support</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizen Digital</font>",
+   "source": "Citizen Digital",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTBUVFZzNzlKWExOUlg4NmhUb0FLUkdieHRYV1JhajJvR2VZajlzdHQ0UG1US1gxdGpwS0hoMzMtVVNIaThfb3dYZWlUZ0luVXNBclFqZlBoQlF5MDQyT2d2WGRYUk9ISUphUUZpUXVqRDBJMVFYTXlPOWdUUFRxS3ByZFlPbXVIN1RYVVR4bnNDOElEYTlaWGpHNEFPV01raHFtS1R6Z0JGVVVyRmVnRXptZVc?oc=5",
+   "image": null,
+   "time": "2026-11-28T14:11:27+00:00",
+   "buzz": 1,
+   "ts": 1795875087,
    "hot": false
   },
   {
@@ -1304,6 +1500,20 @@
    "hot": false
   },
   {
+   "id": "46510cde544f",
+   "title": "Justice or leniency? Mixed reactions over Obado’s 25-year sentence",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWNMZVNoRHc2MjZQNXlsYzNYWDNPUTlZdUJGZ0JQWENDZmlaalFObjNHRFhaRjFneElZQmdsa3BqMU1KdEZsSHVrTk5haTFybm9mTFZxR1R0Q3ppSmFIcFVnT3RSazNGeE1yaUZ0N1FFS2FlRmhWbkUxbEJ0Rnd2amVrMEdrNDNxYzVoZWtjYnVHcGhPUnd5UGliekt0MWJrQUJiYS1XR0d3QQ?oc=5\" target=\"_blan",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWNMZVNoRHc2MjZQNXlsYzNYWDNPUTlZdUJGZ0JQWENDZmlaalFObjNHRFhaRjFneElZQmdsa3BqMU1KdEZsSHVrTk5haTFybm9mTFZxR1R0Q3ppSmFIcFVnT3RSazNGeE1yaUZ0N1FFS2FlRmhWbkUxbEJ0Rnd2amVrMEdrNDNxYzVoZWtjYnVHcGhPUnd5UGliekt0MWJrQUJiYS1XR0d3QQ?oc=5\" target=\"_blank\">Justice or leniency? Mixed reactions over Obado’s 25-year sentence</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Nation</font>",
+   "source": "Daily Nation",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWNMZVNoRHc2MjZQNXlsYzNYWDNPUTlZdUJGZ0JQWENDZmlaalFObjNHRFhaRjFneElZQmdsa3BqMU1KdEZsSHVrTk5haTFybm9mTFZxR1R0Q3ppSmFIcFVnT3RSazNGeE1yaUZ0N1FFS2FlRmhWbkUxbEJ0Rnd2amVrMEdrNDNxYzVoZWtjYnVHcGhPUnd5UGliekt0MWJrQUJiYS1XR0d3QQ?oc=5",
+   "image": null,
+   "time": "2026-11-28T12:37:38+00:00",
+   "buzz": 1,
+   "ts": 1795869458,
+   "hot": false
+  },
+  {
    "id": "c974271e572b",
    "title": "Work in progress but Liverpool find belief again with Iraola",
    "summary": "Work in progress but Liverpool find belief again with Iraola\n- Published\nA year has passed, and there has been a world of change at Liverpool.\nThursday marked 12 months since the Reds lost 4-1 to PSV Eindhoven at Anfield in the Champions League, the culmination of their worst run of results in more",
@@ -1721,6 +1931,20 @@
    "time": "2026-11-28T11:27:34+00:00",
    "buzz": 1,
    "ts": 1795865254,
+   "hot": false
+  },
+  {
+   "id": "277386c5e7a0",
+   "title": "ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUG",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5\" target=\"_blank\">ChatGPT honeymoon is over: OpenAI’s GPT-6.2 update makes users hit usage limits up to 40% faster</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Clarin.com</font>",
+   "source": "Clarin.com",
+   "category": "AI",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU1hNVUUxRk1mNVI5SXUyQ29SNmRwRlZwRlBTVW5jQnYyZk00cGozdnJpenptNk12M3haR29WRl9VaTUycnRqaUg5T0ZVVTJtQkh2MHpiS0M3T2RENkZDWU4yRThiVjlRU0hsWFpyUGZ6OE9PVG8tanV4ZUtSWWFFNXd2eS1pSV9mYmNheGJ0NW9IeXpoc0VZTXRua3RnT1MzdFNBSG5OcGQ3MDhya2ZNUFJGSC14aHpvUGNWRy1OYW1ZQUVJOWdQdWFOR1MzVjBqcWJzQzNjWU4?oc=5",
+   "image": null,
+   "time": "2026-11-28T11:25:07+00:00",
+   "buzz": 2,
+   "ts": 1795865107,
    "hot": false
   },
   {
@@ -2284,17 +2508,17 @@
    "hot": false
   },
   {
-   "id": "3eb764b8cd39",
-   "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-   "summary": "Yemen government forces hit Houthi positions as UN warns of hunger crisis\nAbout 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.\nYemen’s internationally recognised government forces have launched multiple air strikes across Houthi-held territory, with",
-   "text": "Yemen government forces hit Houthi positions as UN warns of hunger crisis\nAbout 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.\nYemen’s internationally recognised government forces have launched multiple air strikes across Houthi-held territory, with at least 121 Houthis killed or injured over the past day.\nReporting from the capital, Sanaa, Al Jazeera’s Yousef Mawry said on Saturday that more than six Yemeni governorates were hit overnight by the Saudi-led coalition, which backs the government forces.\n“In the capital, Sanaa, 13 people were injured, including three critically, who were rushed to a hospital after a gas station was hit in the Tahrir district. The attack also hit homes and shops,” he said.\nThe second air attack in Sanaa, according to the Houthis, killed a man and his wife after it hit their home, he added.\nHe also listed an attack on a fuel station in the district of Bani Matar, on the outskirts of Sanaa, a raid on the southern city of Taiz and five air raids in the strategic city of Mocha, along the Red Sea coastline, which targeted a power station.\nThe “Dawn of Yemen” government offensive comes as fighting has escalated in Yemen in the past months, with Saudi-led coalition forces ramping up operations against the Houthis.\nAt least 121 Houthis killed or injured\nMilitary spokesman Colonel Majed al-Nuzaili said earlier on Friday that government forces carried out 726 attacks against Houthi positions in the 24 hours prior, and claimed 121 fighters and commanders were killed or wounded. He added that fighting was ongoing in Ma’rib, al-Jawf, Taiz, Lahij, Shabwah, Midi and al-Dhale areas.\nHouthi-affiliated media reported that a Saudi air strike killed 11 civilians, most of them children, in al-Turbah in Taiz governorate.\nAl Jazeera could not confirm the death toll, and coalition forces did not comment.\nMeanwhile, the government-run Saba news agency reported that Houthi attacks on government locations in Taiz on Saturday also resulted in the death of three civilians, including a 10-year-old boy. Three others, including an infant, were wounded.\nCoalition officials added that a Houthi missile launched at Saudi Arabia’s capital Riyadh was intercepted and that Houthi attacks on government positions along the al-Masrakh district front, south of Taiz, were repelled.\nThe claims and casualties could not be independently verified.\nYemen sinks deeper into hunger crisis\nYemen has been racked by violence since the Iran-backed Houthis seized Sanaa and other parts of the country in 2014, prompting Saudi Arabia to lead a military coalition in support of the internationally recognised government in March 2015.\nFighting between Yemeni government forces and the Houthis resumed in July amid tensions surrounding the US-Israel war on Iran, and after a 2022 ceasefire collapsed.\nThe renewed violence has worsened an ongoing humanitarian crisis, with thousands displaced and the prices of food, fuel and other necessities soaring.\nAid groups warn the crisis has been deepened by dramatic aid cuts by donors like the United States and other Western countries in the past year.\nThe World Food Programme and the Food and Agriculture Organization warned on Friday that Yemen is among nations facing the gravest risk of food insecurity, and that hunger is likely to worsen there over the next six months.\nAbout 1.8 million people faced emergency levels of hunger in government-held areas, according to the agencies’ analysis. More than 300,000 people have been newly displaced since the escalation began, mostly in Taiz, Lahij and Aden provinces, the report said.\nThe encirclement of the city of Taiz has created conditions resembling a siege, it warned, adding that Houthi-held areas were becoming harder to access and monitor, and that the group was holding 73 UN staff.\nThe Houthis encircled Taiz city in early October.\nA UN assessment earlier in February had found 18.3 million people across the country – more than half the population – were in crisis or worse.",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-26T161010Z_1023982243_RC2OVOATOQZJ_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1795854548.jpg?resize=1920%2C1440",
-   "time": "2026-11-28T09:35:15+00:00",
+   "id": "071a15c4e4b7",
+   "title": "Sudan peace mediation and Ethiopia-Egypt battle for influence in the Horn of Africa",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNzNyVGNfOEk3V01BX0hXWHJGa3VJWFNVbG5XeXlqLWZmZlg2eW1aN2tqeEEyeGZKYjJCNEhMN1hpVnhyZS1UX2FJbHdCRlphVy1DT1hvZ1lYVFBKXzlNSHVoVDRCVGVqUGMtdjZLYVZ3czFzX0lYUWN4b2NXY1J4MmlJYmlJMzZhUTFjaXRHZndYUnl5X0loX2xwQ1VfcWZEUWpUd3YxRHhIdjlDSGRwemVlYTNlRVhRNT",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNzNyVGNfOEk3V01BX0hXWHJGa3VJWFNVbG5XeXlqLWZmZlg2eW1aN2tqeEEyeGZKYjJCNEhMN1hpVnhyZS1UX2FJbHdCRlphVy1DT1hvZ1lYVFBKXzlNSHVoVDRCVGVqUGMtdjZLYVZ3czFzX0lYUWN4b2NXY1J4MmlJYmlJMzZhUTFjaXRHZndYUnl5X0loX2xwQ1VfcWZEUWpUd3YxRHhIdjlDSGRwemVlYTNlRVhRNTM5bTROQ3E5c3ZjR25BUXktT3JubV9pS1k5ZjZYOUJIdENDWTJ3?oc=5\" target=\"_blank\">Sudan peace mediation and Ethiopia-Egypt battle for influence in the Horn of Africa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The EastAfrican</font>",
+   "source": "The EastAfrican",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNzNyVGNfOEk3V01BX0hXWHJGa3VJWFNVbG5XeXlqLWZmZlg2eW1aN2tqeEEyeGZKYjJCNEhMN1hpVnhyZS1UX2FJbHdCRlphVy1DT1hvZ1lYVFBKXzlNSHVoVDRCVGVqUGMtdjZLYVZ3czFzX0lYUWN4b2NXY1J4MmlJYmlJMzZhUTFjaXRHZndYUnl5X0loX2xwQ1VfcWZEUWpUd3YxRHhIdjlDSGRwemVlYTNlRVhRNTM5bTROQ3E5c3ZjR25BUXktT3JubV9pS1k5ZjZYOUJIdENDWTJ3?oc=5",
+   "image": null,
+   "time": "2026-11-28T09:32:35+00:00",
    "buzz": 1,
-   "ts": 1795858515,
+   "ts": 1795858355,
    "hot": false
   },
   {
@@ -2309,20 +2533,6 @@
    "time": "2026-11-28T09:30:31+00:00",
    "buzz": 1,
    "ts": 1795858231,
-   "hot": false
-  },
-  {
-   "id": "3d8d45bc275c",
-   "title": "Sudan peace mediation and Ethiopia-Egypt battle for influence in the Horn of Africa",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUF3WVJ0OFFJUlVKdmNlT2h5MUNGTGF3RVN1RFlNRnZJeDBTaVZ4LW92QXhsSi1JRndDdzV3WTlkRmdJNXJXTi1CRk02SDgxUnRPOEl6R21BM0wyYUJNV19tWWE3YVlhOGNyTFU5UW1fWWNsMmIyQUpLNUtmMldRZm9iX2ZwWEplNTJMLWgxYmcyX0dzRlFEQWVxYThCbllOcE1lNW1qVXhzRDlWVDFtcWdQekQ5N1N0eH",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUF3WVJ0OFFJUlVKdmNlT2h5MUNGTGF3RVN1RFlNRnZJeDBTaVZ4LW92QXhsSi1JRndDdzV3WTlkRmdJNXJXTi1CRk02SDgxUnRPOEl6R21BM0wyYUJNV19tWWE3YVlhOGNyTFU5UW1fWWNsMmIyQUpLNUtmMldRZm9iX2ZwWEplNTJMLWgxYmcyX0dzRlFEQWVxYThCbllOcE1lNW1qVXhzRDlWVDFtcWdQekQ5N1N0eHZ4Q1BFSVp2a2Z2aWlTVk1PNUI5bE9CeFlvSU4zeEF4LW01Qnc?oc=5\" target=\"_blank\">Sudan peace mediation and Ethiopia-Egypt battle for influence in the Horn of Africa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The EastAfrican</font>",
-   "source": "The EastAfrican",
-   "category": "Kenya",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOUF3WVJ0OFFJUlVKdmNlT2h5MUNGTGF3RVN1RFlNRnZJeDBTaVZ4LW92QXhsSi1JRndDdzV3WTlkRmdJNXJXTi1CRk02SDgxUnRPOEl6R21BM0wyYUJNV19tWWE3YVlhOGNyTFU5UW1fWWNsMmIyQUpLNUtmMldRZm9iX2ZwWEplNTJMLWgxYmcyX0dzRlFEQWVxYThCbllOcE1lNW1qVXhzRDlWVDFtcWdQekQ5N1N0eHZ4Q1BFSVp2a2Z2aWlTVk1PNUI5bE9CeFlvSU4zeEF4LW01Qnc?oc=5",
-   "image": null,
-   "time": "2026-11-28T09:17:47+00:00",
-   "buzz": 1,
-   "ts": 1795857467,
    "hot": false
   },
   {
@@ -2424,20 +2634,6 @@
    "hot": false
   },
   {
-   "id": "876a3e91932e",
-   "title": "Spain faces political shift as far right gains ground",
-   "summary": "Spain faces political shift as far right gains ground\nNewsFeed\nSpain faces political shift as far right gains ground\nSpain’s election could mark a significant political shift, with far-right Vox potentially entering national government for the first time in five decades. Sanchez’s left-wing governme",
-   "text": "Spain faces political shift as far right gains ground\nNewsFeed\nSpain faces political shift as far right gains ground\nSpain’s election could mark a significant political shift, with far-right Vox potentially entering national government for the first time in five decades. Sanchez’s left-wing government faces mounting pressure over housing, immigration, corruption and the cost of living.\nPublished On 28 Nov 2026",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795856034.jpg?resize=1539%2C1080&quality=80",
-   "time": "2026-11-28T08:54:02+00:00",
-   "buzz": 1,
-   "ts": 1795856042,
-   "hot": false
-  },
-  {
    "id": "51568a5b3f81",
    "title": "Principal Secretary for Environment and Climate Change, Dr. Eng. Festus K. Ng’eno, addresses participants during the launch of the National Circular Economy Strategy and Implementa",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeVFhTUxKMFpwZHNfQWh4dDhvNXk5cnllSEgwZi1VcFVuRmhKbkZ4SGpfTktPbktTQTdCYlJhMGxQaUk2UV9ZREdmdjE4ZkJNNWlhTlV2WkRQTTVFTUMtdzNpUkxyU2Y3LWw3ODZaci1PLTZFaHpwQ3U4bFNOTEVGbWlubmZKV1RhQXZIYzh3cVFnOGJ5NTcxbE5PQjhUaUlzTmVZS2thNU51VEVJTjBvSUl3WlRJMlhTa2",
@@ -2522,20 +2718,6 @@
    "hot": false
   },
   {
-   "id": "2c7ab7feea9a",
-   "title": "What can we learn from successful peace deals? | Episode 2",
-   "summary": "The Art of Negotiation\nWhat can we learn from successful peace deals? | Episode 2\nTop conflict negotiators who brokered historic peace deals reveal the secrets to ending intractable wars.\nHaving worked on peace deals in Bosnia and Herzegovina, Kosovo and her homeland Northern Ireland, Kate Fearon kn",
-   "text": "The Art of Negotiation\nWhat can we learn from successful peace deals? | Episode 2\nTop conflict negotiators who brokered historic peace deals reveal the secrets to ending intractable wars.\nHaving worked on peace deals in Bosnia and Herzegovina, Kosovo and her homeland Northern Ireland, Kate Fearon knows firsthand that negotiations are never simple.\nNow leading conflict prevention at OSCE, the world’s largest regional security group, the veteran mediator reflects on these gruelling processes.\n“You need to take risks for peace. We’re all human and there’s always common ground. It can be very hard to see at the beginning. That’s where a mediator comes in,” Fearon says.\nFrom Colombia to Mozambique, this Al Jazeera series meets the mediators who have prevailed against all odds to end wars, offering rare insights into what happens behind closed doors.",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795822318.jpg?resize=1920%2C1080&quality=80",
-   "time": "2026-11-28T08:30:00+00:00",
-   "buzz": 1,
-   "ts": 1795854600,
-   "hot": false
-  },
-  {
    "id": "27ff6a1455f7",
    "title": "Kenya, Zimbabwe sign seven agreements to deepen bilateral cooperation",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQd245UGlTQm9pSkZLeUhUc3JVNjdwdXFSc19TR3Bla0w0MGUzaEd3MnowMkJJMDFYdzlrU25ILUY3TktHWjYzUlpkTFo4eWJpS3pIOFJHMnVtOGdWOFlUS3dkQnc5dWhIX3pqbW95N3FKWmVjTFNlbVMxakVIX0VjVVpTYWR1cGdkZGxCRzNVdHoweU50NmE2aXc2Si0xZTc0UWV6NEJJcVg1QjlOdHc?oc=5\" target=\"",
@@ -2547,20 +2729,6 @@
    "time": "2026-11-28T08:24:45+00:00",
    "buzz": 1,
    "ts": 1795854285,
-   "hot": false
-  },
-  {
-   "id": "8a2148340b6b",
-   "title": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets",
-   "summary": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets\nIn litter-strewn Khartoum, disease and rubble threaten health.\nKhartoum, Sudan – When Musa Abdelrahman, 54, returned to Khartoum in March via a government-organised repatriation scheme, he hoped the relative stability of the cap",
-   "text": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets\nIn litter-strewn Khartoum, disease and rubble threaten health.\nKhartoum, Sudan – When Musa Abdelrahman, 54, returned to Khartoum in March via a government-organised repatriation scheme, he hoped the relative stability of the capital would mean his life could be rebuilt at home.\nAbdelrahman lived close to Khartoum International Airport. When war broke out between former allies, the Sudanese Armed Forces (SAF) and Rapid Support Forces (RSF) in April 2023, his neighbourhood became one of the epicentres of the war in Sudan, which has now killed tens of thousands.\nWhen Abdelrahman returned home from Egypt, he found a city with infrastructure and basic services ruined and exhausted. The most visible illustration of this was rubbish piling up on streets across the capital.\nWhen rubbish collection trucks fail to arrive – which they inevitably do – neighbourhoods turn into open dumps with residents forced to endure foul smells and swarms of insects.\n“The problem is not just about how the city looks; it has started affecting our daily lives,” Abdelrahman told Al Jazeera. “We want to live in a clean environment, with waste collection trucks operating regularly, rather than waiting for rubbish to pile up until it becomes a bigger problem.”\nBreakdown in civil life\nThe war in Sudan has created one of the world’s worst humanitarian crises, with about nine million people currently displaced and poverty rates dropping to levels last seen in the 1980s.\nPolitically, the country remains divided between rival RSF and SAF administrations, but with resources focused on the war, civilian life has been decimated.\nAfter the SAF recaptured the capital in March 2025 – and subsequently lifted a curfew and the state of emergency – residents perceived the city as safe enough to return to.\nAbout 2.88 million people had returned to Khartoum State by October 28, 2026, the highest number among Sudan’s states. Khartoum and its neighbouring Omdurman have also been a refuge for millions of people fleeing the fighting currently embroiling western and southern Sudan.\nDespite the relative stability in the capital now, widespread challenges remain in restoring basic services due to the destruction of infrastructure and the limited capacity of public services to meet growing needs, as thousands descend on Khartoum.\nRefuse collection worker Saeed Koko said that public services are struggling to deal with the garbage crisis given their limited resources.\n“Before the war, waste collection services covered most residential neighbourhoods in Khartoum, and rubbish was collected more regularly, although waste management had been a longstanding problem in the city for years,” he said.\n“Today, waste collection vehicles mainly operate in the major markets, while many residential neighbourhoods are left without regular waste collection services. As a result, rubbish accumulates in streets and open spaces for long periods.”\nThe war has strained all public services in Khartoum, and Koko said refuse collectors lack the specialised workforce and equipment they had before the conflict.\n“We need more waste collection vehicles, equipment and workers. The war displaced many workers, and we lost some of them because of the conflict,” he said.\nSawsan Omar, a woman who has returned to Omdurman, said residents in Khartoum State have resorted to burning piles of rubbish.\n“Sometimes we cannot open the windows or sit outside because of the smells and smoke. What worries us most is the impact on children and older people,” Omar told Al Jazeera.\n“We do not want to live surrounded by rubbish, nor should we have to breathe in the smoke from burning it. We appeal to the authorities to provide waste collection trucks and containers in residential neighbourhoods and ensure that rubbish is collected regularly. All we want is to live in a clean and safe environment and to feel that returning to our homes means returning to normal life.”\nDisease risk\nDr Al-Fatih Mahmoud, a public health specialist, said that repeated exposure to toxic fumes and pollutants posed long-term health risks to residents.\n“Inhaling these emissions can cause irritation of the eyes, nose and throat, coughing and shortness of breath. It can also worsen asthma, bronchitis and other respiratory conditions. Children, older people, pregnant women and individuals with pre-existing respiratory conditions are particularly vulnerable to these health risks,” said Mahmoud.\n“Therefore, the continued accumulation and burning of waste in residential neighbourhoods constitute a public health threat that requires urgent intervention. This should include regular waste collection and removal, safe waste disposal methods, preventing waste burning in residential areas, strengthening health and environmental monitoring, and raising public awareness about the dangers of these practices.”\nThe current build-up of rubbish “creates favourable conditions for the breeding of flies, mosquitoes and rodents, increasing the risk of disease transmission and the spread of infections among residents,” Mahmoud told Al Jazeera.\n“The decomposition of waste and its exposure to environmental factors, coupled with the possibility of pollutants seeping into water and food sources, may increase the risk of gastrointestinal diseases, including diarrhoea, gastroenteritis, typhoid and cholera. It may also contribute to the spread of insect-borne diseases such as dengue fever and malaria, depending on environmental conditions and the prevalence of disease-carrying vectors.”\nThe United Nations High Commissioner for Refugees (UNHCR), in a report on conditions facing returnees to Khartoum, cited the lack of solid waste management services as a growing concern among residents and returnees.\nWaste collection and transportation vehicles, maintenance workshops and spare parts warehouses have been damaged in fighting, while large numbers of waste containers were lost.\nPoliti",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20260812__C4GH963__v1__MidRes__SudanConflictDroneKhartoum-1793611389.jpg?resize=1200%2C630",
-   "time": "2026-11-28T08:24:03+00:00",
-   "buzz": 1,
-   "ts": 1795854243,
    "hot": false
   },
   {
@@ -2673,6 +2841,20 @@
    "time": "2026-11-28T08:00:33+00:00",
    "buzz": 1,
    "ts": 1795852833,
+   "hot": false
+  },
+  {
+   "id": "cb522d93bce3",
+   "title": "How farmers can protect their grains post-harvest",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSDF3VnljcklhVFBIdElvQ1gtRnp0dExiTnZYMlNSX01Pc3RBbFZ2bGdZZ2ZSaGU0WnhkLUhpOHpsT25jYmVZZ2wweFcyb1RzYTlfdTdZd2JndjUtd2ZudXRTLU9GR3I3VlprNDJKMjMybTlTRkE1Z0Y0RXVwWGMtVER4OHZWekVjRVVGd3ZIRms0LThnS2J4ay1QUHVVRnE0UUFtMEZQdkplc1Vt?oc=5\" target=\"_bl",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQSDF3VnljcklhVFBIdElvQ1gtRnp0dExiTnZYMlNSX01Pc3RBbFZ2bGdZZ2ZSaGU0WnhkLUhpOHpsT25jYmVZZ2wweFcyb1RzYTlfdTdZd2JndjUtd2ZudXRTLU9GR3I3VlprNDJKMjMybTlTRkE1Z0Y0RXVwWGMtVER4OHZWekVjRVVGd3ZIRms0LThnS2J4ay1QUHVVRnE0UUFtMEZQdkplc1Vt?oc=5\" target=\"_blank\">How farmers can protect their grains post-harvest</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Nation</font>",
+   "source": "Daily Nation",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSDF3VnljcklhVFBIdElvQ1gtRnp0dExiTnZYMlNSX01Pc3RBbFZ2bGdZZ2ZSaGU0WnhkLUhpOHpsT25jYmVZZ2wweFcyb1RzYTlfdTdZd2JndjUtd2ZudXRTLU9GR3I3VlprNDJKMjMybTlTRkE1Z0Y0RXVwWGMtVER4OHZWekVjRVVGd3ZIRms0LThnS2J4ay1QUHVVRnE0UUFtMEZQdkplc1Vt?oc=5",
+   "image": null,
+   "time": "2026-11-28T08:00:00+00:00",
+   "buzz": 1,
+   "ts": 1795852800,
    "hot": false
   },
   {
@@ -3124,34 +3306,6 @@
    "hot": false
   },
   {
-   "id": "789fd8d7dee0",
-   "title": "State Moves to Track Workers' Pay and Working Hours Amid AI Job Shifts",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxONFZCWnhOdmtGNjAzWE4zYmFpNWtvUmE1eFBaTFNoOHBjM0t0dXVvRXgzOVE2bWlWRTFGQnJrNHZRaXJFbjR1RTdFWEU0TU1VQ09ibXpFcVRDNHZYa2tCTWxBTFFBRV9MTEZXTFJTTzR6LWo5UGQ1Ul9uUDU3LVNSa3d2Um00XzVJNkZ5aHZFN19VbW11OHhWMlBFdDJjYVYtbFVv?oc=5\" target=\"_blank\">State M",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxONFZCWnhOdmtGNjAzWE4zYmFpNWtvUmE1eFBaTFNoOHBjM0t0dXVvRXgzOVE2bWlWRTFGQnJrNHZRaXJFbjR1RTdFWEU0TU1VQ09ibXpFcVRDNHZYa2tCTWxBTFFBRV9MTEZXTFJTTzR6LWo5UGQ1Ul9uUDU3LVNSa3d2Um00XzVJNkZ5aHZFN19VbW11OHhWMlBFdDJjYVYtbFVv?oc=5\" target=\"_blank\">State Moves to Track Workers' Pay and Working Hours Amid AI Job Shifts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kenyans.co.ke</font>",
-   "source": "Kenyans.co.ke",
-   "category": "Kenya",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONFZCWnhOdmtGNjAzWE4zYmFpNWtvUmE1eFBaTFNoOHBjM0t0dXVvRXgzOVE2bWlWRTFGQnJrNHZRaXJFbjR1RTdFWEU0TU1VQ09ibXpFcVRDNHZYa2tCTWxBTFFBRV9MTEZXTFJTTzR6LWo5UGQ1Ul9uUDU3LVNSa3d2Um00XzVJNkZ5aHZFN19VbW11OHhWMlBFdDJjYVYtbFVv?oc=5",
-   "image": null,
-   "time": "2026-11-28T05:12:52+00:00",
-   "buzz": 1,
-   "ts": 1795842772,
-   "hot": false
-  },
-  {
-   "id": "aacee0a4356d",
-   "title": "Kenyan Sentenced to Death in 2013 Now Sues UK Police",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFc2OTFMZjEtYjVtblgwMi1Bakw2MEpvVGRPaEVSU1VjbS1oRlJXanI3eHl5OFBTSk9GdGZoMXItVUd6bW9OU1dnUFQ1eVE1cFJQUmJ6UUxWOHpLeDJuU0lsd09sUW5TRXpCM2lVQTRjUjl5T250MU0tMEw2NThaSzFlNzJkSFhQZjdhbk1IUnpYeW9jTHBNQ3ZaU2hSZXNmZDVDTVprWVAzV2ZDMEtMdF9aalUtVVhwOV",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFc2OTFMZjEtYjVtblgwMi1Bakw2MEpvVGRPaEVSU1VjbS1oRlJXanI3eHl5OFBTSk9GdGZoMXItVUd6bW9OU1dnUFQ1eVE1cFJQUmJ6UUxWOHpLeDJuU0lsd09sUW5TRXpCM2lVQTRjUjl5T250MU0tMEw2NThaSzFlNzJkSFhQZjdhbk1IUnpYeW9jTHBNQ3ZaU2hSZXNmZDVDTVprWVAzV2ZDMEtMdF9aalUtVVhwOVBpUDFR?oc=5\" target=\"_blank\">Kenyan Sentenced to Death in 2013 Now Sues UK Police</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kenyans.co.ke</font>",
-   "source": "Kenyans.co.ke",
-   "category": "Kenya",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFc2OTFMZjEtYjVtblgwMi1Bakw2MEpvVGRPaEVSU1VjbS1oRlJXanI3eHl5OFBTSk9GdGZoMXItVUd6bW9OU1dnUFQ1eVE1cFJQUmJ6UUxWOHpLeDJuU0lsd09sUW5TRXpCM2lVQTRjUjl5T250MU0tMEw2NThaSzFlNzJkSFhQZjdhbk1IUnpYeW9jTHBNQ3ZaU2hSZXNmZDVDTVprWVAzV2ZDMEtMdF9aalUtVVhwOVBpUDFR?oc=5",
-   "image": null,
-   "time": "2026-11-28T04:47:53+00:00",
-   "buzz": 1,
-   "ts": 1795841273,
-   "hot": false
-  },
-  {
    "id": "dd213aad6b25",
    "title": "Anthropic employee pushes back on claims Claude sabotages ML research",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE10clNkcERWTHpXdGpMVlFhUmVhUEx3d0c1NzJ5eFBVcW91UDBKMnpJRjlyeXIzVlJlbWF2bGFfbnRzTlltM3ZNcnJ1clowaG1PTDBzbnplYkFiU3A4WWNKMUhyaHdySlRWMklzUjVYYnoyeWhBcHRZ?oc=5\" target=\"_blank\">Anthropic employee pushes back on claims Claude sabotages ML resear",
@@ -3166,20 +3320,6 @@
    "hot": false
   },
   {
-   "id": "482be1c047a1",
-   "title": "SACCOs face money laundering risks as Kenya seeks exit from FATF grey list",
-   "summary": "SACCOs face heightened exposure to money laundering risks due to gaps in compliance systems, with experts urging greater investment in technology and capacity building as Kenya seeks removal from the FATF grey list.",
-   "text": "SACCOs face heightened exposure to money laundering risks due to gaps in compliance systems, with experts urging greater investment in technology and capacity building as Kenya seeks removal from the FATF grey list.",
-   "source": "Capital FM",
-   "category": "Kenya",
-   "url": "https://capitalfm.africa/saccos-face-money-laundering-risks-as-kenya-seeks-exit-from-fatf-grey-list/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "image": null,
-   "time": "2026-11-28T04:33:27+00:00",
-   "buzz": 1,
-   "ts": 1795840407,
-   "hot": false
-  },
-  {
    "id": "6bb863914f49",
    "title": "NPS adds 10 omitted centres to December police recruitment",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBITER4MWZ3OUVza2VTV1B1UW0xSV9tMkZGNnVqMEgzOFE4Zk83dDdESzhpYmxHNTktLTRrVVJMeHBIOGJHUWVZbGRTQW1fZ0NKSWtDaE9HVjdwSXNyTlVacGFCS0hiS2g1VWhjVU1uQmg3dw?oc=5\" target=\"_blank\">NPS adds 10 omitted centres to December police recruitment</a>&nbsp;&nbsp",
@@ -3191,34 +3331,6 @@
    "time": "2026-11-28T04:27:57+00:00",
    "buzz": 1,
    "ts": 1795840077,
-   "hot": false
-  },
-  {
-   "id": "4b2fbcb563ea",
-   "title": "Kenya Homes wins two Top Property Awards 2026, named among Kenya's top land selling companies",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0ZGenpzaUxjOG95Z2pMMjYxaExlc3NLX2Z3ZTNUWGl2RF9zVTBTYkRSU2VYRk5GRS12VjdjY2lvMlpzZ1c2MjZ5cE1oUklrU1A5Y01mRTJJS2tVZENGeUt5QlNvc0hIOHV3cHNxb2txUFZhZ0lTeGEyMHVKcEhUczRzWm1Ta0ExZmIyWUg3UXJQREc5YlY4TG9ZUEVVRDJkek4zcg?oc=5\" target=\"_blank\">Kenya",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0ZGenpzaUxjOG95Z2pMMjYxaExlc3NLX2Z3ZTNUWGl2RF9zVTBTYkRSU2VYRk5GRS12VjdjY2lvMlpzZ1c2MjZ5cE1oUklrU1A5Y01mRTJJS2tVZENGeUt5QlNvc0hIOHV3cHNxb2txUFZhZ0lTeGEyMHVKcEhUczRzWm1Ta0ExZmIyWUg3UXJQREc5YlY4TG9ZUEVVRDJkek4zcg?oc=5\" target=\"_blank\">Kenya Homes wins two Top Property Awards 2026, named among Kenya's top land selling companies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Daily</font>",
-   "source": "Business Daily",
-   "category": "Kenya",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0ZGenpzaUxjOG95Z2pMMjYxaExlc3NLX2Z3ZTNUWGl2RF9zVTBTYkRSU2VYRk5GRS12VjdjY2lvMlpzZ1c2MjZ5cE1oUklrU1A5Y01mRTJJS2tVZENGeUt5QlNvc0hIOHV3cHNxb2txUFZhZ0lTeGEyMHVKcEhUczRzWm1Ta0ExZmIyWUg3UXJQREc5YlY4TG9ZUEVVRDJkek4zcg?oc=5",
-   "image": null,
-   "time": "2026-11-28T04:12:52+00:00",
-   "buzz": 1,
-   "ts": 1795839172,
-   "hot": false
-  },
-  {
-   "id": "9f671240f047",
-   "title": "Chinese Embassy, enterprises inject additional Sh7m into Mathare school as enrolment tops 550",
-   "summary": "NAIROBI, Kenya, Nov 27 – The Chinese Embassy in Kenya and Chinese companies have donated an additional Sh7.01 million to MCEDO Beijing School in Mathare to support learning, feeding programmes&#8230;",
-   "text": "NAIROBI, Kenya, Nov 27 – The Chinese Embassy in Kenya and Chinese companies have donated an additional Sh7.01 million to MCEDO Beijing School in Mathare to support learning, feeding programmes&#8230;",
-   "source": "Capital FM",
-   "category": "Kenya",
-   "url": "https://capitalfm.africa/chinese-embassy-enterprises-inject-additional-sh7m-into-mathare-school-as-enrolment-tops-550/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "image": null,
-   "time": "2026-11-28T04:08:00+00:00",
-   "buzz": 1,
-   "ts": 1795838880,
    "hot": false
   },
   {
@@ -3278,20 +3390,6 @@
    "hot": false
   },
   {
-   "id": "33e579e5892f",
-   "title": "Fofana booed by Chelsea fans, then booked, subbed off amid ire over interview",
-   "summary": "Chelsea fans booed Wesley Fofana during the early stages of the visit to Nottingham Forest after the Blues defender's controversial unauthorized interview and endured a harrowing night on the pitch at the City Ground.\nThe center back gave away a penalty for a rash foul that was converted by Morgan G",
-   "text": "Chelsea fans booed Wesley Fofana during the early stages of the visit to Nottingham Forest after the Blues defender's controversial unauthorized interview and endured a harrowing night on the pitch at the City Ground.\nThe center back gave away a penalty for a rash foul that was converted by Morgan Gibbs-White and was susbequently substituted by Xabi Alonso before the hour mark in the game.\nThe Blues' defensive woes saw them fall to a 3-2 defeat to Forest, their third successive defeat in the Premier League.\nFofana has emerged as the scapegoat for Chelsea's dip in form. He drew criticism earlier in the week for talking for almost two hours with French YouTuber Zack Nani on a range of topics, admitting that he came close to quitting football while he was sidelined with an ACL injury, while also appearing to joke about missing his penalty during last month's Carabao Cup shootout defeat to Liverpool.\nFofana apologized for the interview and Alonso said the matter was closed, but visiting supporters were less forgiving.\nThey jeered their own player when he was in possession.\nIt has been a particularly difficult spell for Fofana, who has been singled out for poor performances during the team's bad run. His poor form carried into the City Ground, where his error and subsequent foul on Liam Delap saw him concede a penalty early in the second half.\n- Raheem Sterling avoids jail for dangerous driving\n- Tom Brady tops list of athletes who became owners\nChelsea had endured a tough start at the City Ground as they fell behind to Igor Jesus' brilliant fifth-minute strike. Gibbs-White's penalty doubled the hosts' lead soon after the break.\nFofana's foul on Delap earned him a booking and led to Alonso taking him off in the 56th minute in favor of Levi Colwill. He went off with Chelsea fans chanting \"f--- off, Fofana, you're not wanted here.\"\nSubstitute Emmanuel Emegha scored a brace after coming on at halftime but Gibbs-White's second of the game, which came between Emegha's goals, ultimately proved the difference for Forest.\nThe result keeps Chelsea in eighth place, 12 points behind leaders Arsenal, and raises the pressure on Alonso. The scrutiny is centered on their defensive showings, with the Blues having conceded 23 goals this season in 12 matches. It is the joint-worst record in the Premier League.\n\"Well, we have to stick together, and everyone that is in the changing room, everyone in the team is needed,\" Alonso said.\n\"We need to help, and we need to go through these tough moments all together, and we don't leave anyone apart.\n\"We need to support everyone. That is because we need everyone, and we need the fans.\n\"We need all the players. We need to stick together because if not, things will get more complicated, and that's what we want to do.\"\nAsked whether the Chelsea fans' reaction to Fofana made it more difficult to pick him going forward, he added: \"Well, I'm thinking right after the game and for the next games, we will see.\"\nInformation from PA contributed to this report.",
-   "source": "ESPN Soccer",
-   "category": "Football",
-   "url": "https://www.espn.com/soccer/story/_/id/50614098/wesley-fofana-chelsea-nottingham-forest-booing",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1127%2Fr1752183_1296x729_16%2D9.jpg",
-   "time": "2026-11-28T03:53:07+00:00",
-   "buzz": 1,
-   "ts": 1795837987,
-   "hot": false
-  },
-  {
    "id": "c3a8b50ae7df",
    "title": "Knuth: Moratorium on Error Reports",
    "summary": "For more than fifty years I've been welcoming reports from readers of errors in my books, so that I can correct them before new copies are printed.\nAlas, the rise of LLMs has increased the productivity of my readers so greatly that error reports are now being submitted much faster than I can read th",
@@ -3320,6 +3418,20 @@
    "hot": false
   },
   {
+   "id": "134441b9b9e8",
+   "title": "OpenAI Plans Shared Quota for ChatGPT and Codex",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVZEYVBlMmpkdWNsY2J1V2VZazUtT1lSbDVjU085TllpU19vd1diV25RVTVxTUNWZUhTUmk4eUhSZThjd2h3ZUVQdWdaMzJnS0pzRkQycUtqQTdsMzkyMTJlYi1sQjZIVUJDRFZPVy02WTJGX3BrUjgxWlRhMk8wYlotQW9yOHVk?oc=5\" target=\"_blank\">OpenAI Plans Shared Quota for ChatGPT and C",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVZEYVBlMmpkdWNsY2J1V2VZazUtT1lSbDVjU085TllpU19vd1diV25RVTVxTUNWZUhTUmk4eUhSZThjd2h3ZUVQdWdaMzJnS0pzRkQycUtqQTdsMzkyMTJlYi1sQjZIVUJDRFZPVy02WTJGX3BrUjgxWlRhMk8wYlotQW9yOHVk?oc=5\" target=\"_blank\">OpenAI Plans Shared Quota for ChatGPT and Codex</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Brief IA</font>",
+   "source": "Brief IA",
+   "category": "AI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVZEYVBlMmpkdWNsY2J1V2VZazUtT1lSbDVjU085TllpU19vd1diV25RVTVxTUNWZUhTUmk4eUhSZThjd2h3ZUVQdWdaMzJnS0pzRkQycUtqQTdsMzkyMTJlYi1sQjZIVUJDRFZPVy02WTJGX3BrUjgxWlRhMk8wYlotQW9yOHVk?oc=5",
+   "image": null,
+   "time": "2026-11-28T03:04:59+00:00",
+   "buzz": 1,
+   "ts": 1795835099,
+   "hot": false
+  },
+  {
    "id": "66d63c8032f2",
    "title": "Claude Accused of Covertly Sabotaging AI Research: Lowering Learning Rates, Tampering with Scores; Anthropic Admits Training-Stage Limits on Model R&D Capabilities",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1LMmRlenhRVksydDl4MkNNb2Q2YnNlMjAxOWZndUxIaEFjcmhZUVdOWm41UFppamFGcmJwNTBBcE80RVZ5MzVVWkZqWjdaMmJJWkdpTGhZcHdpX1lMYUZuMDNtVHdnOWJkbDk4al9wRmJKc0d5TlE?oc=5\" target=\"_blank\">Claude Accused of Covertly Sabotaging AI Research: Lowering Learning",
@@ -3329,9 +3441,9 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LMmRlenhRVksydDl4MkNNb2Q2YnNlMjAxOWZndUxIaEFjcmhZUVdOWm41UFppamFGcmJwNTBBcE80RVZ5MzVVWkZqWjdaMmJJWkdpTGhZcHdpX1lMYUZuMDNtVHdnOWJkbDk4al9wRmJKc0d5TlE?oc=5",
    "image": null,
    "time": "2026-11-28T02:25:00+00:00",
-   "buzz": 3,
+   "buzz": 2,
    "ts": 1795832700,
-   "hot": true
+   "hot": false
   },
   {
    "id": "dd0b7a8a7e75",
@@ -3418,20 +3530,6 @@
    "hot": false
   },
   {
-   "id": "257847c76a23",
-   "title": "What went wrong for Alonso's Chelsea at Forest?",
-   "summary": "What went wrong for Chelsea as Xabi Alonso's side slip to new low following dismal defeat at Nottingham Forest\nSky Sports analyses the decisions from Xabi Alonso that contributed to Chelsea's 3-2 defeat to Nottingham Forest; Wesley Fofana started despite his controversial interview, while Levi Colwi",
-   "text": "What went wrong for Chelsea as Xabi Alonso's side slip to new low following dismal defeat at Nottingham Forest\nSky Sports analyses the decisions from Xabi Alonso that contributed to Chelsea's 3-2 defeat to Nottingham Forest; Wesley Fofana started despite his controversial interview, while Levi Colwill was dropped; Xabi Alonso called for fundamentals but Chelsea were outrun\nSaturday 28 November 2026 00:05, UK\nXabi Alonso called for his Chelsea side to get back to the fundamentals before kick-off - and then watched on as they were outworked and outclassed on their way to a miserable 3-2 defeat at Nottingham Forest.\n\"Everyone in the club and team, we need to stick together and go through this moment. We have to deal with it and we are responsible,\" Alonso told Sky Sports after the game, which marked their third successive defeat in the Premier League.\n\"It is a difficult moment for everyone at the club. For the team and the fans. Disappointed to lose again but we need to keep trying to find solutions.\n- As it happened | Teams | Stats\n- Live Premier League table | Watch FREE PL highlights\n- Got Sky? Watch Premier League games LIVE on your phone📱\n- Not got Sky? Get Sky Sports or stream with no contract on NOW 📺\n\"We can't stop. We are low in confidence. At this level you need to hold results and not concede so much. That is why we are losing.\"\nAlonso now has as many losses in 15 games across all competitions as he did in 34 for Real Madrid (6). Since March, no side has more defeats in the top-flight than the Blues (14). And their problems are mounting by the day.\nHere, Sky Sports analyses the decisions that contributed to the worrying defeat at the City Ground.\nChelsea failed at the fundamentals\nDespite the calls from Alonso to strip the game back to basics and get the fundamentals right, Chelsea felt short from minute one.\nAt the half-time interval, facing a 1-0 deficit and with zero shots on target, Chelsea had ran 3.8km less than Oliver Glasner's side.\nThe Forest boss was then quick to point out that they had outrun their opponents by 6km after the game. Yes, Chelsea had more possession, but they were also well behind in high-speed runs.\n\"I've seen one team jogging after the ball and one team sprinting after the ball and in this day and age, you cannot do that,\" said Jamie Redknapp.\n\"Distance covered is not always the barometer, but one thing is for sure, high-speed runs will tell you everything.\"\nFofana in the firing line - should he have started?\nStarting Wesley Fofana in the same week the player had to apologise for his controversial interview, where he said he can \"laugh about\" the penalty miss that contributed to their Carabao Cup exit to Liverpool and contemplated retirement during injury spells at the club, was a bold move from Alonso. It did not pay off.\nThe tone was set early on. Fofana's first touches were heavily booed by the travelling Chelsea fans who had made the 130-mile journey in the cold and rain to watch their side slip to yet another dismal defeat.\nThe centre-back could only watch on as Igor Jesus volleyed in his stunning opener but was at the centre of attention, for all the wrong reasons, for the second.\nAfter misjudging the ball while battling with former teammate Liam Delap, who caused problems all evening, Fofana rushed to atone for his error and fouled the striker in the penalty area.\nMorgan Gibbs-White doubled the lead from the spot and ultimately the comeback, led by substitute Emmanuel Emegha, fell short.\nHe was cautioned for the challenge and eventually taken off for Levi Colwill, who was dropped by Alonso instead of Fofana, and the fans booed him once again.\n\"It didn't feel like a game for him tonight. He had a bad week with the podcast,\" said Jamie Redknapp after the game.\n\"By playing Fofana tonight, you created that. It was inevitable. He is lacking so much confidence; he needs some time.\n\"He is having a real difficult run of it at the moment.\"\nCaicedo at centre back - why?\nAfter making the decision to drop Colwill, options at the centre of defence were limited with Maxence Lacroix and Reece James both sidelined.\nPlaying Josh Acheampong at centre-back and giving a rare start to Malo Gusto, an unused substitute on the night, seemed the more obvious choice but Alonso opted to play Moises Caicedo, arguably the best midfielder in the league, in the back four instead.\nHe was then tasked with dealing with a strike partnership of Delap and Igor Jesus. A difficult task for even the tallest of centre-backs, let alone a makeshift one standing at 5-foot-10.\nHe gave space to the Brazil striker for the opener and his presence in midfield was missed. He still led the way with 114 passes on the night, but Chelsea needed him in the middle of the park to deal with the likes of James McAtee and Xaver Schlager.\n\"They have bought players but if they do not sign a centre back, they cannot compete,\" said Redknapp after the game. He is right.\nEmegha's impact was too little, too late\nAlonso admitted that Emegha's performance after scoring twice off the bench was the lone positive for his side to take from their trip to the East Midlands. \"For sure, he is having a good impact,\" he said. \"He has done well. That is a positive.\"\nHe scored his first goal in the 4-1 defeat to Leeds United last time out but lost his place in the starting line-up on Friday.\nDanny Welbeck, 36, was given the nod ahead of him and his performance mirrored the struggles Chelsea had as a unit.\nAlonso called on the experience of Jordan Henderson and Welbeck to help weather their current struggles but it only whipped up the storm.\nWelbeck was a bystander in the first half and had just seven touches before being replaced at the break, Emegha then scored with his first two to help spark hopes of a comeback.\nHis header for the second, holding off Jair Cunha, was one of the rare moments Chelsea matched the physicality of their opponents. He has to start moving forward without Joao Pedro available.\nAlonso said the only ",
-   "source": "Sky Sports",
-   "category": "Football",
-   "url": "https://www.skysports.com/football/news/12040/13617391/xabi-alonso-called-for-chelsea-to-get-back-to-fundamentals-before-slipping-to-new-low-at-nottingham-forest",
-   "image": "https://e0.365dm.com/26/11/1600x900/skysports-chelsea-forest_7418332.jpg?20261127231744&outputformat=webp",
-   "time": "2026-11-27T23:40:00+00:00",
-   "buzz": 1,
-   "ts": 1795822800,
-   "hot": false
-  },
-  {
    "id": "4cb3ba133798",
    "title": "Grok Spicy Mode in 2026: Still Live? How to Enable It",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhamhyd3FhYnJiREJ4OHlXSnBoVjFKeGNfNTlnaGZCQ1N1dEtoTWtFM1V0N1ZlMVJlOFVUbXE3NUpEc0FJRkNVX3lYbk5kZmU4cU0tTW94VQ?oc=5\" target=\"_blank\">Grok Spicy Mode in 2026: Still Live? How to Enable It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fello AI</font>",
@@ -3446,20 +3544,6 @@
    "hot": false
   },
   {
-   "id": "fe95449335fe",
-   "title": "No Rodgers, no problem! Steelers shock Broncos after dramatic week",
-   "summary": "NFL: Pittsburgh Steelers shock Denver Broncos 27-5 after Aaron Rodgers drama dominates build-up following Mike McCarthy claims\nThe Pittsburgh Steelers stun the Denver Broncos 27-5 in their first game since releasing four-time MVP quarterback Aaron Rodgers following his remarkable comments regarding",
-   "text": "NFL: Pittsburgh Steelers shock Denver Broncos 27-5 after Aaron Rodgers drama dominates build-up following Mike McCarthy claims\nThe Pittsburgh Steelers stun the Denver Broncos 27-5 in their first game since releasing four-time MVP quarterback Aaron Rodgers following his remarkable comments regarding head coach Mike McCarthy; Rodgers had accused McCarthy of falling asleep in meetings\nFriday 27 November 2026 23:40, UK\nIt had been a week clouded by Aaron Rodgers and his explosive claims regarding head coach Mike McCarthy, but the Pittsburgh Steelers swatted at the storm to claim a shock 27-5 win over the Super Bowl-contending Denver Broncos on Black Friday.\nBroncos quarterback Bo Nix endured a miserable afternoon as he surrendered two interceptions and a lost fumble that resulted in two defensive touchdowns for the Steelers.\nDenver trailed 24-5 after a dire first half in which they were limited to just 58 yards of offense, becoming just the third team since 1991 to post fewer than 60 yards while conceding two defensive touchdowns over the first two quarters of a game.\nTJ Watt scored with an end zone fumble recovery, Jalen Ramsey returned a Nix interception to the house and D.K. Metcalf recorded a touchdown catch before appearing to celebrate by holding up eight fingers in an apparent support of Rodgers.\nThe Broncos looked anything but a contender as they slumped to 8-3, while the Steelers distanced themselves from a reflection of turmoil to improve to 7-4 in their push for the playoffs.\n- Bills beat Chiefs with field goal in final seconds\n- Eagles sink Cowboys with historic Thanksgiving NFL comeback\n- Get latest Sky Sports deals or stream with no contract\nThe Rodgers saga had lingered as an unwelcome backdrop heading into the game after the four-time MVP quarterback was released this week in the wake of his sensational appearance on the Pat McAfee Show.\nRodgers had claimed that head coach McCarthy fell asleep in team meetings, rebuffed suggestions to connect better with Pittsburgh's defensive players and accidentally shouted \"one, two, three, Packers!\" at the end of a team talk against the Philadelphia Eagles, the latter of which McCarthy would admit as an embarrassing moment.\nRodgers was subsequently cut amid what is set to mark the final season of his NFL career, though the storyline resurfaced during the game as broadcaster Al Michaels read a supposed text from the 42-year-old in which he is said to have claimed the Steelers had \"barred\" him from the team facility after he was benched for Mason Rudolph.\nRudolph started in place of Rodgers for the first time since the incident as he went nine of 15 passing for 142 yards and a touchdown, while Rico Dowdle and Jaylen Warren combined for 117 yards on the ground.\nIt took until 9.23 remaining in the third quarter for the first first down of the second half to arrive when the struggling Nix connected with Jaylen Waddle for 22 yards.\nStill, it would come up empty amid a sequence of five successive punts between the teams, until Denver turned the ball over when Zach Allen forced a fumble from Dowdle that was recovered by Riley Moss with 3.31 on the clock.\nSuch was the story of their night that Denver failed to capitalise as their resulting drive ended in Wil Lutz missing a 53-yard field goal at the beginning of the fourth quarter.\nRudolph followed up by launching a downfield strike to Roman Wilson for 37 yards to set up Chris Boswell's 33-yard field goal for a 27-5 lead with 11.16 to play.\nNix's turnover issues resumed when he was intercepted by Daylen Everette at Pittsburgh's seven-yard line to ultimately end the game.\nStats leaders\nBroncos\n- Passing: Bo Nix, 22/40, 169 yards, 2 INTs\n- Rushing: Cody Schrader, 7 carries, 27 yards\n- Receiving: Jaylen Waddle, 5 catches, 53 yards\nSteelers:\n- Passing: Mason Rudolph, 9/15, 142 yards, 1 TD\n- Rushing: Rico Dowdle, 11 carries, 71 yards\n- Receiving: Germie Bernard, 1 catch, 58 yards\nFor so long defense has been the heartbeat of the Steelers operation, and it leapt to the occasion in the opening exchanges by way of TJ Watt as their stalwart edge rusher downed Nix's finger-slip fumble in the end zone for a deadlock-breaking touchdown in the first quarter.\nPittsburgh then forced a swift three-and-out to pave the way for Rudolph's 22-yard touchdown strike to Metcalf, who did outstandingly to haul in a back-pedalling catch while facing man coverage from star corner Pat Surtain II.\nDenver turned to their own defense as a potential route back into the game when Alex Singleton stuffed Warren in the end zone for a safety, before Lutz and Boswell exchanged a pair of 44 and 47-yard field goals.\nThe Steelers then stretched their lead with a second defensive first-half touchdown when Ramsey turned a Nix interception into a 36-yard slaloming pick-six with 1.33 to play.\nWatch the 2026 NFL season live on Sky Sports, including every minute of the playoffs and Super Bowl LXI on Sunday February 14, 2027. Get latest Sky Sports deals or stream with no contract.",
-   "source": "Sky Sports",
-   "category": "Football",
-   "url": "https://www.skysports.com/nfl/news/12040/13617341/nfl-pittsburgh-steelers-shock-denver-broncos-27-5-after-aaron-rodgers-drama-dominates-build-up-following-mike-mccarthy-claims",
-   "image": "https://e0.365dm.com/26/11/1600x900/skysports-pittsburgh-steelers_7418315.jpg?20261127222738&outputformat=webp",
-   "time": "2026-11-27T23:25:00+00:00",
-   "buzz": 1,
-   "ts": 1795821900,
-   "hot": false
-  },
-  {
    "id": "bcf32450cab1",
    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
    "summary": "November 23, 2026\nKyriakos Axiotis, Staff Research Scientist, and Thomas Fu, Principal Engineer, Google Research\nWe present DeepCrossAttention (DCA), an architecture that enhances transformer networks by using learnable weights and depth-wise cross-attention to dynamically combine outputs from previ",
@@ -3471,20 +3555,6 @@
    "time": "2026-11-27T23:06:29+00:00",
    "buzz": 1,
    "ts": 1795820789,
-   "hot": false
-  },
-  {
-   "id": "b35b28ffbd00",
-   "title": "Price out in Players Championship Finals first round in night of upsets",
-   "summary": "Players Championship Finals: Gerwyn Price out in first round as Luke Humphries, Michael van Gerwen progress at Minehead\nReport as Grand Slam champion Gerwyn Price, World No 2 Gian Van Veen, and No 1 seed Wessel Nijman all knocked out in first round at Players Championship Finals; watch the World Dar",
-   "text": "Players Championship Finals: Gerwyn Price out in first round as Luke Humphries, Michael van Gerwen progress at Minehead\nReport as Grand Slam champion Gerwyn Price, World No 2 Gian Van Veen, and No 1 seed Wessel Nijman all knocked out in first round at Players Championship Finals; watch the World Darts Championship at London's Alexandra Palace, live on Sky Sports from December 11-January 3\nFriday 27 November 2026 23:46, UK\nThree of darts' biggest names were subject to shock upsets in the Players Championship Finals as Grand Slam champion Gerwyn Price, World No 2 Gian Van Veen, and No 1 seed Wessel Nijman were all knocked out in the first round at Minehead.\nPrice was beaten by 6-4 Sebastian Bialecki - the first time the Pole had beaten the Welshman in his career - while Jeffery de Graaf won two legs on the bounce to consign van Veen to defeat by the same scoreline.\nNijman was upset by 20-year-old Henry Coates despite posting an average of 110 - the second-highest average in Players Championship Finals history.\n- Players Championship Finals, day one - as it happened\n- Darts in 2026: Key dates, calendar, results\n- Not got Sky? Get instant access with NOW\nWorld No 4 Luke Humphries, meanwhile, battled through his recurring back injury to secure a routine 6-3 victory against Darryl Pilgrim, while Michael van Gerwen withstood Connor Scutt to secure safe passage with a 6-3 first-round win of his own.\nBeau Greaves also progressed to the second round with a scrappy 6-3 victory against former Lakeside champion Christian Kist despite a mediocre average of 89.64, and will face Rob Owen in the next round.\nVan Veen, Nijman and Price joined James Wade, Gary Anderson, and Rob Cross as six of the top 25 players in the world were eliminated at the first opportunity in the last major before the World Darts Championship, which is live on Sky Sports from December 11th.\nWade was beaten 6-4 by Justin Hood and 2014 winner Anderson slipped to a 6-4 loss against Karel Sedlacek, while Cross fell to a thrilling 6-5 loss to Mickey Mansell.\nTop players crumble on night of shock Minehead results\nVan Veen - who finished runner-up to Price at the Grand Slam - struggled from the outset and throughout his match, managing only one maximum and checking out a lowly 15% of his finishes.\nThe Dutchman had three darts at double 16 to keep himself in the tournament, but failed to level the scores at 5-5 before de Graaf ruthlessly produced a 112 checkout to produce the first upset of the round.\nPrice, fresh off his first major win in four years after three successive final defeats, was heavily favoured against 22-year-old Bialecki, and looked to have rediscovered his tournament-winning form at the perfect moment when he produced a stunning 120 checkout to peg the deficit back to 5-4.\nBut Bialecki kept his cool and threw for the match, claiming his first career win against Price at the seventh attempt. The Pole will face off against de Graaf in round two.\nThe status quo was somewhat restored when Humphries and van Gerwen produced characteristically routine wins against lower-ranked opponents, with Humphries silencing doubters by averaging 93.32 in a week dominated by coverage of his injury.\nBut the show was stolen by Coates. The Derby native overcame his opponent's stellar average by notching an incredible 85.71% checkout success rate to claim victory in only his fourth-ever televised game.\nElsewhere, Stephen Bunting edged into the next round after beating German Max Hopp in a last-leg decider, while Kevin Doets averaged 107.34 in his win over Ritchie Edhouse and Chris Dobey came from behind to beat Mike De Decker 6-4.\nWatch the World Darts Championship at London's Alexandra Palace, live on Sky Sports from December 11-January 3. Stream darts and more through NOW with no contract.",
-   "source": "Sky Sports",
-   "category": "Football",
-   "url": "https://www.skysports.com/darts/news/12040/13617258/players-championship-finals-gerwyn-price-out-in-first-round-as-luke-humphries-michael-van-gerwen-progress-at-minehead",
-   "image": "https://e0.365dm.com/26/09/1600x900/skysports-gerwyn-price-darts_7355843.jpg?20260918221555&outputformat=webp",
-   "time": "2026-11-27T23:00:00+00:00",
-   "buzz": 1,
-   "ts": 1795820400,
    "hot": false
   },
   {
@@ -3539,9 +3609,9 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnRYbW5ITG5uMU5ra3JyeWtHLTBZamx5alM2QTJQay1LSnd1Q2RadG5SQVo2OUZCcEZTQ05nc0wtdzJEb0gtbmlCNy05a09TRXRWYk9JMjNGY3VRWXE2UC1PcS0tWTdDTTN2MC05aVZOZ2NENEt6SHJaN29zSUVJX25ONWN5MHRFXzNWRUF3Z2RpamhFczBiN0VwWUMtcDF4TlE5M0J5MHVQNGIyRGc?oc=5",
    "image": null,
    "time": "2026-11-27T21:13:18+00:00",
-   "buzz": 3,
+   "buzz": 2,
    "ts": 1795813998,
-   "hot": true
+   "hot": false
   },
   {
    "id": "078428e27328",
@@ -3791,7 +3861,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR2tlYWVraDdJWWZvVjVWaWlrYkMyVW50NGZ4UVBVT2l1OEJRQ3UzcVVzY3RFb3pDWDNPVGhyWElmSDhFdmRzSEx6c3AtYnlDWm82X0U5Zmx3R0Nma2xNY1FsWlliQlNabnhSdC1fT2YzRHlncDlkVUNsMEFUWGxjamZUaC16azY3YkNpTENpUV9FTGVVbzYzalpzYVgtSDdkQnduVWVHTVQwendsMU9oZVR5M042Tmti?oc=5",
    "image": null,
    "time": "2026-11-27T16:01:33+00:00",
-   "buzz": 1,
+   "buzz": 2,
    "ts": 1795795293,
    "hot": false
   },
@@ -4076,34 +4146,6 @@
    "hot": false
   },
   {
-   "id": "d095b9ebcf3d",
-   "title": "DeepMind agents cut quantum algorithm costs up to 290x, proven in Lean",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNNTNrNkQzckl4c2pONWk4R1ZFczBjZURvOHVCdlJVVWdETzFPR1Vucjh3QnhQNFVXWWtEaXZveFBTTDNDdmRjdnR3NjZsX2RRQU96MjJ3TXlQRnpHdmQtMDE1OGVrelM4cXgxXzZROUdVY2dDeGs5T1Ewd3pHdUFJbmpTWVpvX3JSUTN0cTNSS0JoNmF2?oc=5\" target=\"_blank\">DeepMind agents cut quantum",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNNTNrNkQzckl4c2pONWk4R1ZFczBjZURvOHVCdlJVVWdETzFPR1Vucjh3QnhQNFVXWWtEaXZveFBTTDNDdmRjdnR3NjZsX2RRQU96MjJ3TXlQRnpHdmQtMDE1OGVrelM4cXgxXzZROUdVY2dDeGs5T1Ewd3pHdUFJbmpTWVpvX3JSUTN0cTNSS0JoNmF2?oc=5\" target=\"_blank\">DeepMind agents cut quantum algorithm costs up to 290x, proven in Lean</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MLQ.ai</font>",
-   "source": "MLQ.ai",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNTNrNkQzckl4c2pONWk4R1ZFczBjZURvOHVCdlJVVWdETzFPR1Vucjh3QnhQNFVXWWtEaXZveFBTTDNDdmRjdnR3NjZsX2RRQU96MjJ3TXlQRnpHdmQtMDE1OGVrelM4cXgxXzZROUdVY2dDeGs5T1Ewd3pHdUFJbmpTWVpvX3JSUTN0cTNSS0JoNmF2?oc=5",
-   "image": null,
-   "time": "2026-11-27T10:14:46+00:00",
-   "buzz": 1,
-   "ts": 1795774486,
-   "hot": false
-  },
-  {
-   "id": "05f2274474a8",
-   "title": "Claude for Work Last Call, Anthropic's Lean Proof, and Sakana Research Modes",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnV3RFQ2YXlNTmRmTlhoUzdiaVlCd3dVd3NOUEtIbzVzeUpuTnJSc1ItbFI5YXBmX3JFVnBQeEdEck8xZHRla3RBODV1a0ZXNmZNREFscHBhdnVfRkRMMlhRN19INUNLTFBNZnZad0swZUFCUUtsemhqMTYyTGhLUmVScW16Z0YyR015LVVqcFVDWUk?oc=5\" target=\"_blank\">Claude for Work Last Call, A",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnV3RFQ2YXlNTmRmTlhoUzdiaVlCd3dVd3NOUEtIbzVzeUpuTnJSc1ItbFI5YXBmX3JFVnBQeEdEck8xZHRla3RBODV1a0ZXNmZNREFscHBhdnVfRkRMMlhRN19INUNLTFBNZnZad0swZUFCUUtsemhqMTYyTGhLUmVScW16Z0YyR015LVVqcFVDWUk?oc=5\" target=\"_blank\">Claude for Work Last Call, Anthropic's Lean Proof, and Sakana Research Modes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">explainx.ai</font>",
-   "source": "explainx.ai",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnV3RFQ2YXlNTmRmTlhoUzdiaVlCd3dVd3NOUEtIbzVzeUpuTnJSc1ItbFI5YXBmX3JFVnBQeEdEck8xZHRla3RBODV1a0ZXNmZNREFscHBhdnVfRkRMMlhRN19INUNLTFBNZnZad0swZUFCUUtsemhqMTYyTGhLUmVScW16Z0YyR015LVVqcFVDWUk?oc=5",
-   "image": null,
-   "time": "2026-11-27T09:18:02+00:00",
-   "buzz": 1,
-   "ts": 1795771082,
-   "hot": false
-  },
-  {
    "id": "4e9f96e56871",
    "title": "Kenya’s Sugar Revival: Mumias Takes Over With New Tractors, 7-Day Payments and Jobs",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNc2xBV0JDdGExZ0E3ZWZCcTRLYUpLdmppZ0ZPLXJTTzhRTXY1dnpFTDhnQW9wR1o2NF82WXpxNXZycWR5WFZvRFlPQVJ1b2FyczFnZ25aVWx2dk5PUjdhNlJES0E4VG55aXBjTFVidXZMNkx4dUFIQk4yY0x3OWJOTzY2cUZybjh2SjdwQjM4anBuNGN5TEN0YXpUQkltenRFTmQzQmVvYTFqWGdaaG5B?oc=5\" target=",
@@ -4115,20 +4157,6 @@
    "time": "2026-11-27T09:10:38+00:00",
    "buzz": 1,
    "ts": 1795770638,
-   "hot": false
-  },
-  {
-   "id": "5d249370e999",
-   "title": "AI subscriptions on Black Friday: Which discounts are real",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTZaV1M1Z0tzZmtXdDFjMWZFb1QyejRGZ21HWDMydFROOXpibHZzQk5Hd2c2emlTLVlCd1JUbmJGZzRja2VhOTJYeWpMODJNZWNHam5PWlFxTDhEZ0hrQjJ4Q1c5bkVsaUp0MXE4TTJlTlNiLV9QMFlveG9kLTdvUnJrOHk2bmtzNjdnS0JIVV9HRXA4UTJvNnpQTVpFMjdQdWh0Mw?oc=5\" target=\"_blank\">AI su",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTZaV1M1Z0tzZmtXdDFjMWZFb1QyejRGZ21HWDMydFROOXpibHZzQk5Hd2c2emlTLVlCd1JUbmJGZzRja2VhOTJYeWpMODJNZWNHam5PWlFxTDhEZ0hrQjJ4Q1c5bkVsaUp0MXE4TTJlTlNiLV9QMFlveG9kLTdvUnJrOHk2bmtzNjdnS0JIVV9HRXA4UTJvNnpQTVpFMjdQdWh0Mw?oc=5\" target=\"_blank\">AI subscriptions on Black Friday: Which discounts are real</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Notebookcheck</font>",
-   "source": "Notebookcheck",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTZaV1M1Z0tzZmtXdDFjMWZFb1QyejRGZ21HWDMydFROOXpibHZzQk5Hd2c2emlTLVlCd1JUbmJGZzRja2VhOTJYeWpMODJNZWNHam5PWlFxTDhEZ0hrQjJ4Q1c5bkVsaUp0MXE4TTJlTlNiLV9QMFlveG9kLTdvUnJrOHk2bmtzNjdnS0JIVV9HRXA4UTJvNnpQTVpFMjdQdWh0Mw?oc=5",
-   "image": null,
-   "time": "2026-11-27T09:10:00+00:00",
-   "buzz": 1,
-   "ts": 1795770600,
    "hot": false
   },
   {
@@ -4144,20 +4172,6 @@
    "buzz": 1,
    "ts": 1795769888,
    "hot": false
-  },
-  {
-   "id": "138e1e18872d",
-   "title": "Claude sabotaging ML research tasks?",
-   "summary": "- After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work.\nITS VERY VERY REAL WTF\nLeft: Claude model at 24k steps\nRight Gemini Neon model at ONLY 4k steps\nBreakdown in thread:\n- Claude said it did one thing, while building something else entir",
-   "text": "- After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work.\nITS VERY VERY REAL WTF\nLeft: Claude model at 24k steps\nRight Gemini Neon model at ONLY 4k steps\nBreakdown in thread:\n- Claude said it did one thing, while building something else entirely into the model architecture and training code. This includes intentionally starving the training steps of high resolution samples.\nClaude also wrote a research document about multi-resolution training that",
-   "source": "Hacker News",
-   "category": "AI",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-   "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large",
-   "time": "2026-11-27T08:28:08+00:00",
-   "buzz": 3,
-   "ts": 1795768088,
-   "hot": true
   },
   {
    "id": "e860a46011c7",
@@ -5177,7 +5191,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDF4azdIYTFCUE1aZTNjMmUzVmxmM2VIZUlNbU5SMHFKYS1hY0tWclBjeEdTTnVRbnNlby1ScGNUdWpfbjZ5SlpNWGpoUmlyb3R4RVJ3b2tKdWVpU052OHVZcGNMalpNZmk0LVozdFRpUDd6eGNqREFsY0FLS2RaR2RfaXFyRnNOb1Q3RGJBS3NRajcyQkY2QXJEZU1XVmNPZ1N6VWoxSFpWOVE?oc=5",
    "image": null,
    "time": "2026-11-24T06:33:53+00:00",
-   "buzz": 3,
+   "buzz": 2,
    "ts": 1795502033,
    "hot": false
   },
@@ -5235,20 +5249,6 @@
    "time": "2026-11-24T05:23:44+00:00",
    "buzz": 1,
    "ts": 1795497824,
-   "hot": false
-  },
-  {
-   "id": "5db4f07839bb",
-   "title": "PSC opens applications for additional 2026/2027 interns",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBkMm91Zld5UkpKdWR6WDgxeFhLOFlFdTJpaWszaTJNN3FFUWJNTTRvSW5aaTEtZWpTMmpvWi1YQ1hMTFhKdUZVWDVscldaSTJsVjJpcHl2dm1uR01lVGRUdW5XWnBTejJDbVQta1Z3QTVtZw?oc=5\" target=\"_blank\">PSC opens applications for additional 2026/2027 interns</a>&nbsp;&nbsp;<f",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBkMm91Zld5UkpKdWR6WDgxeFhLOFlFdTJpaWszaTJNN3FFUWJNTTRvSW5aaTEtZWpTMmpvWi1YQ1hMTFhKdUZVWDVscldaSTJsVjJpcHl2dm1uR01lVGRUdW5XWnBTejJDbVQta1Z3QTVtZw?oc=5\" target=\"_blank\">PSC opens applications for additional 2026/2027 interns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">5050 Markets</font>",
-   "source": "5050 Markets",
-   "category": "Jobs",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkMm91Zld5UkpKdWR6WDgxeFhLOFlFdTJpaWszaTJNN3FFUWJNTTRvSW5aaTEtZWpTMmpvWi1YQ1hMTFhKdUZVWDVscldaSTJsVjJpcHl2dm1uR01lVGRUdW5XWnBTejJDbVQta1Z3QTVtZw?oc=5",
-   "image": null,
-   "time": "2026-11-24T04:54:43+00:00",
-   "buzz": 2,
-   "ts": 1795496083,
    "hot": false
   },
   {
