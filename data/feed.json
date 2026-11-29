@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:56:30.019871+00:00",
+ "updated": "2026-11-29T04:01:51.909255+00:00",
  "items": [
   {
    "id": "be223a8dbfd9",
@@ -13,6 +13,62 @@
    "time": "2026-11-29T09:00:00+00:00",
    "buzz": 1,
    "ts": 1795942800,
+   "hot": false
+  },
+  {
+   "id": "925310d8ad64",
+   "title": "Domestic abuse survivors find strength through boxing",
+   "summary": "Domestic abuse survivors find strength through boxing\nNewsFeed\nDomestic abuse survivors find strength through boxing\nSome of the women taking part in this boxing match are survivors of domestic abuse. They have completed an intensive training programme run by nonprofit Fight Forward, which uses boxi",
+   "text": "Domestic abuse survivors find strength through boxing\nNewsFeed\nDomestic abuse survivors find strength through boxing\nSome of the women taking part in this boxing match are survivors of domestic abuse. They have completed an intensive training programme run by nonprofit Fight Forward, which uses boxing to help survivors heal from trauma and rebuild the confidence they lost.\nPublished On 29 Nov 2026",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795922940.jpg?resize=1920%2C1080&quality=80",
+   "time": "2026-11-29T03:29:43+00:00",
+   "buzz": 1,
+   "ts": 1795922983,
+   "hot": false
+  },
+  {
+   "id": "76b850237aa1",
+   "title": "Netanyahu proposes rotational govt as he fights for survival",
+   "summary": "Netanyahu proposes rotational govt as he fights for survival\nNewsFeed\nNetanyahu proposes rotational govt as he fights for survival\nA last-minute proposal from Israel’s caretaker prime minister Benjamin Netanyahu to share Israel’s premiership with Gadi Eisenkot faces widespread opposition from Eisenk",
+   "text": "Netanyahu proposes rotational govt as he fights for survival\nNewsFeed\nNetanyahu proposes rotational govt as he fights for survival\nA last-minute proposal from Israel’s caretaker prime minister Benjamin Netanyahu to share Israel’s premiership with Gadi Eisenkot faces widespread opposition from Eisenkot’s potential coalition partners. The two are due to meet on Sunday. Al Jazeera’s Nour Odeh reports.\n.\nPublished On 29 Nov 2026",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-03.02.58-1795921477.png?resize=1200%2C675",
+   "time": "2026-11-29T03:07:13+00:00",
+   "buzz": 1,
+   "ts": 1795921633,
+   "hot": false
+  },
+  {
+   "id": "836b0c7bb6e5",
+   "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+   "summary": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’\nNewsFeed\nZelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’\nUkrainian President Volodymyr Zelenskyy tells Al Jazeera Kyiv is ready for a ceasefire along current front lines to allow for peace talks, but says he will not acc",
+   "text": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’\nNewsFeed\nZelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’\nUkrainian President Volodymyr Zelenskyy tells Al Jazeera Kyiv is ready for a ceasefire along current front lines to allow for peace talks, but says he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.\nPublished On 29 Nov 2026",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675",
+   "time": "2026-11-29T03:03:48+00:00",
+   "buzz": 1,
+   "ts": 1795921428,
+   "hot": false
+  },
+  {
+   "id": "df59d350cd3e",
+   "title": "Kenya and DR Congo end diplomatic freeze, agree to reopen embassies",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNbExsbmFzSE1ZTjVlS1BCbG0tcFBwSTVsSTgwSlI3S2VabVVzeDc5WHBqRFYwRm9WdmhXOElVbk56OWlzVUM3MldhQlpXSFVuVk9OZ1otSXRZd0k5RjVQVFhTWTliMmZPcXJVam5KWnh2V0Q0NEphVlBhQ3JaMnN3RTBMcTdRZm8tbWV2dWw0VC1PSlFpUE15Y1hHNGJaNVYxY2lVX1hKYVY2VHJrRXQ3SzVRaGpySlE?oc",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNbExsbmFzSE1ZTjVlS1BCbG0tcFBwSTVsSTgwSlI3S2VabVVzeDc5WHBqRFYwRm9WdmhXOElVbk56OWlzVUM3MldhQlpXSFVuVk9OZ1otSXRZd0k5RjVQVFhTWTliMmZPcXJVam5KWnh2V0Q0NEphVlBhQ3JaMnN3RTBMcTdRZm8tbWV2dWw0VC1PSlFpUE15Y1hHNGJaNVYxY2lVX1hKYVY2VHJrRXQ3SzVRaGpySlE?oc=5\" target=\"_blank\">Kenya and DR Congo end diplomatic freeze, agree to reopen embassies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Nation</font>",
+   "source": "Daily Nation",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbExsbmFzSE1ZTjVlS1BCbG0tcFBwSTVsSTgwSlI3S2VabVVzeDc5WHBqRFYwRm9WdmhXOElVbk56OWlzVUM3MldhQlpXSFVuVk9OZ1otSXRZd0k5RjVQVFhTWTliMmZPcXJVam5KWnh2V0Q0NEphVlBhQ3JaMnN3RTBMcTdRZm8tbWV2dWw0VC1PSlFpUE15Y1hHNGJaNVYxY2lVX1hKYVY2VHJrRXQ3SzVRaGpySlE?oc=5",
+   "image": null,
+   "time": "2026-11-29T03:00:00+00:00",
+   "buzz": 1,
+   "ts": 1795921200,
    "hot": false
   },
   {
@@ -30,6 +86,20 @@
    "hot": false
   },
   {
+   "id": "ba3dbc585720",
+   "title": "Google halts 'illegal construction' of Belgian AI data centre",
+   "summary": "Google halts 'illegal construction' of Belgian AI data centre\n- Published\nGoogle has halted what Belgian authorities called the \"illegal construction\" of an artificial intelligence (AI) data centre.\nThe US technology company said it had paused the works in Farciennes \"pending additional guidance\".\nT",
+   "text": "Google halts 'illegal construction' of Belgian AI data centre\n- Published\nGoogle has halted what Belgian authorities called the \"illegal construction\" of an artificial intelligence (AI) data centre.\nThe US technology company said it had paused the works in Farciennes \"pending additional guidance\".\nThe firm is accused of not having the correct planning permission - a \"major offence\", according to Wallonia government spokesperson Nicolas Yernaux.\nIn a statement, Google said \"we have operated in Belgium for over 15 years and remain committed to complying with local laws\".\nThere is a growing backlash against the construction of the data centres at the heart of the AI boom over concerns about the amount of energy they consume.\nThis particular project has been locked in litigation for months after Google applied to amend the terms of its planning permission.\nAccording to local media, the tech company sought to change its proposed cooling system from air cooling to a method which would draw water from the nearby River Sambre.\nRegional officials refused this application, however work on the site continued, prompting concerns by people living nearby and environmental groups.\n\"That Google continues to build without a permit is disrespectful to the environment, local residents, and the law,\" said Joeri Thijs from Greenpeace Belgium.\n\"The consequences of the climate crisis will only increase. In this context, the construction of energy-guzzling data centres cannot remain under the radar,\" he added.\nA court hearing is scheduled to hear the case in the new year.\nThere are around 13,500 data centres around the world with 54 located in Belgium, according to Data Center Map which tracks operational and pre-operational sites.\nThe US has more than 5,200 such centres, the most of any country. Their proliferation became a hot topic during the mid-term elections with three states electing Democrat senators and governors who called for tighter regulation on data centres.\nRelated topics\n  - Published6 November\n  - Published3 November",
+   "source": "BBC World",
+   "category": "World",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+   "time": "2026-11-29T02:28:05+00:00",
+   "buzz": 1,
+   "ts": 1795919285,
+   "hot": false
+  },
+  {
    "id": "a79f8bf9d65d",
    "title": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTYyMUJCRF9uMjR4RnJ0bUZ1LWJuVnVqenRCbTM0VWJtUDRwSG9tRVc3ZG9NeVFXNWx2cW5OTzNuUW85RGdyMk1GdkwxSk9oTm9ybnlMT3RnVFpObE5yaDZkNW9IS1E1Vk84YWRrTWxwU1czeEVoRWxfbHhoRDNSZjJZaklQWGd2dDc1SWtBLWNxdmZXaGRpRm1rd3Vwck1nMFZRZGFGLVNCOEd3R3B1Ykln?oc=5\" tar",
@@ -41,6 +111,20 @@
    "time": "2026-11-29T02:27:39+00:00",
    "buzz": 1,
    "ts": 1795919259,
+   "hot": false
+  },
+  {
+   "id": "f873d13ab8c1",
+   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "summary": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty\n- Published\nTaiwan's main opposition party held key mayoral seats in Taipei, but posted significant losses elsewhere in crucial local elections on Saturday.\nChiang Wan-an of the Kuomintang (KMT), which favours closer ties with Chi",
+   "text": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty\n- Published\nTaiwan's main opposition party held key mayoral seats in Taipei, but posted significant losses elsewhere in crucial local elections on Saturday.\nChiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won nearly 54% of the vote in Taipei's keenly watched race, beating the ruling party's Puma Shen, a former activist under sanctions by Beijing.\nBut Shen said the outcome was still a \"victory for democracy\", with his Democratic Progressive Party (DPP) winning in areas seen as KMT strongholds.\nThe results will not impact policy towards China, which claims Taiwan as its territory, but are seen as a gauge of party support ahead of presidential elections due in early 2028.\nChiang fended off a considerable challenge from the DPP's Shen, who leveraged social media to mount an innovative campaign focused on local issues, including affordable housing and public transport.\nThe DPP has not held the Taipei mayor position for nearly three decades, so a victory for Shen, a former civil defence activist, would have been a major upset.\nConceding defeat, he said: \"There will be times we succeed, and there will be times we fail, but we will carry forward Taiwan's courage and spirit, it will not decline.\"\n\"It's a shame,\" one Shen supporter at his campaign rally told BBC Chinese. \"But I think he has shown us a new way of doing politics.\"\nIn the run-up to the vote, Beijing had called Shen a \"danger to stability\" in the Taiwan Strait. The DPP was also repeatedly targeted with AI videos spreading false claims about Shen and the party leader, President Lai Ching-te, BBC Verify found.\nDeepfakes appeared to show Shen using drugs, while others sought to undermine or ridicule politicians by showing them in children's clothing.\nThe Chinese Communist Party refuses to engage with the DPP, which it views as separatists.\nAlthough bread-and-butter issues were the focus of local elections across Taiwan, they took place against a backdrop of persistent military pressure from Beijing, which routinely encircles the island with fighter jets and warships.\nBeijing has \"dodged their worst nightmare\" of having Taipei run by the DPP and Puma Shen, said William Yang, Senior Northeast Asia Analyst at the International Crisis Group.\nIn its first statement since the vote, China's Taiwan Affairs Office said: \"No matter how Taiwan's political landscape changes... It cannot stop the historical trend that the motherland must and will inevitably be reunified.\"\nSpeaking through tears at his own campaign event, Chiang said that the residents of Taipei had used their vote \"to endorse the city government's performance\".\nHe added that the result showed that a \"silent majority\" in Taipei wanted \"stability, prosperity and practical solutions to problems, rather than political noise and division\".\nA Chiang supporter told BBC Chinese: \"I feel really emotional... The last four years were only his first term, so we needed to get him re-elected so he can continue his policies.\"\nHowever, Chiang triumphed with a much-reduced majority from his initial victory four years ago, when he won with more than 67% of the vote.\nHis reduced majority underscores a challenging picture for the KMT across Taiwan, which was defeated in areas historically considered strongholds for the party.\nThe party lost in the central city of Taichung, whose outgoing KMT mayor, Lu Shiow-yen, had served a maximum eight years in office and is considered a leading contender for her party's nomination for president.\nLiu's inability to hand her Taichung mayor role to a KMT successor will jeopardise her chances of securing her party's nomination, as well as exacerbating party infighting, Yang said.\n\"Beijing will have to closely monitor the power struggle in the KMT in the coming months and then determine whether they need to recalibrate their approach toward dealing with the 2028 presidential election,\" Yang said.\nIncumbent DPP president Lai Ching-te, who Beijing also views as a \"separatist\", is widely expected to run for a second term in the next presidential election scheduled for early 2028.\nBut Lev Nachman, an associate professor at National Taiwan University who researches Taiwanese politics, said the DPP not winning in Taipei does \"take the wind out of [Lai Ching-te's] re-election sails\".\n\"Interestingly, I think everyone is a little bit disappointed with the results,\" he said.\nAdditional reporting by Evelyn Yang and Phoebe Kong.",
+   "source": "BBC World",
+   "category": "World",
+   "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+   "time": "2026-11-29T02:17:31+00:00",
+   "buzz": 1,
+   "ts": 1795918651,
    "hot": false
   },
   {
@@ -212,6 +296,20 @@
    "hot": false
   },
   {
+   "id": "975f27525cfa",
+   "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "summary": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first\n- Published\nBenjamin Netanyahu has said he will agree to Israeli opposition leader Gadi Eisenkot becoming prime minister first as part of a rotating national unity government.\nIn a social media post on Saturday, Netany",
+   "text": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first\n- Published\nBenjamin Netanyahu has said he will agree to Israeli opposition leader Gadi Eisenkot becoming prime minister first as part of a rotating national unity government.\nIn a social media post on Saturday, Netanyahu said \"my responsibility as a leader obligates me to put everything aside, including the principle of the largest party\", adding he would initially serve as an \"alternate prime minister\".\nEisenkot, tasked earlier this month with forming a government within 28 days by Israel's President Isaac Herzog, swiftly responded by inviting caretaker Prime Minister Netanyahu to \"genuine and accelerated negotiations\".\nIt comes after Eisenkot accused Netanyahu's right-wing Likud party on Friday of stalling coalition talks ahead of the 6 December deadline.\nEisenkot's centrist Yashar party and three other Jewish opposition parties won 48 seats in October's election. Netanyahu's bloc won 53, with both short of a majority in the 120-seat Knesset.\nHerzog said he consulted all parties during the week after the election before he gave former army chief Eisenkot first chance to form a government.\nTwo Arab-led alliances, the United Arab List and the Joint List, together won an unprecedented 19 seats following a surge in turnout among Arab voters.\nThat has positioned them as potential kingmakers, however, all but one of the Jewish parties pledged before the polls not to work with them to form a government.\nIn an interview with Israel's Channel 12 on Saturday, the leader of moderate Islamist Raam party Mansour Abbas suggested that he and his party recognised Hamas as a \"terror group\". He confirmed he had voted for a bill Raam had co-sponsored which had included the designation. Such a move could pave the way for his party to join a coalition to unseat Netanyahu.\nEisenkot has made some progress towards achieving the majority he needs, agreeing coalition deals with the Yisrael Beiteinu party and The Democrats.\nThe fourth member of his bloc, the Beyachad party, is led by former Israel Prime Minister Naftali Bennett, who said on Thursday that he was in favour of a unity government involving Likud, with Eisenkot serving first as PM.\nAfter Netanyahu's comments on Sunday, Bennett said Netanyahu had made the right decision in being \"willing to join a unity government led by Eisenkot, a government based on an alliance of those who serve\".\nNetanyahu said he was making the proposal of a unity government because of \"the magnitude of the existential danger and the possibility that a government will be formed that does not have the capacity to deal with this danger\".\n\"If Likud is ready for genuine unity, I am ready to assess the seriousness of its intentions over the next 24 hours,\" Eisenkot said in response.\nYashar's leader said negotiations would be on the \"detailed proposal\" sent to Netanyahu last Sunday. Eisenkot added that \"to this very moment, we have received no response\".\nOn Friday, Eisenkot accused Likud of \"stalling\" and claimed the party had not put forward any concrete proposals over the past two weeks.\nHe went on to ask if Likud was serious about negotiations - with Netanyahu's offer coming hours later on Saturday.\nNo political party in Israel has ever won an outright majority, meaning all governments have been coalitions.\nIn the period 2019 to 2022, one of the most politically fractured in Israeli politics, there were five separate elections as Netanyahu and his rivals struggled time and again to co-operate.\n  - Published30 October\n  - Published3 days ago",
+   "source": "BBC World",
+   "category": "World",
+   "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg",
+   "time": "2026-11-29T00:00:53+00:00",
+   "buzz": 1,
+   "ts": 1795910453,
+   "hot": false
+  },
+  {
    "id": "06249cee5e7f",
    "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
    "summary": "Live updatesLive updates, \nIran war live: Tanker on fire in Hormuz as fighting in Yemen continues\nIran’s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.\nPublished On 29 Nov 2026\n- The Iranian navy said an oil tanker caught fire after hitting a naval m",
@@ -265,6 +363,20 @@
    "time": "2026-11-28T23:37:11+00:00",
    "buzz": 1,
    "ts": 1795909031,
+   "hot": false
+  },
+  {
+   "id": "7186a651a466",
+   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "summary": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war\n- Published\nWhen the International Criminal Court opens the trial of former Philippines president Rodrigo Duterte on Monday for crimes against humanity, it will also open the lid on one of the mos",
+   "text": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war\n- Published\nWhen the International Criminal Court opens the trial of former Philippines president Rodrigo Duterte on Monday for crimes against humanity, it will also open the lid on one of the most violent and divisive episodes in the country's history.\nDuterte's supporters – and he is still popular – argue that he should not even be at The Hague, accusing the current government of President Ferdinand Marcos of selling out national sovereignty by sending him to a foreign court.\nBut for the families of the thousands of victims of Duterte's anti-drug campaign, the trial brings the comfort of accountability and public acknowledgement of their suffering, which they have been denied in the Philippines in the 10 years since the killings began.\nDuterte, 81, is charged with three counts of murder and attempted murder during his anti-drugs campaign, in which thousands of alleged dealers were shot and killed. Many families say their relatives were innocent.\nThe tears stream down Leonila Ignacio's face as she recalls the day her 15-year-old daughter Princess disappeared seven years ago. She had agreed to meet us in the chapel of a church foundation in Manila, because she does not feel safe talking about it near her home. In the bitterly polarised political climate of the Philippines victims' families have often been attacked and threatened on social media.\nPrincess had gone to meet a group of boys, and was seen on a CCTV video being rounded up and bundled into a police vehicle. When she checked with the police they denied taking her. She says she got no help at all.\n\"It was so hard back then. You feel you are going crazy, you just want to give up, but you can't because there's a life you're fighting for. Even if they showed just the body of my child… it is so hard. I still carry it with me, it still hurts. Even if I want to, I cannot hold back the tears.\"\nShe is accompanied by Randy Delos Santos, whose 17-year-old nephew Kian was shot dead by police in August 2017.\nHis was one of the very few cases of killings in the drug war which was properly investigated, thanks to overwhelming evidence that the police had shot him while he was unarmed and in their custody. Three police officers were convicted of his murder. Yet his uncle is still grateful to see Duterte on trial at The Hague.\n\"Thank goodness there is a court that paid attention. Thank goodness there are people willing to help, to see that widespread killings happened here in the Philippines. That someone in power abused their authority and used it to violate the human rights of their citizens.\"\nHe said he too had to investigate Kian's murder by himself, with little help from the police.\nFor those of us who reported the drug war, it was one of the most distressing stories we had ever covered. The bodies started turning up pretty much from the day Duterte was sworn in as president in 2016.\nOn the campaign trail he had made a series of blood-curdling pledges, saying he would kill 100,000 criminals and fatten the fish in Manila Bay with their bodies.\nBut many people assumed this was just his tough-man image talking, that he would not try to scale up the brutal anti-crime policies he had implemented as mayor of the southern city of Davao, earning him the nickname \"The Punisher\".\nThe killings were carried out by police officers on so-called tokhang, or door-knocking operations, against those suspected of using or dealing narcotics.\nInvariably these would result in the targets being shot dead, the police claiming they had resisted arrest, or fought back. Then there were the hit squads, ununiformed assassins usually on motorbikes, hired either by the police or drug syndicates, who would shoot victims as they drove past.\nIn 2016 I interviewed a young woman who had been recruited as an assassin by a corrupt police officer who was involved in the drug trade. She said she had killed five people in the three months since Duterte's election.\nShe was clearly distressed by what she was doing – she had been forced into doing it to get her husband out of jail, she said. At the time she was going into hiding in fear for her life. We have never been able to find out what happened to her after that.\nAt times it seemed the killing was getting out of control. The police appeared to be trying to meet quotas. The president, far from restraining them, urged them to carry on, and not to worry about legal repercussions. I will be the one who will go to jail for you, he told them.\nWhen 32 were killed in a single night in Bulacan, a province north of Manila, in August 2017, Duterte said he would like to see 32 killed every night. At one point he compared himself to Adolf Hitler.\nThe ICC has charged him in relation to the deaths of 76 people, though prosecutors say these should be seen as examples from a much wider pattern of killings. The cases date back to before his election as president, to his time in office in Davao where he is alleged to have run death squads.\nAs president, Duterte withdrew the Philippines from the ICC in March 2019. But the court says it still has jurisdiction over alleged crimes committed before that date, and that the failure of the Philippines to investigate and prosecute those responsible for the mass killings during the drug war gives it the authority, as a \"court of last resort\", to try them at The Hague.\nDuterte has denied the charges, his lawyers arguing the death toll during the drug campaign was caused by excessive police enforcement, not an official policy of killing drug users and dealers.\nHe is the first Asian leader to be tried at the ICC, and if found guilty, would be the first former head of state or government to be convicted there. Yet the case remains very controversial in the Philippines.\nThe way he was taken to The Hague outraged his supporters. He was whisked by police officers onto a private jet at Manila airport in March las",
+   "source": "BBC World",
+   "category": "World",
+   "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
+   "time": "2026-11-28T23:14:55+00:00",
+   "buzz": 1,
+   "ts": 1795907695,
    "hot": false
   },
   {
@@ -898,6 +1010,20 @@
    "hot": false
   },
   {
+   "id": "ae9c1e82c346",
+   "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+   "summary": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement\n- Published\nThe 100th Macy's Thanksgiving Day Parade kicked off on Saturday after it was postponed for the first time ever because of the weather.\nThe massive parade through New York City - which had originally been se",
+   "text": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement\n- Published\nThe 100th Macy's Thanksgiving Day Parade kicked off on Saturday after it was postponed for the first time ever because of the weather.\nThe massive parade through New York City - which had originally been set to take place, as it always does, on the Thanksgiving holiday on Thursday - saw sizeable crowds turn out to watch celebrities, marching bands and famous giant balloons.\nLess than 24 hours before the parade was originally scheduled to start, Mayor Zohran Mamdani said the city and Macy's had decided to delay it after weather forecasts showed impending gale-force winds that could threaten the safety of both the balloons and spectators.\nBut the nationally televised parade went ahead without a hitch - or rain - on Saturday, featuring new balloon characters and dozens of performers including stars such as LL Cool J and Queen Latifah.\nThe event's performers also included Keke Palmer, DEVO, Natasha Bedingfield, Smash Mouth, RAYE, Megan Moroney, Wyclef Jean, among others.\nNine marching bands participated in the event along with dance troupes, clowns, cheerleaders and skateboarders.\nThis year marked the first time in the parade's history that it was postponed because of weather, although the event was cancelled for three consecutive years during World War Two, from 1942 to 1944.\nThe parade began in 1924, but because of the cancelled years, 2026 marked the 100th time it took place.\nTo celebrate the milestone, Macy's brought back several historic characters from parades past, including Felix the Cat, first appearing in 1927, and Underdog, which returned after an absence of more than 40 years.\nA brand-new Mickey Mouse balloon also honoured the parade's history as it showed the iconic Disney character in The Sorcerer's Apprentice segment of the 1940 animated movie Fantasia.\nExcited onlookers gathered in New York City for the festivities, packing the streets and pavements. Last year, about 3.5 million people attended the parade in person, and organisers expected a similar number this year.\n  - Published2 days ago",
+   "source": "BBC World",
+   "category": "World",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+   "time": "2026-11-28T19:54:16+00:00",
+   "buzz": 1,
+   "ts": 1795895656,
+   "hot": false
+  },
+  {
    "id": "fb9cc3adf205",
    "title": "Kenol courts achieve 90pc case clearance rate",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1BODBqejkxaV9wRHBGNHlmU3dJeklrN19sX21yNDdJSEhDUDMxWXFlcjVrTlpfRUlnQTNKT3E4eS03VUNzTHI4UDljbEdIRVotS0RpcDJ1NlBzcUdZanJORmRpS3dXZzdudUg0ZUhGQzN2YXBSeFJqSWdrTVdQUUk?oc=5\" target=\"_blank\">Kenol courts achieve 90pc case clearance rate</a>&nbsp;&",
@@ -1402,6 +1528,20 @@
    "hot": false
   },
   {
+   "id": "04b71982e26e",
+   "title": "Password ya usawa ni broad based~PCS Musalia Mudavadi",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUdWSENqaGU4ZU4xS3FHNHRydW5yNEZpQUdUdHZlVmFzYkMwV0tWTlVKT2VIdVRwSjBsU2xQNksyWmpSWkNQalp6Y2hVUmJIVEc0VmVDX0hnY3A3em5oTVA3aWs1UVg5UWhXZldlbTFSNVlnZnV2a1ZGZTJ6NHBYRGxtbEFwc0FCOUxvM21vTkxPYzJRMnhCQVBpS25abFRURGdOUnBudXR3X3NCWmthVG5CVWpDTTRYTF",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUdWSENqaGU4ZU4xS3FHNHRydW5yNEZpQUdUdHZlVmFzYkMwV0tWTlVKT2VIdVRwSjBsU2xQNksyWmpSWkNQalp6Y2hVUmJIVEc0VmVDX0hnY3A3em5oTVA3aWs1UVg5UWhXZldlbTFSNVlnZnV2a1ZGZTJ6NHBYRGxtbEFwc0FCOUxvM21vTkxPYzJRMnhCQVBpS25abFRURGdOUnBudXR3X3NCWmthVG5CVWpDTTRYTFJr?oc=5\" target=\"_blank\">Password ya usawa ni broad based~PCS Musalia Mudavadi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Facebook</font>",
+   "source": "Facebook",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUdWSENqaGU4ZU4xS3FHNHRydW5yNEZpQUdUdHZlVmFzYkMwV0tWTlVKT2VIdVRwSjBsU2xQNksyWmpSWkNQalp6Y2hVUmJIVEc0VmVDX0hnY3A3em5oTVA3aWs1UVg5UWhXZldlbTFSNVlnZnV2a1ZGZTJ6NHBYRGxtbEFwc0FCOUxvM21vTkxPYzJRMnhCQVBpS25abFRURGdOUnBudXR3X3NCWmthVG5CVWpDTTRYTFJr?oc=5",
+   "image": null,
+   "time": "2026-11-28T17:36:18+00:00",
+   "buzz": 1,
+   "ts": 1795887378,
+   "hot": false
+  },
+  {
    "id": "f8768ba049c9",
    "title": "Afghanistan: Several killed in blast near middle school",
    "summary": "Afghanistan: Several killed in blast near middle school\nNovember 28, 2026\nAn explosion near a middle school in eastern Afghanistan's Kunar province on Saturday killed at least 10 students and injured 110 other people, most of them children, according to the Interior Ministry.\nAuthorities said a prel",
@@ -1481,7 +1621,7 @@
    "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
    "image": "https://static.dw.com/image/80085512_6.jpg",
    "time": "2026-11-28T17:28:00+00:00",
-   "buzz": 2,
+   "buzz": 1,
    "ts": 1795886880,
    "hot": false
   },
@@ -2643,7 +2783,7 @@
    "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af429fa4f-1794386426.jpg?resize=1920%2C1440",
    "time": "2026-11-28T13:24:24+00:00",
-   "buzz": 2,
+   "buzz": 1,
    "ts": 1795872264,
    "hot": false
   },
@@ -2676,34 +2816,6 @@
    "hot": false
   },
   {
-   "id": "d02544b6b8f0",
-   "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-   "summary": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured\nA spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.\nTwo years after four people were executed for distributing contaminated alcoholic beverages – causing the deaths of 17 people and lea",
-   "text": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured\nA spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.\nTwo years after four people were executed for distributing contaminated alcoholic beverages – causing the deaths of 17 people and leaving 199 with injuries, including blindness – another spate of mass alcohol poisoning has swept through Iran.\nSince mid-November, more than 20 people have died and at least 500 have been poisoned from consuming methanol-contaminated alcohol, the same substance used in medical disinfectants and wound care, and potentially fatal if consumed.\nThe first death was reported on November 16 in Marvdasht, in Fars Province, central Iran. By Friday, 66 people in Fars Province, 126 in Hormozgan Province in southern Iran, 230 in Razavi Khorasan Province and 15 in West Azerbaijan Province had been poisoned.\nPolice have launched a crackdown on bootleg alcohol sellers since then and by Friday, about 10 people were arrested across Iran in connection with the cases.\nOn Friday, the prosecutor of Razavi Khorasan Province said that the poisoning cases in Razavi Khorasan, Fars and Hormozgan provinces were connected. But several individuals had been arrested in connection with a “contaminated alcohol distribution network”.\nBanned\nA former Tehran police detective, speaking on condition of anonymity, said that any investigation into these incidents will have to look at the wider bootleg alcohol industry to avoid repeat poisoning incidents.\n“In cases such as methanol poisoning affecting several cities or provinces, investigators need to look beyond the distribution network and examine the production network as well,” he said.\n“Sometimes distributors may not even know that the alcohol they are selling to the public is contaminated. In such cases, investigations usually continue until those responsible for producing the contaminated drinks are identified and apprehended.”\nLaws in effect banning alcohol were established in 1980, shortly after the Islamic Revolution, although religious minorities such as Christians and Jews can still access beverages such as wine.\nThe sale and purchase of alcohol is illegal in Iran, with drinkers potentially facing punishments of 80 lashes and jail, while repeat offenders have been executed.\nDespite the strict laws, Hossein Kermanpour, spokesperson for Iran’s Ministry of Health, recently repeated the government’s advice that people should avoid consuming alcohol – but if they do and experience unusual symptoms, they should seek immediate medical attention.\nThe use of cheap medical-grade alcohol as the base of their products has made the consumption of illicit alcoholic beverages highly risky, the former police detective said.\n“They typically buy medical-grade ethanol and mix it with a certain percentage of grape or date-based alcohol before selling it. Some use tea or acorn extracts to alter the colour and taste, while others add tequila or whisky-like flavourings to imitate the taste and appearance of commercial spirits,” he said.\n“The problem is that medical alcohol, which is supposed to be ethanol, can sometimes contain traces or higher concentrations of methanol due to various factors. If the ethanol used in production is contaminated with methanol, the resulting product can become extremely toxic. In such cases, even the producers themselves may be unaware that the alcohol they purchased was contaminated, potentially exposing consumers to serious poisoning.”\nMedical issues\nIranians say that alcohol is said to be available in major cities, and two official studies conducted in the early 2010s found an increase in alcohol consumption among Iranians aged between 15 and 64.\nThe National Mental Health Survey commissioned by the Ministry of Health in 2011 estimated that 830 per 100,000 people (approximately 623,000 individuals) had alcohol dependence, while 2,800 per 100,000 were recreational drinkers. A second survey also reported that there was a particular increase in alcohol consumption among people aged under 18 and women. A more recent study by the Ministry of Health in 2021 gave a more mixed assessment about any rise in alcohol use in Iran.\nDr Shadi Hassanzadeh, a general practitioner in Mashhad, told Al Jazeera that only when patients experience extreme medical issues – such as blurred vision, progressive loss of consciousness, and seizures – do they realise this is not ordinary intoxication and seek help, although by then it might be too late to save their eyesight.\n“Methanol, or industrial alcohol, is extremely dangerous when used in homemade alcoholic drinks because consumers have no way of detecting its presence. By the time its effects become apparent, serious damage may already have been done to the body,” said Hassanzadeh.\nMaryam, a nurse at an ophthalmology hospital in Tehran, told Al Jazeera that despite the law, she does not see people admitted with alcohol-related incidents afraid to reveal consumption of illicit alcohol.\n“Since there is a widespread belief that consuming industrial alcohol causes blindness, ophthalmology hospitals are among the first places people turn to for treatment. The most common symptoms they present with are vision problems,” she said.\n“Most people do not realise that seeking medical attention soon after consuming industrial alcohol increases their chances of saving their eyesight. Because they often do not know they have been poisoned, they delay seeking treatment until it is too late for doctors to do anything.”\nMost cases of alcohol poisoning happen during weekends and national celebrations, she said, when Iranians have a respite from gruelling work and education schedules.\n“During the first 24 hours after consuming methanol, the symptoms can resemble those of an ordinary hangover, making it difficult for people to recognise the danger,” she said. “They may only realise something is seriously wrong around 72 hours after consumption, when the s",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0aae5963eb4-1795862105.jpg?resize=1920%2C1440",
-   "time": "2026-11-28T13:12:56+00:00",
-   "buzz": 1,
-   "ts": 1795871576,
-   "hot": false
-  },
-  {
-   "id": "7f3a66d555c5",
-   "title": "Argentina's bid to stop Falklands oil drilling rejected",
-   "summary": "Argentina's bid to stop Falklands oil drilling rejected\n- Published\nArgentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal.\nThe Argentinian government had called for the Sea Lion venture to be halted as it claimed there w",
-   "text": "Argentina's bid to stop Falklands oil drilling rejected\n- Published\nArgentina's bid to block an oil exploration project near the Falkland Islands has been rejected by a UN-backed international tribunal.\nThe Argentinian government had called for the Sea Lion venture to be halted as it claimed there was an ongoing dispute over the sovereignty of the Falklands, a British overseas territory. The UK has repeatedly rejected that claim.\nSpeaking on Saturday, the president of the International Tribunal for the Law of the Sea said it was the wrong court to rule on questions of sovereignty. The decision was upheld in a vote 18-3.\nAfter the ruling, UK Foreign Secretary Ed Miliband and Attorney General Ellie Reeves urged Argentina to \"end its wider economic pressure\" against the territory.\n\"Argentina sought to stop the Falkland Islanders making their own sovereign decisions and failed in this attempt,\" they said in a joint statement, adding that Argentina must \"respect the right of the Falkland Islanders to determine their own future.\"\nThe case is the latest diplomatic row between the UK and Argentina, which fought a 74-day war over the islands in 1982.\nBuenos Aires argued that while it believed there was a territorial dispute over the Falkland Islands, nothing should be done that could change the situation - including the building of oil wells.\nThe UK responded that the Law of the Sea court had no jurisdiction over the issue, and that pausing the Sea Lion project could have huge economic consequences on the islands' local population and companies connected with the venture.\nThe tribunal's decision ultimately rested on its own powers - this was a territorial issue, and a maritime court was not the right place to hear the dispute.\nThe Sea Lion oilfield, around 130 miles (209 km) from the Falkland Islands, contains an estimated 1.7 billion barrels of oil.\nTwo oil companies – Britain's Rockhopper Exploration and Israel's Navitas Petroleum – are due to begin extracting from the oilfield within two years, potentially generating huge revenues for the roughly 3,500 inhabitants of the islands.\nBut the Argentinian government claimed the marine environment of disputed maritime areas is protected by international law.\nArgentine forces landed on the Falklands to stake a territorial claim in 1982, sparking a 10-week war over the territory as a British military task force ejected them.\nThe conflict led to the deaths of 255 British military personnel, three islanders and 649 Argentine military personnel.\nDespite its defeat, Argentina has always maintained its right to the Falklands. But over the years successive governments have pressed their claim with varying degrees of aggression and diplomacy.\nThe UK government has made clear that sovereignty remains with Britain and maintains that the island's population has a right to self-determination.\nIn a 2013 referendum, residents of the islands voted overwhelmingly to remain a British overseas territory - with 99.8% voting in favour and just three voting against.",
-   "source": "BBC World",
-   "category": "World",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
-   "time": "2026-11-28T13:02:39+00:00",
-   "buzz": 3,
-   "ts": 1795870959,
-   "hot": true
-  },
-  {
    "id": "775394330a06",
    "title": "Antigravity Gemini Quota: Limits, Resets and What to Do | AgentsPulse",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1aLUNQVzBFQTJSbklMVm1sSm1Wc0d1SkVVQU42a01JR1BCWFQ1R3BTQUdlQURwV3A1dFc1cFNXNTZqcnVDSldVNlZUUE56S3JQV0lNcFNuRUxCTm9GTy1TMzVkRGRPemZ3TDF0RjE2ajByRE0?oc=5\" target=\"_blank\">Antigravity Gemini Quota: Limits, Resets and What to Do | AgentsPulse</a",
@@ -2729,62 +2841,6 @@
    "time": "2026-11-28T13:00:18+00:00",
    "buzz": 1,
    "ts": 1795870818,
-   "hot": false
-  },
-  {
-   "id": "fdae20eea3cb",
-   "title": "Perspective: A hero's name lives on",
-   "summary": "Perspective: A hero's name lives on\nThe ceremonial keel for the aircraft carrier USS Doris Miller will be laid next week.\nCNN reported this summer that the Navy was considering naming the ship after President Trump instead. That brief controversy may have distracted from the personal courage of Dori",
-   "text": "Perspective: A hero's name lives on\nThe ceremonial keel for the aircraft carrier USS Doris Miller will be laid next week.\nCNN reported this summer that the Navy was considering naming the ship after President Trump instead. That brief controversy may have distracted from the personal courage of Doris Miller himself. And putting his name on an aircraft carrier is meant to memorialize his heroism.\nDoris Miller, known to his shipmates as Dorie, was 22 years old when Japanese forces attacked the U.S. Pacific Fleet at Pearl Harbor on December 7, 1941. Miller was from a sharecropping family in Waco, Texas, hours away from any coast. But he wanted to see the world and send money to his family, so he enlisted in the Navy.\nThe U.S. Navy was segregated in those days, like all branches of the armed forces. Black sailors were assigned to custodial roles, in the kitchen and laundry.\nDoris Miller became a cook and mess attendant aboard the USS West Virginia, and was in the laundry when bombs began to fall that Sunday morning. He leapt through flames and smoke to move wounded sailors to safer positions, including the ship's badly wounded captain.\nThen Doris Miller made his way to a .50-calibre anti-aircraft gun. No Black crew members had been trained for combat duty. But Doris Miller fired that gun at the Japanese planes that were attacking the U.S. fleet, until he ran out of ammunition. And then he pulled men to safety from the oily water, until he was ordered to abandon ship.\nMore than 2400 Americans died in Pearl Harbor on that date that has lived in infamy. 106 were on the USS West Virginia.\nDoris Miller received the Navy Cross for his heroism. It was personally presented by the commander of the US Pacific Fleet, and the citation reads, \"for distinguished devotion to duty, extraordinary courage, and disregard for his own personal safety…\"\nDoris Miller would die in service two years later, in the fiery sinking of the USS Liscome Bay. His body was never recovered.\nSeeing Doris Miller's name on an aircraft carrier may remind all of us that courage is not determined by rank or race. Doris Miller served a segregated Navy in a segregated America. He gave his country the highest order of heroism and sacrifice.",
-   "source": "NPR",
-   "category": "World",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/843x474+0+275/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F73%2Ff95434574849b1a0d80d1b9e7db3%2Fdoris-miller.jpg",
-   "time": "2026-11-28T13:00:00+00:00",
-   "buzz": 1,
-   "ts": 1795870800,
-   "hot": false
-  },
-  {
-   "id": "636a2b52035d",
-   "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-   "summary": "Norse Atlantic ends flights: How Iran war continues to batter aviation\nThe Norwegian budget carrier is the latest airline to fold under ‘eyewatering’ fuel costs driven by the Strait of Hormuz crisis.\nThe Norwegian airline Norse Atlantic has filed for bankruptcy for its main operating unit, cancellin",
-   "text": "Norse Atlantic ends flights: How Iran war continues to batter aviation\nThe Norwegian budget carrier is the latest airline to fold under ‘eyewatering’ fuel costs driven by the Strait of Hormuz crisis.\nThe Norwegian airline Norse Atlantic has filed for bankruptcy for its main operating unit, cancelling all flights and halting ticket sales, as soaring jet fuel prices triggered by the United States-Israel war on Iran claim another operator.\nThe long-haul, low-cost carrier said on Friday that it had failed to secure the short-term financing it needs to keep flying.\nIt joins a growing list of carriers that have collapsed, entered restructuring or cut routes since the US-Israel war on Iran began in late February and disrupted shipping through the Strait of Hormuz, a key artery for Gulf oil and refined fuel exports.\nHere is what we know.\nWhy has Norse Atlantic stopped flying?\nThe board of the airline’s Norwegian operating subsidiary, Norse Atlantic Airways AS, filed a bankruptcy petition with the Agder District Court on Friday, after concluding there was “no longer a basis for continued operations”.\nThe filing came a day after the airline suspended all flights, and two days after it warned that its financial position was “critical”. Its shares closed 85 percent lower on Thursday.\n“If a short-term financing solution is not secured urgently, it is the board’s intention to file for bankruptcy,” the company said as it grounded its fleet.\nA day later, it confirmed that no rescue had materialised. “Despite extensive efforts, the company has so far not been able to secure sufficient funding to meet its short-term liquidity needs,” Norse Atlantic ASA said.\n“We were unable to absorb the extra cost … Fuel is what toppled this company,” Chief Executive Officer Eivind Roald told Norwegian public broadcaster NRK.\nThe bankruptcy covers only the Norwegian operating unit. Roald said the listed parent company, Norse Atlantic ASA, and its UK subsidiary were still trying to find a solution for the remaining parts of the business.\n“The Board of Norse Atlantic Airways AS has made the difficult decision to file for bankruptcy despite extensive efforts from the Company and the Group to find a solution,” Roald said in a statement.\n“Many airlines hedge their fuel purchases and stockpile fuel to protect themselves against crises like this. Norse Atlantic did not hedge at all, so it had no protection against rising prices,” aviation analyst John Strickland told Al Jazeera.\nAs a result, the airline was left fully exposed to spot prices on routes that burn large quantities of fuel.\n“Passengers are also unsure about booking flights at a time like this, and the airline faces stiff competition on transatlantic routes,” he said.\nOperations at the airline had been shrinking for months. Roald said in May that Norse had cancelled more than 700 flights since the war began and cut 75 jobs that month in a bid to save $50m. It dropped its Los Angeles summer schedule in April and later announced it would pull its New York routes.\nThe final blow came when the lessors of its Boeing 787 fleet issued termination notices for all of its aircraft, a move Norse is contesting.\n“It means Norse Atlantic is unlikely to continue operating because the lessors have terminated those contracts,” Strickland said. “Those lessors want to protect their finances, so if they doubt that Norse Atlantic will pay what it owes, they will terminate the contracts.”\nHe added that Norse “had favourable contracts before they were terminated”, terms it is unlikely to secure again.\nWhich other airlines have collapsed or cut back?\nThe first major casualty after the start of the US-Iran war, which has triggered oil shortages, was Spirit Airlines. The US ultra-low-cost carrier ceased operations on May 2 after talks for a $500m federal rescue failed, citing a spike in fuel prices as a key factor. Spirit, which had filed for bankruptcy twice since 2024, had been flying for 34 years.\n“It is with great disappointment that on May 2, 2026, Spirit Airlines started an orderly wind-down of our operations, effective immediately,” the carrier said in a statement.\nIn Europe, Latvia’s national carrier airBaltic abandoned expansion plans in August and entered Chapter 11 restructuring in the US, citing fuel costs and disruption tied to the Iran war. On October 5, it said it would cut 500 to 700 of its roughly 3,000 jobs and fly a smaller fleet to fewer destinations.\nThe airline said the redundancies would ensure the “company’s structure and cost base are aligned with the future scale of the carrier”.\nIn Spain, the Barcelona-based low-cost airline Volotea began formal negotiations with creditors on September 29 under the country’s pre-insolvency procedure. It puts the cost of higher fuel prices since March at about 150 million euros ($174m) and plans to shrink its fleet from 44 aircraft to 30-35, although its flights continue to operate.\n“The impact of the war this year will be around 150 million euros, despite everyone’s efforts and decent fuel hedging for the first months,” Volotea’s chief executive told staff, according to the French travel trade outlet TourMaG.\nSpanish long-haul carrier Plus Ultra suspended flights to Colombia in June, blaming an “unprecedented increase” in fuel costs. On November 17, it indefinitely suspended its Madrid routes to Buenos Aires and Lima as part of a financial and operational restructuring, leaving Venezuela as its only remaining market.\nLarger airlines have also trimmed their networks. United Airlines said in March that it would cut capacity by 5 percent on less profitable routes, while several European carriers, including KLM and Finnair, have extended suspensions of flights to Gulf hubs into 2027.\n“The impact has been huge,” Strickland said. “We have already seen a number of bankruptcies, especially among small, privately owned airlines in Europe. We have also seen midsize and regional European carriers struggling and restructuring their debt.”\nHe wa",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-27T084023Z_1981778991_RC2KVS9E178Z_RTRMADP_3_NORSE-ATLANTIC-LIQUIDITY-1795868147_9dd6c1-1795868228.jpg?resize=1200%2C630&quality=80",
-   "time": "2026-11-28T12:56:53+00:00",
-   "buzz": 1,
-   "ts": 1795870613,
-   "hot": false
-  },
-  {
-   "id": "19c20beaaf43",
-   "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
-   "summary": "Azerbaijan's opposition leader Ali Karimli: A year behind bars\nNovember 28, 2026\nA year after his arrest, Azerbaijani opposition leader Ali Karimli remains in prison.\nKarimli has denied charges of attempting to seize power by force, calling them politically motivated. He is the chairman of the Azerb",
-   "text": "Azerbaijan's opposition leader Ali Karimli: A year behind bars\nNovember 28, 2026\nA year after his arrest, Azerbaijani opposition leader Ali Karimli remains in prison.\nKarimli has denied charges of attempting to seize power by force, calling them politically motivated. He is the chairman of the Azerbaijani Popular Front Party (APFP), one of the country's main opposition parties.\nKarimli is on trial alongside Mammad Ibrahim, his longtime political adviser and a senior party official. Ibrahim has previously served time in prison. In 2016, he was sentenced to three years on hooliganism charges that Human Rights Watch described as spurious. He was detained on November 29, 2025, alongside Karimli.\nAmnesty: Government aims to 'crush all political opposition'\nAzerbaijan's State Security Service has charged Karimli and Ibrahim under Article 278.1 of the Criminal Code, which covers actions aimed at forcibly seizing power or changing the country's constitutional order. A conviction could carry a prison sentence of 12 to 20 years, or life imprisonment.\nIn a statement issued on February 12, the State Security Service alleged that Karimli had conspired with the former head of Azerbaijan's Presidential Administration, Ramiz Mehdiyev, and his allies to seize state power. The agency also linked the alleged conspiracy to interference by foreign intelligence services in Azerbaijan's political affairs.\nAccording to investigators, Karimli planned to exploit a mass rally in Baku in July 2020, originally held in support of the Azerbaijani army, to provoke unrest and seize the parliament and state television buildings. In a 15-page copy of a court motion obtained by DW from the APFP leadership, Karimli said he did not attend the rally and that his party was not involved in organizing it.\nNazim Musayev, a lawyer representing Mammad Ibrahim, told DW that both defendants considered the prosecution politically motivated. Shortly after the arrest, Amnesty International demanded that Azerbaijani authorities release Karimli \"unless they can demonstrate reasonable evidence of an alleged criminal offence.\"\n\"Karimli's detention is the latest outrage in the ongoing consolidation of authoritarian practices in Azerbaijan,\" said Denis Krivosheev, Amnesty's deputy director for Eastern Europe and Central Asia, in a statement on December 1, 2025. \"There appear to be no limits to the government's campaign to crush all political opposition and suppress all dissent in the country.\"\nTrial behind closed doors\nIn the court motion obtained by DW, submitted at a preliminary hearing on November 3, Karimli made no secret of his desire for political change in Azerbaijan. However, he insisted he has always opposed using violence to achieve it.\n\"I accept only one way of coming to power — through democratic elections,\" Karimli wrote. The court rejected his call for charges to be dropped, but added the motion to his case file.\nKarimli also disputed the prosecution's claims about the National Council of Democratic Forces, an opposition coalition formed in 2013. He said the group was established openly to support a joint opposition candidate in the presidential election rather than to organize a coup.\nKarimli has also denied any cooperation with Mehdiyev, the ex-head of the presidential administration, saying the two have never met or communicated and that they represented opposing political positions for decades. Mehdiyev's lawyer told DW that his client also denies any connection to Karimli.\nThe trial against Karimli and Ibrahim is held behind closed doors, with foreign diplomats also being denied entry. Lawyer Nazim Musayev said the closed proceedings were justified on the grounds that the case involved state secrets.\nIn his motion, Karimli expressed little confidence in the fairness of the proceedings, argued that the case is intended to remove him from political life.\nRights groups raise alarm over Karimli's detention conditions\nKarimli's son Turkel, who lives in the United States, told DW that he last spoke to his father in late April or early May. He said his mother had also been denied phone calls and face-to-face visits since June.\nTurkel said his father's detention conditions had deteriorated sharply over the summer. Citing information received from lawyers, he said the authorities had temporarily stopped accepting food parcels from the family and restricted the amount of additional drinking water, which had been limited to 5 liters (1.3 gallons) a week. According to Amnesty International, Karimli reportedly fainted from severe dehydration during an August 6 court hearing.\nFood deliveries were later permitted again, and lawyers were told earlier this month that the water allowance would be increased to 10 liters a week. Karimli's legal team said he has lost considerable weight during his time in prison.\nKarimli has also complained of persistent noise disrupting his sleep, restrictions on family contact and physical exercise, worsening back pain and poor ventilation in his cell.\nRights groups have raised concerns about Karimli's detention conditions, with Amnesty International warning that the reported lack of access to clean drinking water and ventilation could amount to torture or other ill treatment.\nIbrahim's family reports health concerns\nIbrahim's family is concerned that he is not receiving adequate medical treatment in the detention facility. His son Turan Ibrahim, who lives abroad, told DW that his father suffers from kidney problems and insomnia.\nAccording to Turan, doctors appointed by the authorities have examined his father several times. The family has also consulted outside doctors and is trying to arrange medication for him.\nTuran said communication and family visits were sometimes difficult for his father. Ibrahim's wife delivers food and supplies to the detention facility once a week, and is allowed to see him through a glass partition twice a month.\nTuran said his mother, who is unemployed and lives in rented accommo",
-   "source": "DW",
-   "category": "World",
-   "url": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/80042031_6.jpg",
-   "time": "2026-11-28T12:52:00+00:00",
-   "buzz": 1,
-   "ts": 1795870320,
-   "hot": false
-  },
-  {
-   "id": "83dcee7b4869",
-   "title": "Ukraine's expertise comes in handy for international drone alliances",
-   "summary": "Ukraine's international drone alliances with Germany and others\nNovember 28, 2026\nGermany and Ukraine want to further boost their defense cooperation. Following a meeting in Berlin with his Ukrainian counterpart, Yevhenii Khmara, German Defense Minister Boris Pistorius announced that drones for Ukra",
-   "text": "Ukraine's international drone alliances with Germany and others\nNovember 28, 2026\nGermany and Ukraine want to further boost their defense cooperation. Following a meeting in Berlin with his Ukrainian counterpart, Yevhenii Khmara, German Defense Minister Boris Pistorius announced that drones for Ukraine will be manufactured in Germany in the future.\nThe project involves the Ukrainian reconnaissance drone known as the \"Babka\" (\"Dragonfly\"). Germany is investing around €34 million in the project, according to Pistorius. German company Wingcopter and Ukrainian manufacturer Shadow Flytech have established a joint venture specifically for this purpose.\nA European 'Drone Alliance'\nThis is far from the first cooperation agreement of its kind that Kyiv has launched with its European partners. The initiatives include numerous joint ventures between Ukrainian companies and defense contractors across Europe.\nIn July 2026, the EU and Ukraine launched a joint \"Drone Alliance.\" Ukrainian President Volodymyr Zelenskyy and European Commission President Ursula von der Leyen reached an agreement to establish the initiative. The alliance focuses on joint development, industrial production, supply chains and counter-drone defense. One of its key goals is to combine Ukrainian technologies proven in combat with Europe's industrial production capabilities. The agreement on the Babka drones is also part of this alliance.\nNew bilateral agreements\nAs part of its Drone Deal strategy, Ukraine has sealed long-term bilateral agreements with several countries. These include the Netherlands, Norway, Finland and the Baltic states, as well as Qatar, Saudi Arabia and the United Arab Emirates. Kyiv is also in negotiations with around a dozen other countries.\nThe cooperation covers four main areas: joint drone production; the exchange of intelligence and battlefield experience; cooperation in intelligence gathering, electronic warfare and cyber defense; and the training and advising of military personnel.\nAlthough Germany has not yet formally joined the long-term Drone Deal framework, negotiations are afoot. German companies are already deeply involved in Ukraine's drone industry via several cooperation agreements.\nThis week, Ukraine and the United Kingdom also agreed on a new deal under which the UK will manufacture Ukrainian medium and long-range drones. In March, the two countries agreed to produce Ukraine's \"Octopus\" interceptor drone under license in the UK.\nRapid rise of the drone industry\nSince the start of the war against Russia in the Donbas in 2014, Ukraine has developed a small but highly innovative drone industry. Up until 2022, however, the country only made a limited number of military drones.\nWith the start of Russia's full-scale invasion in February 2022, development and production expanded dramatically. Before the full-scale war, only seven drone models had received state approval. By 2023, that number had risen to 67. By early 2024, around 200 companies were operating in Ukraine's drone sector.\n\"Perhaps some people underestimated the fact that Ukraine is not just an industrial country, but also a country of engineers, with a strong science and technology education system and a well-developed software industry,\" German security expert Nico Lange, director of the Berlin-based Institute for Risk Analysis and International Security (IRIS), told DW.\nUkraine has since massively expanded its domestic production capacity. According to Ukraine's Ministry of Defense, as of June 2026, 95% of the drones procured for its armed forces are now manufactured domestically.\nThe key question is whether Ukraine has sufficient funding, components and secure production facilities to meet demand over the long term.\nComplicated supply chains, new projects\nDrones are used at many levels of military operations. They come in various forms, including attack, interceptor and reconnaissance drones, and operate both in the air and at sea. They are significantly less expensive than many other weapons systems and, because of their small size and the sheer numbers in which they are deployed, can be difficult to defend against.\nHowever, drones are mass-produced, and many of them, particularly small attack drones, are often destroyed after just a single mission or neutralized by electronic jamming.\nIn July 2026, Zelenskyy said Ukraine could manufacture around 10 million drones domestically each year. The goal, however, was to increase production to 20 million annually with support from European partners.\nFor a long time, supply chains remained a major challenge for Ukraine. As recently as early 2024, around 90% of all drone components — including motors, control chips and cameras — came from China.\n\"Traditionally, Chinese components have played an important role in the drone industry because of their lower cost,\" Nico Lange explains. \"There are efforts to manufacture these components domestically, but that cannot happen overnight.\"\nThrough its defense cooperation agreements, Kyiv has managed to reduce the share of components imported directly from China to around 28% in the first eight months of 2026.\n'Partnership between equals'\nFor Ukraine, access to Western supply chains for urgently needed components is a major benefit of the defense cooperation with Europe. Another advantage is that relocating production facilities abroad helps protect them from Russian attacks. Many of the agreements also provide for Ukraine to contribute the technology and battlefield experience, while its European partner supplies most of the funding and industrial capacity.\nIn the long run, however, Ukraine's most important reason for pursuing these partnerships is likely its ambition to establish itself as a lasting member of Europe's defense community and integrate its military into the European security architecture.\n\"What began as donations of weapons, ammunition and other equipment in the early stages of the war has evolved into a strategic partnership that offer",
-   "source": "DW",
-   "category": "World",
-   "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/80030729_6.jpg",
-   "time": "2026-11-28T12:52:00+00:00",
-   "buzz": 1,
-   "ts": 1795870320,
    "hot": false
   },
   {
@@ -2830,20 +2886,6 @@
    "hot": false
   },
   {
-   "id": "d85fc53d89e5",
-   "title": "Marches planned in France amid alarming global statistics on women’s safety",
-   "summary": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\n        Video\n    \nMarches planned in France amid alarming global statistics on women’s safety\n        Video\n    \nFrance",
-   "text": "One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\n        Video\n    \nMarches planned in France amid alarming global statistics on women’s safety\n        Video\n    \nFrance",
-   "source": "France 24",
-   "category": "World",
-   "url": "https://www.france24.com/en/marches-planned-in-france-amid-alarming-global-statistics-on-women-s-safety",
-   "image": "https://s.france24.com/media/display/f2f549e0-eb27-11f1-bf5a-174dac1c1bf0/w:1280/p:16x9/EN-20261128-130951-132127-CS-01.jpg",
-   "time": "2026-11-28T12:39:59+00:00",
-   "buzz": 1,
-   "ts": 1795869599,
-   "hot": false
-  },
-  {
    "id": "46510cde544f",
    "title": "Justice or leniency? Mixed reactions over Obado’s 25-year sentence",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWNMZVNoRHc2MjZQNXlsYzNYWDNPUTlZdUJGZ0JQWENDZmlaalFObjNHRFhaRjFneElZQmdsa3BqMU1KdEZsSHVrTk5haTFybm9mTFZxR1R0Q3ppSmFIcFVnT3RSazNGeE1yaUZ0N1FFS2FlRmhWbkUxbEJ0Rnd2amVrMEdrNDNxYzVoZWtjYnVHcGhPUnd5UGliekt0MWJrQUJiYS1XR0d3QQ?oc=5\" target=\"_blan",
@@ -2855,20 +2897,6 @@
    "time": "2026-11-28T12:37:38+00:00",
    "buzz": 1,
    "ts": 1795869458,
-   "hot": false
-  },
-  {
-   "id": "0ea4917f4b9f",
-   "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-   "summary": "Taiwan opposition party wins re-election in Taipei mayoral race\nVoters across Taiwan have cast ballots for mayors, council members and other local leaders.\nThe candidate for Taiwan’s opposition Kuomintang party (KMT) has secured re-election in the mayoral race for the capital, Taipei, after his main",
-   "text": "Taiwan opposition party wins re-election in Taipei mayoral race\nVoters across Taiwan have cast ballots for mayors, council members and other local leaders.\nThe candidate for Taiwan’s opposition Kuomintang party (KMT) has secured re-election in the mayoral race for the capital, Taipei, after his main rival conceded defeat.\nVoters on Saturday cast ballots for some 11,000 positions across Taiwan’s 16 counties and “six municipalities”, or largest cities, in local elections closely watched by China, which considers the self-ruling island to be a part of its territory and has pledged reunification by force if necessary.\nThe DPP looked set to clinch half of the municipalities, taking back Taichung – the island’s second most populous city – along with Tainan and Kaohsiung.\nBut its Taipei candidate, academic Puma Shen, conceded defeat late on Saturday to incumbent Chiang Wan-an of the KMT. Chiang won by a double-digit margin in the previous election and is seen as a possible future presidential candidate.\nIn addition to the capital, the KMT is likely to win the other two municipalities: New Taipei City, the most populous of the six municipalities, and Taoyuan.\nElection campaigns ahead of the vote centred on domestic issues including transport, childcare and the environment, rather than disputed ties with China.\nThe KMT traditionally favours closer ties with Beijing, while the ruling DPP rejects China’s sovereignty claims. KMT chairwoman Cheng Li-wun met Chinese President Xi Jinping in April.\nTaiwan’s Ministry of National Defence said 33 Chinese warplanes encircled Taiwan on Friday, including bombers and fighter jets, along with eight warships.\nThe KMT dominated the last local elections, winning across 14 cities and counties. The DPP managed only 5, while other parties and independents took 3.\nPreparations and campaigns for the 2028 presidential and parliamentary elections are expected to start after Saturday’s election results.\nPresident William Lai Ching-te of the DPP is likely to run again, while outgoing Taichung Mayor Lu Shiow-yen could be the KMT’s frontrunner.",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VZ8VP__v1__MidRes__TaiwanPoliticsVote-1795866735.jpg?resize=1200%2C630",
-   "time": "2026-11-28T12:36:19+00:00",
-   "buzz": 1,
-   "ts": 1795869379,
    "hot": false
   },
   {
@@ -3460,34 +3488,6 @@
    "hot": false
   },
   {
-   "id": "c6be89cf5449",
-   "title": "Reach out: Safaricom shares 5 numbers customers can call to speak to live agent",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVdaRjVCamRLS2ZDNHR0UlAxUUFmX1RBMGhBcEl1Q2V2YWw3VjdUS2hEVF9fc2RnQnVJRFd5MkdDTzRZWTU4UXM1TU1mVFdNZnZzM1V0T3V3c0k0RlpjWFFBZmF4SGN5cnplbkotcHVIUm9zREdna2JvVjhmSGFSMnNuVDRValh5NW9MMDFxZUJLd1k3dTFDa2hYSEh0NFlP?oc=5\" target=\"_blank\">Reach out:",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVdaRjVCamRLS2ZDNHR0UlAxUUFmX1RBMGhBcEl1Q2V2YWw3VjdUS2hEVF9fc2RnQnVJRFd5MkdDTzRZWTU4UXM1TU1mVFdNZnZzM1V0T3V3c0k0RlpjWFFBZmF4SGN5cnplbkotcHVIUm9zREdna2JvVjhmSGFSMnNuVDRValh5NW9MMDFxZUJLd1k3dTFDa2hYSEh0NFlP?oc=5\" target=\"_blank\">Reach out: Safaricom shares 5 numbers customers can call to speak to live agent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tuko News</font>",
-   "source": "Tuko News",
-   "category": "Kenya",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYVdaRjVCamRLS2ZDNHR0UlAxUUFmX1RBMGhBcEl1Q2V2YWw3VjdUS2hEVF9fc2RnQnVJRFd5MkdDTzRZWTU4UXM1TU1mVFdNZnZzM1V0T3V3c0k0RlpjWFFBZmF4SGN5cnplbkotcHVIUm9zREdna2JvVjhmSGFSMnNuVDRValh5NW9MMDFxZUJLd1k3dTFDa2hYSEh0NFlP?oc=5",
-   "image": null,
-   "time": "2026-11-28T09:05:47+00:00",
-   "buzz": 1,
-   "ts": 1795856747,
-   "hot": false
-  },
-  {
-   "id": "f628e4fcf1f2",
-   "title": "Only 2 in 10 schools have internet, KNBS reveals",
-   "summary": "NAIROBI, Kenya Nov 28 &#8211; Kenya&#8217;s push towards digital learning is facing a major infrastructure challenge, with fewer than one in five schools having access to internet connectivity. A new&#8230;",
-   "text": "NAIROBI, Kenya Nov 28 &#8211; Kenya&#8217;s push towards digital learning is facing a major infrastructure challenge, with fewer than one in five schools having access to internet connectivity. A new&#8230;",
-   "source": "Capital FM",
-   "category": "Kenya",
-   "url": "https://capitalfm.africa/only-2-in-10-schools-have-internet-knbs-reveals/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "image": null,
-   "time": "2026-11-28T09:00:00+00:00",
-   "buzz": 1,
-   "ts": 1795856400,
-   "hot": false
-  },
-  {
    "id": "c37c1bf63134",
    "title": "Elon Musk’s AI ‘Grok’ Officially Arrives on iPhone CarPlay - آي-فون إسلام",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaURsZWl5cHZETElmRVBZams2dlpFNEZ4SjlWMm1BR1A4VktqZVVYS0ZVU01xRWQxengzQzNUV1diMlNIRlZPTGFIeHZjUzhIaUZtRWh1cTNTWmhsdWpIUVZob2x4aHB3UDRDUTVURUstY0NRdG96LXBudmNHWkVlTmhrWWI4S29rRkY0UGhzV1d0eFhoMGVaRUpQNUF2d1lLMkpvODJPOXNDQQ?oc=5\" target=\"_blan",
@@ -3527,6 +3527,20 @@
    "time": "2026-11-28T08:09:51+00:00",
    "buzz": 1,
    "ts": 1795853391,
+   "hot": false
+  },
+  {
+   "id": "5517aab2b5ae",
+   "title": "FKF, KEFWA sign deal to improve players' contracts, welfare and rights",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWd1OFdWQ21rMWFnQUp1RWdEMzVORUo0R0ZQX2h2RGlnSEk2THN0N1h1RGpfWGtvVzVJMU45S1hrbGRfOTQxOGFtVThUWFdfWnpUT29VbUVMb0MwMHFUTGF5MndfM0lObTZMMUFaY29ZdWdvNnlBdXpLemNfX092YWdzd3BRTjU5TXhPV0dyXzl3OFZlWTRiemZ2UklBMDVKMFFLbUhDczcxY21uaGNkTm51ZGc?oc=5\"",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWd1OFdWQ21rMWFnQUp1RWdEMzVORUo0R0ZQX2h2RGlnSEk2THN0N1h1RGpfWGtvVzVJMU45S1hrbGRfOTQxOGFtVThUWFdfWnpUT29VbUVMb0MwMHFUTGF5MndfM0lObTZMMUFaY29ZdWdvNnlBdXpLemNfX092YWdzd3BRTjU5TXhPV0dyXzl3OFZlWTRiemZ2UklBMDVKMFFLbUhDczcxY21uaGNkTm51ZGc?oc=5\" target=\"_blank\">FKF, KEFWA sign deal to improve players' contracts, welfare and rights</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Eastleigh Voice</font>",
+   "source": "The Eastleigh Voice",
+   "category": "Jobs",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWd1OFdWQ21rMWFnQUp1RWdEMzVORUo0R0ZQX2h2RGlnSEk2THN0N1h1RGpfWGtvVzVJMU45S1hrbGRfOTQxOGFtVThUWFdfWnpUT29VbUVMb0MwMHFUTGF5MndfM0lObTZMMUFaY29ZdWdvNnlBdXpLemNfX092YWdzd3BRTjU5TXhPV0dyXzl3OFZlWTRiemZ2UklBMDVKMFFLbUhDczcxY21uaGNkTm51ZGc?oc=5",
+   "image": null,
+   "time": "2026-11-28T08:02:41+00:00",
+   "buzz": 1,
+   "ts": 1795852961,
    "hot": false
   },
   {
@@ -5249,20 +5263,6 @@
    "time": "2026-11-24T07:22:25+00:00",
    "buzz": 1,
    "ts": 1795504945,
-   "hot": false
-  },
-  {
-   "id": "396332110aa1",
-   "title": "Refugee-Led Research Hub Recruitment 2026: East Africa Operations Manager Job in Nairobi, Kenya",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBIa1UyUl9KNWlFMWdBSjVKWTdUeTczcjJMSlRNcVpJRm52V0VmZ2dLRVdrdm9EcTNQel9FRlFuVHhMSEw4OTJDUzZkSmNmb3J6NEQ4RDlyU3NJbElEX2JxZ3Y0UHdMaVJRN0VBcTBjU2c?oc=5\" target=\"_blank\">Refugee-Led Research Hub Recruitment 2026: East Africa Operations Manager Jo",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBIa1UyUl9KNWlFMWdBSjVKWTdUeTczcjJMSlRNcVpJRm52V0VmZ2dLRVdrdm9EcTNQel9FRlFuVHhMSEw4OTJDUzZkSmNmb3J6NEQ4RDlyU3NJbElEX2JxZ3Y0UHdMaVJRN0VBcTBjU2c?oc=5\" target=\"_blank\">Refugee-Led Research Hub Recruitment 2026: East Africa Operations Manager Job in Nairobi, Kenya</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global South Opportunities</font>",
-   "source": "Global South Opportunities",
-   "category": "Jobs",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIa1UyUl9KNWlFMWdBSjVKWTdUeTczcjJMSlRNcVpJRm52V0VmZ2dLRVdrdm9EcTNQel9FRlFuVHhMSEw4OTJDUzZkSmNmb3J6NEQ4RDlyU3NJbElEX2JxZ3Y0UHdMaVJRN0VBcTBjU2c?oc=5",
-   "image": null,
-   "time": "2026-11-24T07:13:32+00:00",
-   "buzz": 1,
-   "ts": 1795504412,
    "hot": false
   },
   {
