@@ -1,6 +1,160 @@
 {
- "updated": "2026-11-30T22:04:40.183400+00:00",
+ "updated": "2026-11-30T23:18:47.520109+00:00",
  "items": [
+  {
+   "id": "aee7a0c119df",
+   "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: “Cryptography Incident Review Group,” followed by a link to a bare-bones website. The site listed “a group of cryptographers” from institutions like Stanford, MIT, and IBM Research, w",
+   "text": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: “Cryptography Incident Review Group,” followed by a link to a bare-bones website. The site listed “a group of cryptographers” from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including how to disclose a high-profile “break” in today’s encryption methods. The only other information was a placeholder link to a statement that hasn’t yet been published.\nA mystery cybersecurity paper is sowing panic in the AI world\nRumors are swirling that Anthropic’s models can break foundational encryption tech. The truth may be less threatening.\nDespite how little information it delivered, the post’s impact was explosive. All weekend, AI commentators had speculated that Anthropic had found an important vulnerability in RSA-2048, one of the core encryption algorithms anchoring modern cybersecurity. So far, a rumored paper by Anthropic about the situation hasn’t yet been published, and Anthropic did not respond to a request for comment. While some cryptographers online posit the risks are genuine, however, they believe they relate more to long-term threats — and are unrelated to RSA.\nQuantum computing theorist Scott Aaronson kicked off some of the recent discussion about Anthropic. In a blog post last Wednesday, he wrote about rumors of AI labs sitting on unclear “bombshells for cryptography,” which had been circulating earlier this month. The story was picked up by Nature on Thanksgiving and circulated quickly in AI circles on X, before Weis’s post sent speculation into overdrive.\nAnthropic will soon make an announcement about post-quantum encryption and its security, Reuters reported on Monday, citing multiple sources familiar.\nOne X user, AI commentator Andrew Curran, posited after Weis’s post that Anthropic had “made a major breakthrough in theoretical cryptanalysis” and had presented the results earlier this month at a workshop at MIT CSAIL called the Lattice Frontier Workshop. Curran included screenshots seeming to be from the workshop’s schedule, which lists several of the same names as CIRG’s member list.\nCryptographer and MIT professor Vinod Vaikuntanathan — who Curran said had been one of the hosts of the MIT workshop — posted on X that cryptography needed more funding and resources to stay ahead of vulnerabilities. “[C]ryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a major part of the evidence for their security.” He added that in today’s world, strong AI models from frontier labs must be tasked with trying to break cryptography and that “the future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.”\nSome took this as more evidence that Anthropic’s AI had in fact found a vulnerability in the algorithms underpinning modern-day cryptography. On Friday evening, app developer Franz Bruckhoff posted about a rumor that Anthropic’s model had cracked 2048-bit RSA, an encryption standard widely used for internet infrastructure and to secure financial information and other sensitive data. Elon Musk replied saying he’d “heard this from a few people.”\nOthers said there was no evidence of that so far. A cryptographer named Nadim Kobeissi — founder of Symbolic Software, an applied cryptography lab that works with the likes of Coinbase, Mozilla, and the Ethereum Foundation, per Kobeissi’s LinkedIn — claimed that he had acquired a copy of the paper Anthropic planned to publish and defused rumors that it was related to 2048-bit RSA encryption. The to-be-published paper’s rumored title instead deals with other aspects of cryptography-related quantum algorithms. If that’s accurate, it would still mean there’s work to be done to bolster modern cybersecurity but perhaps not the red-alert level some had feared.\nThe leaked title suggests it’s “[v]ery interesting news about Anthropic’s upcoming result - but not an emergency,” Coinbase CSO Jeff Lunglhofer wrote on X. “What’s reportedly coming is a quantum algorithm on module lattices … It’s very important to understand that it has no practical application. If it holds up, it shows that the quantum security of module lattices is not as strong as we expected it to be … But even that isn’t certain.” For most people, there’s now nothing to do but wait.\nAre you a current or former AI lab employee, or someone with knowledge of the above research? Contact me via Signal at haydenfield.11 on a non-work device with tips.",
+   "source": "The Verge AI",
+   "category": "AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "time": "2026-11-30T23:06:28+00:00",
+   "buzz": 1,
+   "ts": 1796079988,
+   "hot": false
+  },
+  {
+   "id": "10bd0a3a310e",
+   "title": "Iranian woman blogger sentenced to death over missile strike photo",
+   "summary": "Iranian woman blogger sentenced to death over missile strike photo\nAn Iranian woman who documented economic hardships in video blogs faces imminent execution after Iran’s Supreme Court upheld her death sentence for sharing a photograph of a missile-impact site with foreign-based Iranian media, right",
+   "text": "Iranian woman blogger sentenced to death over missile strike photo\nAn Iranian woman who documented economic hardships in video blogs faces imminent execution after Iran’s Supreme Court upheld her death sentence for sharing a photograph of a missile-impact site with foreign-based Iranian media, rights groups said on Monday. Sevda Ebrahimi, 32, was convicted in September of “corruption on earth”.\nAn Iranian woman who ran a video blog highlighting economic hardships has been sentenced to death for sharing a photo of a missile-impact site with Iranian media based abroad, rights groups said on Monday.\nSevda Ebrahimi, 32, was convicted in September of the capital charge of corruption on earth over accusations including acting against national security and sending an image of a military site to media based abroad.\nThe supreme court has now confirmed the death sentence, meaning she is at imminent risk of execution, the Dadban legal affairs monitor and Human Rights Activists News Agency (HRANA) said in separate statements.\nRead more'From bad to catastrophic: Iran's justice system was already unfair for many decades'\nHRANA said the image, taken from a distance, captured the impact site of a missile that struck Ebrahimi's home region in southern Iran during the US-Israeli war. She was accused of sending it to Persian-language media based outside Iran.\nEbrahimi, a resident of the southern Gulf port of Bandar Abbas, had published video blogs about the cost of living in the city, while also showcasing the region's beauty.\n\"Sevda used her platform to voice protest against the shortages imposed on the people by the regime while working to draw visitors to the beautiful beaches of southern Iran,\" the office of Reza Pahlavi, US-based opposition figure and the son of Iran's ousted shah said on social media, warning she was \"at imminent risk of execution\".\nIran has stepped up the imposition of the death penalty against protesters and other detainees seen as political prisoners by rights groups in the wake of January protests and the war.\nHRANA has warned at least eight women have been sentenced to death on political and security charges, including 21-year-old Taraneh Rahimi who took part in the January protests.\nShe was hospitalised at the weekend after falling down stairs while in prison, rights groups and her family told AFP.\n(FRANCE 24 with AFP)\nKeywords for this article",
+   "source": "France 24",
+   "category": "World",
+   "url": "https://www.france24.com/en/asia-pacific/20261130-iranian-woman-blogger-sentenced-death-photo",
+   "image": "https://s.france24.com/media/display/5e073b4a-ef8e-11ef-82d5-005056bf30b7/w:1280/p:16x9/peine-mort-iran.jpg",
+   "time": "2026-11-30T22:47:11+00:00",
+   "buzz": 1,
+   "ts": 1796078831,
+   "hot": false
+  },
+  {
+   "id": "d2acbbdbfd34",
+   "title": "Vox repatriation scheme may create some tension in PP coalition talks, expert says",
+   "summary": "Vox repatriation scheme may create some tension in PP coalition talks, expert says\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may",
+   "text": "Vox repatriation scheme may create some tension in PP coalition talks, expert says\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nIssued on:\nNegotiations are around the corner for Spain's centre-right People's party and far right Vox. Immigration and tighter border controls are seen dominating the talks: while Vox is pushing for mass deportations, the PP has taken a more cautious approach. FRANCE 24's Sharon Gaffney speaks with Javier Carbonell, policy analyst at the European Policy Centre. He explains that both parties \"are very tough on migration, but Vox wants to go a step further, and the step further implies constitutional changes and legal problems and that will be an issue that probably separates and produces some tension\".",
+   "source": "France 24",
+   "category": "World",
+   "url": "https://www.france24.com/en/tv-shows/a-propos/20261130-vox-repatriation-scheme-may-create-some-tension-in-pp-coalition-talks-expert-says",
+   "image": "https://s.france24.com/media/display/459449d0-ed0d-11f1-9ac4-2196f73d5710/w:1280/p:16x9/EN-20261130-223111-224235-CS.jpg",
+   "time": "2026-11-30T22:40:29+00:00",
+   "buzz": 1,
+   "ts": 1796078429,
+   "hot": false
+  },
+  {
+   "id": "331a4ba2f23a",
+   "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+   "summary": "Palace & Sunderland eye Richarlison - Tuesday's gossip\n1 of 3\n- Published\nTottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak.\nCrystal Palace and Sunderland have joine",
+   "text": "Palace & Sunderland eye Richarlison - Tuesday's gossip\n1 of 3\n- Published\nTottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak.\nCrystal Palace and Sunderland have joined the race to sign Tottenham's 29-year-old Brazil forward Richarlison. (Times - subscription required), external\nTottenham have told Manchester United they must pay £10m to sign Richarlison in the January transfer window. (Football Insider), external\nManchester United have not decided on their transfer budget for January but Ineos will not compromise on their determination to balance the books. (Sky Sports), external\nBrighton are poised to move for two of Barcelona's promising 19-year-olds with Ghana-born centre-back Hafiz Gariba and Dutch winger Shane Kluivert - son of Patrick - in their sights. (El Nacional - in Catalan), external\nManchester City have told Barcelona that Croatia defender Josko Gvardiol, 24, is not for sale. (Sport - in Spanish), external\nBrentford are among a host of top European clubs, including Borussia Dortmund and Fenerbahce, plotting a move for Slavia Prague's 22-year-old Poland star Wiktor Nowak. (Teamtalk), external\nManchester United, Chelsea and Liverpool will rival Barcelona and Bayern Munich for the signature of Twente's 18-year-old Dutch defender Ruud Nijstad. (El Nacional - in Catalan), external\nGetafe and clubs in the Saudi Pro League are interested in signing Argentina winger Alejandro Garnacho, 22, who has struggled on loan at Aston Villa from Chelsea. (Mundodeportivo - in Spanish), external\nBayern Munich have joined the list of clubs monitoring Club Brugge's 22-year-old Germany striker Nicolo Tresoldi. (Sky Sports Germany - in German), external\nRelated topics\n  - Published8 June",
+   "source": "BBC Football",
+   "category": "Football",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/22d3/live/6a36d3f0-ed0a-11f1-80a2-134e283dd7fd.png",
+   "time": "2026-11-30T22:31:20+00:00",
+   "buzz": 1,
+   "ts": 1796077880,
+   "hot": false
+  },
+  {
+   "id": "a3d79ed29b8f",
+   "title": "Did Palestine just lose its staunchest supporter in Europe?",
+   "summary": "Did Palestine just lose its staunchest supporter in Europe?\nNewsFeed\nDid Palestine just lose its staunchest supporter in Europe?\nSpain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority between them, ending eight years of a PM who recognise",
+   "text": "Did Palestine just lose its staunchest supporter in Europe?\nNewsFeed\nDid Palestine just lose its staunchest supporter in Europe?\nSpain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority between them, ending eight years of a PM who recognised Palestine. So, what happens now that Palestine lost its most vocal supporter in Europe?\nPublished On 30 Nov 2026",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796077168.jpg?resize=1920%2C1080&quality=80",
+   "time": "2026-11-30T22:22:05+00:00",
+   "buzz": 1,
+   "ts": 1796077325,
+   "hot": false
+  },
+  {
+   "id": "49c9a727250c",
+   "title": "See how World Cup stadium was transformed into a new venue",
+   "summary": "See how World Cup stadium was transformed into a new venue\nNewsFeed\nSee how World Cup stadium was transformed into a new venue\nDoha’s Al Janoub Stadium is set to make sporting history as the first venue to host matches at both the FIFA Football World Cup in 2022 and the FIBA Basketball World Cup in",
+   "text": "See how World Cup stadium was transformed into a new venue\nNewsFeed\nSee how World Cup stadium was transformed into a new venue\nDoha’s Al Janoub Stadium is set to make sporting history as the first venue to host matches at both the FIFA Football World Cup in 2022 and the FIBA Basketball World Cup in 2027. Al Jazeera’s David Stokes explores how the venue has been reinvented into an 8,200-seat basketball arena.\nPublished On 30 Nov 2026",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796077281.jpg?resize=1763%2C1080&quality=80",
+   "time": "2026-11-30T22:21:39+00:00",
+   "buzz": 1,
+   "ts": 1796077299,
+   "hot": false
+  },
+  {
+   "id": "c72ba6467726",
+   "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+   "summary": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.\n- Embed <iframe src=\"https://",
+   "text": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.\n- Embed <iframe src=\"https://www.npr.org/player/embed/nx-s1-6051020-e1/nx-s1-10024303\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">\nThe U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.\nNPR does not offer or accept money for coverage or interviews.\nAnyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+   "source": "NPR",
+   "category": "World",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "time": "2026-11-30T22:12:15+00:00",
+   "buzz": 1,
+   "ts": 1796076735,
+   "hot": false
+  },
+  {
+   "id": "07affb468356",
+   "title": "US warns of ‘significant deterioration in China’s investment climate’",
+   "summary": "US warns of ‘significant deterioration in China’s investment climate’\nUS government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing\nThe United States has issued an advisory warning US companies of growing risks of doing business in China, ju",
+   "text": "US warns of ‘significant deterioration in China’s investment climate’\nUS government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing\nThe United States has issued an advisory warning US companies of growing risks of doing business in China, just two weeks before US President Donald Trump is set to host his Chinese counterpart Xi Jinping in Miami.\nThe warning on Monday comes after a scandal involving Nvidia intensified a debate in Washington, DC, over how much to restrict China’s access to advanced semiconductors that are key to the development of artificial intelligence, and as Trump has touted his personal relationship with Xi.\nIn a joint notice issued by the US Department of State, the Department of Homeland Security and the US Trade Representative, the Trump administration said US and other foreign companies face the risk of confiscation of proprietary information and products, punishment for complying with US export laws, and disruptions to travel in and out of China for both Chinese and foreign executives and workers.\nIt cited six decrees issued by China since April that seek to govern how companies with operations in China do business, both inside and outside the country.\nThese include decrees that could prevent foreign firms from relocating supply chains outside of China and would subject assets held in China by foreign firms and individuals to seizure for compliance with certain foreign laws, regulations, sanctions and export controls.\nOther decrees would penalise foreign firms for taking any action China deems discriminatory towards its outbound investment, impose entry and exit bans for purported export control or technology transfer violations, and create new legal mechanisms to invalidate intellectual property protections related to semiconductor designs.\n“All US companies with business-related interests in China should be concerned,” the notice said. “In aggregate, these decrees and other measures mark a significant deterioration in China’s investment climate; present a threat to foreign ownership of physical and intellectual property in China; and create elevated risks to US company executives and employees.”\nRisks to US corporations, shareholders, executives and their immediate family members include criminal prosecution, asset seizures and entry and exit bans, the advisory said.\nUS-China tensions\nThe Nvidia scandal that sparked the resignation and then reinstatement of CEO Jensen Huang, at Trump’s urging, has highlighted a fight within the US government over how to manage the complex US-China relationship.\nHuang had an affair with Alice Huang, a Chinese businesswoman, who the New York Times reported last month, was suspected of being a spy for China. China has denied the espionage allegations. Jensen Huang has acknowledged the affair but has not addressed claims on being target of an espionage. Alice Huang has not responded to the allegations.\nTrump, who has held four in-person summits with Xi since returning to office last year, has taken a conciliatory approach to China in some areas, reversing some restrictions on chip exports, while also imposing tariffs on Chinese goods.",
+   "source": "Al Jazeera",
+   "category": "World",
+   "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b095ec3-1795776195.jpg?resize=1920%2C1440",
+   "time": "2026-11-30T22:10:16+00:00",
+   "buzz": 1,
+   "ts": 1796076616,
+   "hot": false
+  },
+  {
+   "id": "482a188aa8df",
+   "title": "'We talk to them' puppet makers bring Christmas windows to life",
+   "summary": "'We talk to them' puppet makers bring Christmas windows to life\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it",
+   "text": "'We talk to them' puppet makers bring Christmas windows to life\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nIssued on:\nDecember is upon us, and that means the Christmas season is underway. One family of puppeteers has carried on the tradition of animated shop windows for five generations, and this year brings a handcrafted show to Paris' iconic Boulevard Haussmann.But first, as Jensen Huang prepares to face a grilling on Capitol Hill, Nvidia has announced new measures to tighten export controls on its AI chips and plans to hire a chief compliance officer.",
+   "source": "France 24",
+   "category": "World",
+   "url": "https://www.france24.com/en/tv-shows/business/20261130-we-talk-to-them-puppet-makers-bring-christmas-windows-to-life",
+   "image": "https://s.france24.com/media/display/7f495f34-ed09-11f1-8862-1991d4929b54/w:1280/p:16x9/VIDID9227ZQ-EN-Christmas-comes-to-life-in-handcrafted-Paris.jpg",
+   "time": "2026-11-30T22:09:49+00:00",
+   "buzz": 1,
+   "ts": 1796076589,
+   "hot": false
+  },
+  {
+   "id": "a7d158925004",
+   "title": "Estonia's border shutdown with Russia poses dilemma for families",
+   "summary": "Estonia's border shutdown with Russia poses dilemma for families\n- Published\nEstonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.\nThe country's Interior Minister, Igor Taro, said the frontier would reopen if Russia ended its w",
+   "text": "Estonia's border shutdown with Russia poses dilemma for families\n- Published\nEstonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.\nThe country's Interior Minister, Igor Taro, said the frontier would reopen if Russia ended its war in Ukraine and its \"aggressive\" actions against European countries.\nAccusing Estonia of trying to erect a new Iron Curtain, Russian government spokesperson Maria Zakharova said Russia would retaliate with \"political and diplomatic measures\".\nEthnic Russians make up nearly a fifth of the population of the Baltic state, which gained independence from Moscow after the fall of the Soviet Union in 1991.\nThe BBC travelled to the Estonian city of Narva, on the border with Russia, where people say goodbye to their loved ones and decide which side of the border to stay on.\n'Two weeks to move'\nOn Monday, Narva's Peetri Square is unusually quiet. On a normal day, by seven in the morning, when the checkpoint opens on the border, there is already a queue of dozens of people who want to cross the Friendship Bridge to the Russian city of Ivangorod.\nBut on the last day of the border crossing's operation, people are afraid they will not make it back in time and most of those in the queue are travelling one way.\nSome complain about the lack of notice given - the Estonian authorities announced the plan to close the border crossings on 15 November and the government approved the decision just five days later.\n\"I might even have moved completely to join my children in St Petersburg,\" says Galina, an elderly woman carrying large grocery bags.\n\"But can you really decide on a move in two weeks? You have to sell your flat, sort out all your affairs here, your belongings. My children invited me, but I am 82 years old. I know that when elderly people move, they do not live long afterwards.\"\nEven before the latest decision the border crossings operated with significant limitations.\nAfter the beginning of the full-scale Russian invasion of Ukraine in 2022, Estonia stopped issuing tourist visas to Russian nationals, and later restricted entry across the external border even for holders of short-term Schengen visas issued by other countries. But some exceptions remained: for those travelling to see close relatives or on humanitarian grounds.\nIn November 2023 the Estonian side installed \"dragon's teeth\" - concrete anti-tank obstacles - and in February 2024, Russia closed the vehicle checkpoint in Ivangorod for reconstruction. Since then the border here could be crossed only on foot.\nThe Estonian authorities say the current closure is due to security threats. The immediate trigger was an attempted arson attack on the building of defence company Threod Systems in Viimsi on the night of 14 November. Eight residents of Latvia were detained on suspicion of involvement.\nThe Estonian authorities, including Foreign Minister Margus Tsahkna, said the attack had been organised by Russia's military intelligence agency, the GRU. The Kremlin rejected the accusations.\nEstonian Prime Minister Kristen Michal said the decision was linked to a whole series of hostile activities by Russia. The Estonian government estimated that the border closure should make it harder for Russian intelligence services to recruit people and help combat sanctions circumvention.\nNarva resident Boris plans to spend the next six months in Russia where he has a \"house and three cats\". His family will stay in Estonia - he plans to stay in touch through video calls. Boris says he does not want to abandon his house in Russia for fear of looters.\nWhen asked what he plans to do if, after six months, the border stays closed, Boris replies: \"There are no borders in the Lord's world.\"\nTravelling to or from Russia through neighbouring EU member-state Latvia or non-EU member Turkey will be much more expensive, says another Narva resident, Yelena. She and her three-year-old daughter have just returned to Estonia after a month in Ivangorod, where her elderly mother lives.\n\"My mother is 82,\" she says. \"We were trying to travel at least once a month to see her. She hurt her arm recently, so we stayed for longer to support her.\"\nAlthough Yelena's small daughter is dressed in a warm snowsuit, she is still very cold after they waited for an hour and a half on the bridge over the Narva river. People are being let through in groups on both sides of the border.\nIn the preceding days all border crossings operated irregularly. For example, on Sunday the governor of Russia's Pskov Region, Mikhail Vedernikov, wrote on social media that at the Koidula road checkpoint on the Estonian side had not allowed a bus through, \"leaving 62 passengers and the driver on neutral territory overnight! Without food, without facilities\". Estonia's Police and Border Guard Board responded that by morning all bus passengers had been admitted into the EU except one person \"without a valid travel document\".\nMonday is the last possible day to cross the border, which also affects the crossing at Luhamaa, so most people are travelling \"one way\".\nUsually, says a man from the queue who does not give his name, the queue would be much longer as there would be \"carriers\" and \"helpers\" here. \"Carriers\", he explains, travelled in both directions to trade food and various goods, crossing the border both ways on the same day. The \"helpers\" are people who sell places in the queue for money.\nHe retells rumours that on the final day places in the queue on the Ivangorod side were selling for up to several hundred euros but he says he did not see this himself and crossed much faster than usual. \"Bought some delicious Estonian food!\" he says happily before warmly wishing everyone a Happy New Year and heading off to the Russian side.\nAnother elderly woman in the queue carrying a shopping trolley is convinced she can \"sort out some business\" on the other side, in Russia, and return back to Estonia in just a couple of weeks.\nEvery",
+   "source": "BBC World",
+   "category": "World",
+   "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg",
+   "time": "2026-11-30T22:03:24+00:00",
+   "buzz": 1,
+   "ts": 1796076204,
+   "hot": false
+  },
+  {
+   "id": "0aaf76d0f3a7",
+   "title": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank",
+   "summary": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need",
+   "text": "What we know: Spanish journalist assaulted by Israeli settler in the West Bank\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nIssued on:\nIsraeli police have opened two investigations after three European journalists were assaulted by Israeli settlers near Jericho in the occupied West Bank. Viral footage shows Spanish journalist Laura de Chiclana being violently shoved as Israeli soldiers appear not to intervene. The attacks come amid record levels of settler violence, raising concerns over press freedom and the safety of journalists documenting violence against Palestinians, as Vedika Bahl explains in Truth or Fake.\nIsraeli police have opened two investigations after three European journalists were assaulted by Israeli settlers near Jericho in the occupied West Bank. Footage of Spanish journalist Laura de Chiclana being violently shoved in the presence of Israeli soldiers has circulated widely on social media, raising concerns over the safety of journalists documenting settler violence against Palestinians.\nSpanish journalist assaulted as soldiers look on\nThe footage, published on Saturday by Spanish television network Telecinco, shows Spanish journalist Laura de Chiclana being assaulted by an Israeli settler while reporting in the occupied West Bank.\nDe Chiclana, who specialises in covering the Middle East, was working on a report about the violence and harassment experienced by Palestinians at the hands of Israeli settlers when she herself became the target of an assault.\nIn the video, the journalist can be seen holding up her microphone towards a settler, explaining to him she does not speak Hebrew, before he violently shoves her. The footage has drawn widespread attention online, particularly because of the presence of Israeli soldiers just metres away who do not appear to intervene.\nSpeaking to AFP, de Chiclana said the man had approached her aggressively and grabbed her arm before violently pushing her as she tried to defend herself.\nAlthough the footage only emerged this weekend, the incident took place earlier in November near Jericho.\nAccording to Israeli media, foreign journalists had been visiting the area following a deadly confrontation between settlers and Palestinians in which an elderly Palestinian woman was shot dead. The confrontation followed the arrival of around 20 Israeli families in properties on the outskirts of Jericho, as part of an initiative led by an Israeli settlement movement.\nOn Sunday, Israeli police announced they had launched an investigation into the assault.\nTwo other European journalists attacked near Jericho\nIn a separate incident on Sunday, two journalists working for German media outlets were assaulted by Israeli settlers in the same area of the occupied West Bank.\nLeonardo Kahn, who works for German newspaper Handelsblatt, and Muriel Kalisch, a correspondent for news magazine Der Spiegel, were reporting at a school in the Jordan Valley when they came under attack.\nAccording to the Foreign Press Association (FPA), the journalists were assaulted by two Israeli civilians, one of whom was masked. Kahn was struck on the head and hand with a stick and had his camera stolen, while Kalisch was also hit. Both journalists managed to reach safety.\nIsrael's Foreign Ministry condemned the attack, saying such violence was \"unacceptable\" and \"would not be tolerated\". Israeli police opened a separate investigation.\nJournalists under attack amid record settler violence\nThe assaults are the latest in a series of documented attacks on journalists covering Israeli settler violence in the occupied West Bank.\nIn October, American photojournalist Heidi Levine was attacked by Israeli settlers while covering the Palestinian olive harvest for the Washington Post. She was hospitalised with broken vertebrae.\nJust ten days earlier, AFP photojournalist Jaafar Ashtiyeh was also hospitalised after being assaulted by settlers while documenting the olive harvest. In July, a team of CNN journalists was attacked near Ramallah.\nThese incidents come amid record levels of settler violence against Palestinians. According to the UN's Office for the Coordination of Humanitarian Affairs (OCHA), 467 settler attacks were recorded in October 2026 alone, the highest monthly figure since the UN began keeping records in 2006.",
+   "source": "France 24",
+   "category": "World",
+   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
+   "image": "https://s.france24.com/media/display/cf791406-ed07-11f1-8aaa-2196f73d5710/w:1280/p:16x9/Anglais-2026-11-30T19-43-45-744Z.jpg",
+   "time": "2026-11-30T21:57:37+00:00",
+   "buzz": 1,
+   "ts": 1796075857,
+   "hot": false
+  },
   {
    "id": "b2edbe326bda",
    "title": "Cursor Is Now Grok Build as SpaceX Folds Its Coding App Into Grok",
@@ -13,6 +167,20 @@
    "time": "2026-11-30T21:53:34+00:00",
    "buzz": 1,
    "ts": 1796075614,
+   "hot": false
+  },
+  {
+   "id": "a2d05dadba71",
+   "title": "Implementation of Le Pen's Ukraine retreat could create 'domino effect' in Europe, analyst says",
+   "summary": "FRANCE 24's Jennie Shin speaks with Tara Varma, Managing Director of the Strategic Foresight Programme at the German Marshall Fund, about the main French presidential candidates' position on Ukraine. She says that \"between Marine Le Pen, who's polling approximately at 38% and Jean-Luc Mélenchon betw",
+   "text": "FRANCE 24's Jennie Shin speaks with Tara Varma, Managing Director of the Strategic Foresight Programme at the German Marshall Fund, about the main French presidential candidates' position on Ukraine. She says that \"between Marine Le Pen, who's polling approximately at 38% and Jean-Luc Mélenchon between 12% and 18%, almost a majority of French voters would vote in favour of a much more pro-Russian position, less support for Ukraine, definitely less financial aid to Ukraine, and what I fear is a domino effect. Where she to come to power and implement these positions, there would be a number of other European member states who would want to basically follow on her path\".                            \n                                            \n            Keywords for this article",
+   "source": "France 24",
+   "category": "World",
+   "url": "https://www.france24.com/en/implementation-of-le-pen-s-ukraine-retreat-could-create-domino-effect-in-europe-analyst-says",
+   "image": "https://s.france24.com/media/display/b24896f6-ed00-11f1-a1a4-f9cf020caef6/w:1280/p:16x9/EN-20261130-213108-213936-CS.jpg",
+   "time": "2026-11-30T21:40:37+00:00",
+   "buzz": 1,
+   "ts": 1796074837,
    "hot": false
   },
   {
@@ -83,6 +251,20 @@
    "time": "2026-11-30T21:17:40+00:00",
    "buzz": 1,
    "ts": 1796073460,
+   "hot": false
+  },
+  {
+   "id": "cdf61cd1dda3",
+   "title": "Anthropic Expands Claude Projects Beta to Team and Enterprise Plans",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUtDbmppTF9aeEh4WUk2ODdZOEJxY20tSkhISHN6NjNBNzJhcVlmWU1NN0stX1hYdm9zY05TZThlM2tWUEk3UEJwM0Jwdk1RclRaMGVYa1B2SXZuU2VYcXhPN1Q3ckFDZC1femZkOUpCLUgwRlRoTWtPVmp1SVhiNElUOWh0NzVxMzZGWG92NTc4REU?oc=5\" target=\"_blank\">Anthropic Expands Claude Pro",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUtDbmppTF9aeEh4WUk2ODdZOEJxY20tSkhISHN6NjNBNzJhcVlmWU1NN0stX1hYdm9zY05TZThlM2tWUEk3UEJwM0Jwdk1RclRaMGVYa1B2SXZuU2VYcXhPN1Q3ckFDZC1femZkOUpCLUgwRlRoTWtPVmp1SVhiNElUOWh0NzVxMzZGWG92NTc4REU?oc=5\" target=\"_blank\">Anthropic Expands Claude Projects Beta to Team and Enterprise Plans</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unite.AI</font>",
+   "source": "Unite.AI",
+   "category": "AI",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUtDbmppTF9aeEh4WUk2ODdZOEJxY20tSkhISHN6NjNBNzJhcVlmWU1NN0stX1hYdm9zY05TZThlM2tWUEk3UEJwM0Jwdk1RclRaMGVYa1B2SXZuU2VYcXhPN1Q3ckFDZC1femZkOUpCLUgwRlRoTWtPVmp1SVhiNElUOWh0NzVxMzZGWG92NTc4REU?oc=5",
+   "image": null,
+   "time": "2026-11-30T21:16:03+00:00",
+   "buzz": 2,
+   "ts": 1796073363,
    "hot": false
   },
   {
@@ -660,6 +842,20 @@
    "hot": false
   },
   {
+   "id": "5875e877125f",
+   "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+   "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/\">https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50704",
+   "text": "<p>Article URL: <a href=\"https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/\">https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50704546\">https://news.ycombinator.com/item?id=50704546</a></p>\n<p>Points: 308</p>\n<p># Comments: 93</p>",
+   "source": "Hacker News",
+   "category": "AI",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "image": null,
+   "time": "2026-11-30T19:15:22+00:00",
+   "buzz": 1,
+   "ts": 1796066122,
+   "hot": false
+  },
+  {
    "id": "374dcb223cd1",
    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
    "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition,",
@@ -895,6 +1091,20 @@
    "time": "2026-11-30T18:28:53+00:00",
    "buzz": 1,
    "ts": 1796063333,
+   "hot": false
+  },
+  {
+   "id": "a118596bf4df",
+   "title": "A 5090 has more transistors than existed on the planet in 1972",
+   "summary": "Redirecting to Cumulative Transistors vs. Personal Devices\n  \n  Moved to Cumulative Transistors vs. Personal Devices.",
+   "text": "Redirecting to Cumulative Transistors vs. Personal Devices\n  \n  Moved to Cumulative Transistors vs. Personal Devices.",
+   "source": "Hacker News",
+   "category": "AI",
+   "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "image": null,
+   "time": "2026-11-30T18:28:15+00:00",
+   "buzz": 1,
+   "ts": 1796063295,
    "hot": false
   },
   {
@@ -1220,6 +1430,20 @@
    "hot": false
   },
   {
+   "id": "3170a092c207",
+   "title": "DeepMind Says Recursive Self-Improvement Is Speeding Up Gemini",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOQThYNE5NSE5JLTRPVEJpNEFBY3ZKR18tY05jRXFXd3kyazc2Ym05Z2ZoQ1duN0xQZDd6VEhMazJWQ1otVTE2X2YyOUV3T2I0UGhtNVpmU2RrZDYyNHYxbVJYZ3d0Zk80Z1o1d2U4enp0bzA1M19TQjhVQUlLZ216cHBQbXJ6Wk1jbE1YLUJfbVRYWXp1Rnc?oc=5\" target=\"_blank\">DeepMind Says Recursive",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOQThYNE5NSE5JLTRPVEJpNEFBY3ZKR18tY05jRXFXd3kyazc2Ym05Z2ZoQ1duN0xQZDd6VEhMazJWQ1otVTE2X2YyOUV3T2I0UGhtNVpmU2RrZDYyNHYxbVJYZ3d0Zk80Z1o1d2U4enp0bzA1M19TQjhVQUlLZ216cHBQbXJ6Wk1jbE1YLUJfbVRYWXp1Rnc?oc=5\" target=\"_blank\">DeepMind Says Recursive Self-Improvement Is Speeding Up Gemini</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finimize</font>",
+   "source": "Finimize",
+   "category": "AI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQThYNE5NSE5JLTRPVEJpNEFBY3ZKR18tY05jRXFXd3kyazc2Ym05Z2ZoQ1duN0xQZDd6VEhMazJWQ1otVTE2X2YyOUV3T2I0UGhtNVpmU2RrZDYyNHYxbVJYZ3d0Zk80Z1o1d2U4enp0bzA1M19TQjhVQUlLZ216cHBQbXJ6Wk1jbE1YLUJfbVRYWXp1Rnc?oc=5",
+   "image": null,
+   "time": "2026-11-30T17:48:50+00:00",
+   "buzz": 2,
+   "ts": 1796060930,
+   "hot": false
+  },
+  {
    "id": "95f38ab580c6",
    "title": "Kenyans splash 8.5bn for Dangote shares via NSE",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNVU1ZNnlJOEZLb3QxWkppSnlhNEJHMS1WbXJ1SGh1eTNQWnotZDB6M3lrU1pYUmdXakpja09CazNmMG14SUxYTUIyTjdCSmpzUW1MWVdIUy1iaTNEWWllV2xvRUdTWEpHSUpOTmFJNUo1dHRLRmxVVllCSlIxc09GTGdCRm1nMVJaTElxcmx4RFVLdnNJSXoxd1ZQWEg1Q0U0WnE3RUt4MlQtekcza2RjRnhDYVZ1Z3ktaX",
@@ -1346,6 +1570,20 @@
    "hot": false
   },
   {
+   "id": "84cac534d45f",
+   "title": "HFCB reports 56.5 percent after tax profit",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN3lpT21zbFFpQTBXbS10SlNnMzhTVVE4U2FCTXZIMFQyRkpob2xUcWtYWDBYcVdOS01PTVlpVk1wajVmOEROUFdVVGc1NnJyS3VBU2tYN3Fza1haQ1pfYWhGUjU4Zk5NeFJNWm1UQUhBYXJMVnB5YnZnc0JEV2ZPdDZteURkaVdLcU94VmZ3U0NNTkY3NDVWSWZnTkJiYmFHX05UamQ2bVRfUlFYaEFJU3BWcks3N29P?o",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN3lpT21zbFFpQTBXbS10SlNnMzhTVVE4U2FCTXZIMFQyRkpob2xUcWtYWDBYcVdOS01PTVlpVk1wajVmOEROUFdVVGc1NnJyS3VBU2tYN3Fza1haQ1pfYWhGUjU4Zk5NeFJNWm1UQUhBYXJMVnB5YnZnc0JEV2ZPdDZteURkaVdLcU94VmZ3U0NNTkY3NDVWSWZnTkJiYmFHX05UamQ2bVRfUlFYaEFJU3BWcks3N29P?oc=5\" target=\"_blank\">HFCB reports 56.5 percent after tax profit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Daily</font>",
+   "source": "Business Daily",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN3lpT21zbFFpQTBXbS10SlNnMzhTVVE4U2FCTXZIMFQyRkpob2xUcWtYWDBYcVdOS01PTVlpVk1wajVmOEROUFdVVGc1NnJyS3VBU2tYN3Fza1haQ1pfYWhGUjU4Zk5NeFJNWm1UQUhBYXJMVnB5YnZnc0JEV2ZPdDZteURkaVdLcU94VmZ3U0NNTkY3NDVWSWZnTkJiYmFHX05UamQ2bVRfUlFYaEFJU3BWcks3N29P?oc=5",
+   "image": null,
+   "time": "2026-11-30T17:15:00+00:00",
+   "buzz": 1,
+   "ts": 1796058900,
+   "hot": false
+  },
+  {
    "id": "8c1c641eb51f",
    "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
    "summary": "Did Netanyahu avoid clearing International Stabilization Force?\nNewsFeed\nDid Netanyahu avoid clearing the International Stabilization Force?\nIsrael approved an initial deployment of the International Stabilization Force into Gaza after months of delays. Israel’s foreign ministry says its main goal i",
@@ -1357,6 +1595,20 @@
    "time": "2026-11-30T17:14:24+00:00",
    "buzz": 1,
    "ts": 1796058864,
+   "hot": false
+  },
+  {
+   "id": "bc085519309b",
+   "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+   "summary": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens\n- Published\nFormer Philippines president Rodrigo Duterte has pleaded not guilty to all charges at the opening of his trial in The Hague over thousands of extra-judicial killings allegedly committed during his anti-drug",
+   "text": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens\n- Published\nFormer Philippines president Rodrigo Duterte has pleaded not guilty to all charges at the opening of his trial in The Hague over thousands of extra-judicial killings allegedly committed during his anti-drug campaign.\nDuterte, 81, is charged with crimes against humanity, including three counts of murder and attempted murder, at the International Criminal Court (ICC).\nIn opening arguments, the prosecution alleged he had \"used police and hitmen\" to kill suspected drug dealers and users.\nThe charges cover 49 alleged incidents, involving 76 murders and two attempted murders between 2011 and 2019. Duterte's defence are expected to argue that this was tough-talking rhetoric not to be taken literally.\nWearing an open-necked white shirt and black zipped jacket, Duterte appeared calm as he sat in court, flanked by a security guard on either side.\nThe packed public gallery contained his supporters - he is still popular - but also those who believe this was a day of reckoning for a man they hold responsible for the deaths of thousands of people.\nThe court fell silent as the former strongman stood unsteadily and said: \"I plead not guilty to all the charges.\"\nIt's the most high-profile trial the ICC has seen. Duterte is the first Asian leader to be tried by the court and, if found guilty, would be the first former head of state or government to be convicted there.\nThe charges relate to both Duterte's time as mayor of the southern city of Davao and his period in office as head of state.\nThe prosecution accuses him of aiding and abetting, ordering, and incentivising a campaign of extrajudicial killings as president - and before that in Davao, where they alleged he had sat \"at the apex\" of a \"death squad\".\nAs president from 2016-2022, Duterte openly encouraged the police to shoot and kill suspected drug dealers and users. He also hired hitmen to \"neutralise\" those branded as criminals, prosecutors say.\nThe killings, which often involved people being gunned down on the streets or in alleys by unidentified men, sparked outrage. Human rights monitors say the campaign targeted small-time pushers from the country's urban poor, while failing to bring big-time dealers and kingpins to justice. They also say suspects were summarily executed.\nThe true toll will never be known, although some rights groups believe as many as 30,000 people were killed in the campaign, which was codenamed Operation Double Barrel.\nProsecutors showed video evidence - including a four-minute montage of clips - of Duterte boasting of his actions in creating, directing and protecting a system of extrajudicial killings targeting suspected drug dealers and users.\nIn one speech he held up a hit list of high-value targets. In others he vowed that the fish in Manila Bay would become fat, and the funeral parlours rich, from all the dead bodies.\nThe prosecution said that, according to video evidence of press conferences and other televised speeches shown to the courtroom, Duterte \"repeatedly admitted he committed the crimes we are here for\".\n\"Decades of murdering his own people, decades of murdering the children of the Philippines... He claims he did it all for his country,\" prosecutors told the court.\nTo conclude their opening remarks, a clip of Duterte at a Hong Kong rally with Filipino overseas workers was played.\nThe speech, made three days before his extradition to The Hague in 2025, shows Duterte performing a cut-throat gesture whilst justifying the alleged killings during what he called his war on drugs.\n\"He is the man with the gun, he is the killer,\" the prosecution said. \"The evidence shows the opposite [of remorse] - it shows that he is proud of the killings.\"\nThe drug war killings followed a \"modus operandi\", or pattern, the court heard.\n\"They were not random acts of violence. They were a systematic attack,\" the prosecution told the court, outlining how police allegedly carried out the killing of targets of the anti-drugs campaign:\n- First, the target was identified\n- The target was then murdered in a police operation\n- Weapons drugs or money were then planted at the crime scene\n- Unofficial rewards were paid\n- Related police reports of the incident would then be falsified to include a \"situation in which the suspect supposedly fought back and the police had no choice but to shoot them in self-defence.\"\nThe prosecution added that in these police reports, the wording was \"almost identical, almost copy-paste, sometimes literally\".\nProsecutors also named six alleged co-conspirators:\n- Ronald \"Bato\" Dela Rosa, chief Davao City police officer (DCPO) from 2012 to 2013\n- Vincente Danao, chief DCPO from 2013 to 2016\n- Camilo Cascolan, finance chief of the DCPO\n- Dante Gierran, director of the National Bureau of Investigation for the Davao region\n- Vitaliano Aguirre II, a lawyer\n- Christopher Lawrence \"Bong\" Go, then-special assistant to Duterte.\nAs the curtain closed at the end of day one, Rodrigo Duterte smiled and waved, while some of his supporters blew kisses.\nNext to them sat victims' families seeking justice that their loved ones had so far been denied.\nLlore Pasco, 72, blames Duterte's brutal crackdowns for the death of her two sons in 2017 and travelled from Manila to witness the start of the trial.\nShe said she felt the darkest period in her life was coming to an end.\nA representative for the victims had earlier told the court \"this trial concerns human lives... people with names, families, aspirations and a future\".\n\"Regardless of whether they abused drugs, sold drugs or committed other offences\" they had a right to life and due process, she said.\nTo secure a guilty verdict the prosecution must prove its case beyond reasonable doubt.\nDuterte's defence will have an opportunity to make opening statements later this week. Lawyers for the former president have said the death toll during the drug campaign was caused by excessive police enforcemen",
+   "source": "BBC World",
+   "category": "World",
+   "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg",
+   "time": "2026-11-30T17:12:42+00:00",
+   "buzz": 1,
+   "ts": 1796058762,
    "hot": false
   },
   {
@@ -1859,7 +2111,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
    "time": "2026-11-30T15:46:43+00:00",
-   "buzz": 2,
+   "buzz": 1,
    "ts": 1796053603,
    "hot": false
   },
@@ -2032,62 +2284,6 @@
    "hot": false
   },
   {
-   "id": "5f958c5ae8a8",
-   "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-   "summary": "Security shake-up in Iran hints at consolidation of power by supreme leader\nNew positions are created within the Supreme National Security Council, while the Ministry of Intelligence is heading for an overhaul.\nTehran, Iran – Iran’s military and political power structures are undergoing dramatic cha",
-   "text": "Security shake-up in Iran hints at consolidation of power by supreme leader\nNew positions are created within the Supreme National Security Council, while the Ministry of Intelligence is heading for an overhaul.\nTehran, Iran – Iran’s military and political power structures are undergoing dramatic changes amid a shake-up of Iran’s security and intelligence apparatus.\nThe changes send a strong and defiant signal to the United States and Israel, since they launched their surprise assault on Iran on February 28, sparking a nine-month war.\nIt also signals a shift towards a more security-dominated system at a time when the Islamic Republic faces considerable domestic and external challenges, experts have said.\nState-linked media outlets and social media accounts report that Mohsen Rezaei, who was made secretary of the top decision-making body the Supreme National Security Council (SNSC) in August by Supreme Leader Mojtaba Khamenei, has made several appointments to create new authorities. Last week, Khamenei called for a “transformation” and “a new birth” of the Basij, a paramilitary organisation of Iran’s Islamic Revolutionary Guard Corps (IRGC).\nAt the same time, the parliament has been advancing a bill to overhaul the Ministry of Intelligence and Security, also on Khamenei’s orders.\nThe office of the supreme leader, who remains unseen to the public about nine months after replacing his assassinated father, Ayatollah Ali Khamenei, has reached out to prominent religious leaders for support.\nSaeid Golkar, an associate professor in political science at the University of Tennessee at Chattanooga in the US, said both the intelligence restructuring and the Basij’s new transformation are aimed at helping the supreme leader and political elites consolidate power.\n“While the former centralises intelligence authority at the top, the latter expands Mojtaba’s surveillance and coercive capacity at the societal level,” Golkar told Al Jazeera.\n“More broadly, I think these developments are examples of the continuing transformation of the Islamic Republic from a clerically dominated system into a security-dominated theocratic regime.”\nMeanwhile, at least six senior clerics have individually endorsed Khamenei as a “marja-e taqlid” or “source of emulation” whose rulings Shia Muslims must follow, in recent weeks.\nAmong the latest was Ayatollah Hashem Hosseini Bushehri, who chairs the Society of Seminary Teachers of Qom, an important religious authority for the theocratic establishment.\nA ‘parallel government’?\nIran has a complex power arrangement, with a government led by the president but with key powers and national decisions essentially decided by the supreme leader and key security figures.\nMultiple hardline and conservative figures have been installed at the secretariat of the security council to cover food, energy, infrastructure, and defence, according to news outlets affiliated with the IRGC and other state bodies.\nAt the same time, the elected government, led by moderate President Masoud Pezeshkian, already has a host of ministers and other officials who cover those areas. This has led to speculation among some state-linked media outlets and figures that Rezaei’s new appointments effectively weaken the already diminished authority of the presidency.\nThe reformist Sazandegi newspaper asked who parliament could hold accountable if council appointees made decisions that ministers had to carry out. Rouydad24 described the team as Rezaei’s “personal cabinet”.\nBut the political desk of the hardline Mehr news website defended the appointments as a way to strengthen coordination, and insisted that “the secretariat of the security council is not going to form a parallel government”.\nThe makeup of the new appointees has also raised eyebrows since most of them are close to Rezaei, a four-time presidential candidate who never managed to attain elected office, and other hardliners.\nOthers are former officials from late President Ebrahim Raisi‘s administration. Ali Akbar Mehrabian, who has reportedly been appointed as energy adviser to the security council’s secretariat, used to be Raisi’s energy minister. Mehdi Dousti, deputy for infrastructure, was governor of the southern Hormozgan province near the Strait of Hormuz.\nAlireza Peyman-Pak was the former head of a new food security task force, used to head the Trade Promotion Organization of Iran, and later oversaw agricultural trade. The new social affairs adviser of the security council, Mostafa Zamanian, ran the Raisi presidency’s Center for Strategic Studies.\nRezaei has also reportedly appointed Mohsen Dehnavi as the secretariat’s deputy for “resistance economy” to help combat the impacts of the US naval blockade, sanctions, and aerial and overland border disruptions on the Iranian economy. Dehnavi is a former member of parliament with ties to the ultra-hardline Paydari Front who also acts as the spokesman of the Expediency Council.\nAnother significant reported appointment made Yahya Rahim Safavi, a member of the IRGC old guard, the deputy for defence affairs. Safavi was deputy commander-in-chief of the IRGC under Rezaei, and succeeded him in 1997 to helm the organisation for a decade. He already served as military adviser to the supreme leader before his latest reported appointment.\n“We may eat dirt, but we will never give up on our land,” Rezaei told US broadcaster CNN in his latest interview. He also insisted that Iran will not “surrender” or give up its seven conditions required for ending the war and letting the shipping in the Strait of Hormuz return to normal, after months of attacks on oil tankers.\nIntelligence overhaul ordered by Khamenei\nElements within the Islamic Republic have increasingly acknowledged security and intelligence lapses that allowed Israel to assassinate a large number of senior leadership figures and launch sabotage operations.\nDozens of military and security officials and nuclear scientists were killed during last year’s 12-day war. The",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ae2f0b7-1793257655.jpg?resize=1920%2C1440",
-   "time": "2026-11-30T15:22:27+00:00",
-   "buzz": 1,
-   "ts": 1796052147,
-   "hot": false
-  },
-  {
-   "id": "22868232af2d",
-   "title": "Abstentions and realignment: Why BSW and FDP are dropping the 'firewall' against the far-right AfD",
-   "summary": "Germany: Small parties BSW and FDP open the door to the far-right AfD\nNovember 30, 2026\nIn just a few days, two political parties significantly changed their positions toward the Alternative for Germany (AfD), a party that Germany's domestic intelligence agency has officially classified as a far-rig",
-   "text": "Germany: Small parties BSW and FDP open the door to the far-right AfD\nNovember 30, 2026\nIn just a few days, two political parties significantly changed their positions toward the Alternative for Germany (AfD), a party that Germany's domestic intelligence agency has officially classified as a far-right extremist party in several German states.\nBoth the Alliance for Social Justice and Economic Reason (BSW), a party that is socially conservative and economically left-wing, and the neoliberal Free Democratic Party (FDP) now both oppose the so-called firewall against the AfD. Within German politics, the firewall is a term used to describe a firm refusal to cooperate with parties considered or believed to be extremist.\nThe BSW, founded by the prominent yet controversial former Left Party politician Sahra Wagenknecht, has long opposed the firewall. However, at its national party convention in Dresden at the weekend, the BSW has laid the groundwork for Germany's first AfD state premier to take office. The BSW officially decided to abstain from voting.\nThe BSW is the smallest party in the state parliament of Saxony-Anhalt. They are the only political party that has indicated a readiness to help the top candidate of the far-right Alternative for Germany (AfD), Ulrich Siegmund, into the office of State Premier.\nIf Siegmund falls short of winning the absolute majority of 42 votes in the first two rounds of voting, a third round will be held in which a simple majority will suffice to win. The BSW has announced plans to abstain from that vote, making an AfD victory possible.\nThis further alignment with the AfD announced at the BSW party convention triggered dozens of resignations from the party.\nThe FDP changes course\nNow, the neoliberal Free Democratic Party (FDP) has taken a similar stance. The FDP played a decisive role in shaping politics in Germany, and was part of many federal governments.\nHowever, since its defeat in the 2025 general election, the party has seen one beating after another at the ballot box and has all but disappeared from the public eye. It failed to cross the 5% threshold for representation in the Saxony-Anhalt parliament\nNow, the FDP's national executive board has decided that wherever it is still represented in parliament, \"The FDP will vote based on the merits of each issue, regardless of whether other parties support or oppose a proposal. Elected representatives are essentially free to make their own decisions. There will be no agreements, cooperation or coalitions with extremist parties.\"\nPundits see this decision as an attempt to reverse the slide into political irrelevance, and it marks a sharp departure from the party's previous position.\nIn an interview with the media outlet Politico, FDP leader Wolfgang Kubicki defended the change of course, saying the party needed to align its official position with political reality. \"If there are reasonable proposals, they should be implemented, regardless of where the votes come from.\" At the party's national convention in Berlin at the end of May, FDP Secretary-General Martin Hagen already questioned the firewall against the AfD.\nMarie-Agnes Strack-Zimmermann, an FDP member of the European Parliament, has been a vocal opponent of such a change. In May, she accused Kubicki and Hagen of engaging in an \"unacceptable debate over the firewall.\" However, she has now changed her position and has been defending the executive board's decision on X. \"Our policy should be based on our convictions. That doesn't mean negotiating with the AfD, coordinating with it or relying on it to secure majorities,\" she said.\nA gamble with the next elections in mind\nWhether dismantling the firewall against the AfD will ultimately pay off for the BSW or the FDP won't be clear until 2027, when five state elections will be held. Among them are North Rhine-Westphalia, home to around one-fifth of Germany's population and Schleswig-Holstein. The FDP is still represented in both state parliaments, where it is part of the opposition.\nCurrent polling suggests that neither party has a significant chance of gaining ground in North Rhine-Westphalia, where they are polling at around 3%. The FDP may have a glimmer of hope in Schleswig-Holstein, the home state of its national leader, Wolfgang Kubicki. The party is polling there at 6%, just above the 5% electoral threshold. However, that poll was conducted prior to the FDP's official decision to no longer maintain the firewall against the AfD.\nThis article was originally written in German.",
-   "source": "DW",
-   "category": "World",
-   "url": "https://www.dw.com/en/abstentions-and-realignment-why-bsw-and-fdp-are-dropping-the-firewall-against-the-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/80099774_6.jpg",
-   "time": "2026-11-30T15:22:00+00:00",
-   "buzz": 1,
-   "ts": 1796052120,
-   "hot": false
-  },
-  {
-   "id": "0c55166de525",
-   "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
-   "summary": "Are Yemen’s warring parties any closer to peace as they trade attacks?\nThe Houthis and the Saudi-led coalition have laid out their terms for ending the war amid tit-for-tat attacks on ports.\nThe Houthis and the Saudi-led coalition backing Yemen’s internationally recognised government have outlined t",
-   "text": "Are Yemen’s warring parties any closer to peace as they trade attacks?\nThe Houthis and the Saudi-led coalition have laid out their terms for ending the war amid tit-for-tat attacks on ports.\nThe Houthis and the Saudi-led coalition backing Yemen’s internationally recognised government have outlined their conditions for ending the fighting in Yemen, even as they continue to trade attacks.\nThe Iran-aligned Houthis have proposed a comprehensive ceasefire to Saudi Arabia through Oman while the Saudi-led coalition has insisted the group accept a United Nations-backed peace plan.\nThe Houthis announced the proposal on Sunday after the coalition said the war could end “tomorrow” if they accepted the UN plan as fighting that has killed thousands of people in recent months intensifies.\nHere’s what we know:\nWhat are both sides saying?\nIn a statement, Mahdi al-Mashat, head of the Houthis’ Supreme Political Council, called for a ceasefire “on land, at sea and in the air”; the reopening of airports and seaports; oil exports to pay public sector salaries; and the release of all prisoners.\nHe said Riyadh had yet to respond positively to the proposal, which was conveyed by Oman, the mediator in the Saudi-Houthi talks that preceded the UN plan.\nAt the same time, the Saudi-led coalition wants the Houthis to accept the UN-backed roadmap and negotiate with Yemen’s government, its spokesperson, Major-General Turki al-Maliki, said last week.\n“If the Houthis decided to go for the roadmap with the Yemeni government, the war can end … tomorrow,” he told the Reuters news agency.\nAl-Maliki promised to continue applying military pressure to the group until it returned to the negotiating table. He also called Aden, the government’s interim capital, Riyadh’s “red line” as Houthi fighters advance towards the port city.\nWhat is the UN-endorsed peace plan for Yemen?\nUN Special Envoy for Yemen Hans Grundberg began drawing up the roadmap in December 2023 after announcing the warring parties had committed to steps towards a nationwide ceasefire.\nThose steps included paying all public sector salaries, resuming oil exports, opening roads in Taiz and elsewhere, easing restrictions on Sanaa’s airport and the port in Hodeidah, and preparing for an inclusive political process.\nIts implementation stalled amid Houthi attacks on Red Sea shipping, which the group said were in solidarity with Palestinians facing Israel’s genocidal war on Gaza.\nInstead of the roadmap, the Houthis are insisting on a bilateral peace deal struck with Saudi Arabia, bypassing any direct agreement with the Yemeni government. This would be mediated by Oman, which has previously helped facilitate Saudi-Houthi talks, negotiating prisoner releases and brokering a ceasefire between the US and the Houthis in May 2025.\nWhat’s the latest on the fighting?\nThe coalition said it destroyed 16 military targets on Monday, including at a port in the Houthi-held town of Ras Isa, after it announced it had intercepted a Houthi missile and drone attack on western Saudi Arabia.\nOn Sunday, the Houthis announced they had conducted five attacks on Saudi Arabia, targeting the kingdom’s gas plants, security personnel, a radar system and one of Saudi Arabia’s largest ports in Jeddah, claiming direct hits.\nMilitary spokesman Yahya Saree declared that the group would continue to “enforce the equation of a siege for a siege and an escalation for an escalation”.\nThe attacks on Ras Isa and Jeddah come as part of a recent spiral of escalation by both sides targeting seaports. Yemen relies on overseas shipments for the vast majority of its commercial and humanitarian goods with the port of Hodeidah – struck last week – handling 70 to 80 percent of these imports.\nOn the ground, the Houthis have made rapid gains since a return to full-scale war in September and now stand a mere 65km (40 miles) from Aden. In addition to being the interim capital, it also serves as a hub for humanitarian operations in the country, placing millions of people at risk if fighting disrupts them.\nPresident Rashad al-Alimi marked Yemen’s Independence Day with a speech on Sunday that promised to reverse Houthi gains and continue military operations until the group is defeated.\nMeanwhile, international rights groups have warned that Yemen’s civilians are struggling to afford basic food items. The UN estimated that more than half of the population suffers hunger and said conditions are worsening by the day.\nAre we moving towards a political solution to the conflict?\nYemeni analysts told Al Jazeera that the Houthi proposal is not likely to produce a lasting peace.\n“I do not believe there is much cause for excessive optimism at this stage,” said Tawfiq al-Hamidi, a Yemeni lawyer and head of the Geneva-based rights group SAM. “Proposing peace initiatives at the same time as continued military escalation does not necessarily indicate a genuine political will to end the war.”\nHe told Al Jazeera that he believes the Houthis are seeking to turn their military gains into political gains and leverage at the negotiating table.\nThe Saudi-led coalition and the Yemeni government have previously resisted calls to allow unfettered access to Houthi-controlled ports, citing concerns over weapons smuggling, a problem magnified by the rebel group’s increasing military strength and capabilities.\nThe Houthi proposal could also be interpreted as a response to al-Maliki’s statement that the war could end if the Houthis would return to the negotiation table, representing “an attempt to portray the Houthis as a party that does not seek war and is inclined towards peace”, he said.\nNabil al-Bukairi, a policy expert specialising in Yemen, told Al Jazeera that he believes Saudi Arabia and the Yemeni government no longer trust the Houthis after the failure of numerous rounds of talks over the years.\nHe said the Houthis were engaged in “political manoeuvring” to promote the idea of a return to the roadmap but doubted their seriousness.\n“There may inde",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VY3WE__v1__HighRes__YemenSaudiIranUsIsraelWar-1796043308.jpg?resize=1920%2C1440",
-   "time": "2026-11-30T15:20:40+00:00",
-   "buzz": 1,
-   "ts": 1796052040,
-   "hot": false
-  },
-  {
-   "id": "73f58bb657f6",
-   "title": "Will exiled Sheikh Hasina return to Bangladesh in December?",
-   "summary": "Will Sheikh Hasina return to Bangladesh in December?\nNovember 30, 2026\nLast week, Bangladesh's ousted Prime Minister Sheikh Hasina, who fled to India following a deadly mass uprising in 2024 that toppled her government, announced that she intends to return to the country on December 16.\nThe 79-year-",
-   "text": "Will Sheikh Hasina return to Bangladesh in December?\nNovember 30, 2026\nLast week, Bangladesh's ousted Prime Minister Sheikh Hasina, who fled to India following a deadly mass uprising in 2024 that toppled her government, announced that she intends to return to the country on December 16.\nThe 79-year-old said she would return despite being sentenced to death for crimes against humanity during the uprising after a trial in absentia in 2025.\nThe UN says as many as 1,400 people may have been killed during the uprising, most of them shot by Bangladesh's security forces.\nHasina, who has lived in an undisclosed location in India since her ouster, has denied the allegations against her and insisted that the trial and sentencing were politically motivated.\nHer return, which she first mooted earlier this year, has further fueled already simmering political tensions in Bangladesh.\nWhy is Dhaka insisting that Hasina be extradited?\nHasina reportedly called on the government — controlled by the Bangladesh Nationalist Party (BNP) — to send an aircraft from Bangladesh's state-owned carrier Biman to bring her home. For most of Hasina's time in power, the BNP was the main opposition party.\nBut the government in Dhaka swiftly turned down the request, saying that Hasina must be extradited to Bangladesh as a fugitive criminal.\nSpeaking to DW, Mohammad A Arafat, a spokesperson for Hasina's Awami League party, dismissed the trial and death sentence as \"unfair\" and said that Hasina was still willing to return voluntarily to face a new trial.\n\"Can there be a bigger example of accountability than this?\" said Arafat, who is also living in exile and was sentenced to death in absentia for crimes against humanity.\nArafat, who served as Information Minister during Hasina's last term, added that to facilitate her return, the BNP government could have issued her a new passport or travel document, which was revoked after she fled Bangladesh.\nBangladesh's state minister for foreign affairs, Humaiun Kobir, roundly dismissed that notion, telling reporters in a briefing last week in Dhaka that Hasina would return only \"in handcuffs or under strict surveillance.\"\n\"The reality is that no terrorist will ever be allowed to return this way without extradition,\" Kobir said.\nIndian foreign ministry spokesperson Randhir Jaiswal reiterated that New Delhi is assessing Dhaka's extradition request in line with its established processes.\n\"The case of a ‌citizen willing to return voluntarily to her country on a travel document is a matter separate from the extradition request,\" Jaiswal said, responding to a question at a regular media briefing in Delhi on Wednesday. He did not elaborate.\nPolitical violence escalates amid Hasina's planned return\nPolitical violence in Bangladesh has escalated since Hasina floated the idea of her returning to Bangladesh earlier this year. The unrest has left several people dead and scores injured, with arson attacks, crude-bomb explosions and clashes reported across multiple districts.\nGrameen Bank, founded by former interim leader Muhammad Yunus, said more than 100 of its branches had been targeted in arson attacks this month.\n\"Since the beginning of November, Grameen Bank branches have been attacked with petrol bombs almost every day, accompanied by the 'Joy Bangla' slogan,\" Yunus said in a statement posted on social media last week, referring to a chant associated with the Awami League.\nYunus established Grameen Bank in the early 1980s to provide small loans to rural women. He and the bank were jointly awarded the Nobel Peace Prize in 2006.\nYunus assumed office as the interim leader of a caretaker government after the uprising that ousted Hasina's Awami League government in August 2024.\nDuring his tenure, which lasted until February 2026, Hasina's party was suspended and its activities banned until the end of the trial of the Awami League and its leaders.\nBangladesh's Home Minister Salahuddin Ahmed has accused Awami League leaders abroad of inciting supporters to destabilize Bangladesh and torch property.\nBut Awami League spokesman Arafat denied the allegation, claiming that the violence is the result of \"years of oppression\" his party's supporters have faced since Hasina's ouster.\n\"You are arresting our activists and beating their lawyer in broad daylight, and then police come to arrest the lawyer — when such incidents keep happening for months, for two years, the space for violence emerges,\" he told DW.\nNavine Murshid, an associate professor of Political Science at Colgate University in New York, said political parties using violence to \"exercise dominance\" would be counterproductive and were unlikely to \"win [the] hearts and minds\" of Bangladeshis, many of whom just want peace and stability.\nMurshid also told DW that the violence \"seems to be about scoring a point\" and \"seems to be orchestrated to prove Sheikh Hasina's point that without her, Bangladesh would become unstable.\"\n\"I don't think it's a law-and-order issue, but a political issue that stems from banning the Awami League. We need to recognize that a banned Awami League can be far more dangerous and far more popular than it would otherwise be,\" she added.\nThe BNP government, led by Prime Minister Tarique Rahman, is reportedly seeking ways to make the temporary ban on the Awami League permanent. The Dhaka-based International Crimes Tribunal (ICT) is investigating the party and plans to prosecute it as a political organization for crimes against humanity allegedly committed during the uprising.\nWill Hasina return on December 16?\nHasina's suggested date of return, December 16, is Victory Day in Bangladesh, which marks the end of the 1971 war of independence from Pakistan. The date carries particular significance for the Awami League, whose founder, Sheikh Mujibur Rahman, led the independence movement. Rahman was also Hasina's father.\nAwami spokesperson Arafat says the proposed date only referred to the flight Hasina wanted the BNP government to ar",
-   "source": "DW",
-   "category": "World",
-   "url": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/74837649_6.jpg",
-   "time": "2026-11-30T15:17:00+00:00",
-   "buzz": 1,
-   "ts": 1796051820,
-   "hot": false
-  },
-  {
    "id": "82110fbe1c34",
    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
    "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced “commercial partnerships” with several news publishers with the goal of expanding Siri AI’s ability to respond with “accurate, up-to-date information from the web.”\nApple’s improving Siri AI responses through licensing",
@@ -2116,20 +2312,6 @@
    "hot": false
   },
   {
-   "id": "ec0d73b56169",
-   "title": "Kabayel defends title — but wants call from Chancellor",
-   "summary": "Germany's new heavyweight boxing champion wants recognition at home\nNovember 30, 2026\n\"Of course, I would have been happy if the chancellor had called me at least once.\"\nWith these words, boxing champion Agit Kabayel shifted the focus after his world title fight towards politics and issues of integr",
-   "text": "Germany's new heavyweight boxing champion wants recognition at home\nNovember 30, 2026\n\"Of course, I would have been happy if the chancellor had called me at least once.\"\nWith these words, boxing champion Agit Kabayel shifted the focus after his world title fight towards politics and issues of integration.\nThe heavyweight world champion from Germany had just defended his title in front of 53,000 fans at Düsseldorf's football stadium, but he didn't start by talking about punches, victories, or titles.\nInstead, the 34-year-old lamented what he saw as a lack of recognition for his athletic success. According to him, after winning the world title in June, he had received calls from Kurdistan, but none from the Chancellor's Office in Berlin.\nHistory maker nearly 100 years later\nIn doing so, Kabayel has achieved something that generations of German heavyweight boxers had failed to do before him. Ninety-four years after Max Schmeling, a German boxer is once again the heavyweight world champion and has now also won a world title fight in boxing's premier division.\nKabayel had previously inherited the world title virtually without a fight. After successfully earning the title of WBC interim world champion, the World Boxing Council (WBC) promoted him to full world champion when WBC titleholder Oleksandr Usyk relinquished his world championship belts in the summer of 2026.\nKabayel himself admitted that the feeling of being a world champion hadn't quite sunk in yet. His first title defense was particularly important to him, because it showed he deserved his place at the top.\nMore than just a personal triumph\nThe son of Kurdish immigrants also sees his success as a message to many people with a migrant background. \"I made history for Germany. I made history for Kurdistan,\" he said after his victory.\nIn Düsseldorf, Kabayel proved that he was not just a champion on paper. Against Nelson Hysa of Albania, he dominated the fight from the very start. Already in the first round, the German champion landed several hard combinations.\nHysa put up a fight, but quickly seemed to be running out of steam. As Kabayel kept up the pressure, Hysa eventually turned away at the end of the second round and let his fists drop. Kabayel landed one more hard blow to the Albanian's lower jaw, and then the challenger's corner threw in the towel. The fight was over and was ruled a technical knockout. For Kabayel, it was his 28th victory in his 28th professional fight.\nKabayel critical of his opponent\n\"The world championship is the chance of a lifetime. And you can't just step into the ring like that,\" Kabayel said afterward, criticizing his opponent. He said that when he looked Hysa in the eyes before the fight, he already had a feeling the bout wouldn't last long.\nThe spectators didn't seem to mind. Long before the first bell rang, an extraordinary atmosphere bubbled in the stadium in Düsseldorf. Time and again, the fans chanted their hero's name. When Kabayel entered to the tune of Herbert Grönemeyer's song \"Bochum,\" the excitement in the stands nearly boiled over.\nNumerous Kurdish flags were visible in the stands. After his victory, the world champion posed with a German-Kurdish flag he had designed himself. For him, this marked the fulfillment of a childhood dream. \"That was my dream when I was a little boy,\" he said later.\nHome in the Ruhr, roots in Kurdistan\nKabayel was born in Leverkusen in 1992, but grew up in Bochum in the Ruhr region. After finishing school, he completed an apprenticeship as a track layer, but never worked in that profession. Instead, he focused entirely on his career as a boxer.\nLong before he became a world champion himself, he gained experience training with the sport's biggest names. Kabayel served as a sparring partner for heavyweight greats like Tyson Fury and Anthony Joshua. By training with the world's best boxers, he continued to develop his skill in the ring.\nKabayel repeatedly emphasizes that Germany is his home. This is where he grew up, where he learned to box, and where his career began. At the same time, he feels a strong connection to Kurds around the world. His family comes from Kurdistan, and the boxer regularly uses his fame to draw attention to the Kurdish community.\nThis dual identity shapes his sense of self. Before his home fight, he explained that one of his biggest battles was taking place outside the ring. He wanted to foster acceptance for the Kurds and show that people with different cultural roots are, of course, part of German society. This is also why the lack of recognition from German political circles has hurt him.\nDW has requested an interview with Kabayel, but has not received a reply.\nFollowing in Max Schmeling's footsteps\nThe fact that Kabayel's name is mentioned in the same breath as Max Schmeling underscores the historical significance of his success. Schmeling was the heavyweight world champion from 1930 to 1932 and, for a long time, the only German champion in that weight class.\nIn the decades that followed, there were numerous attempts. Karl Mildenberger challenged Muhammad Ali. Axel Schulz fought George Foreman in the 1990s and later faced Wladimir Klitschko. Both Luan Krasniqi and Alexander Dimitrenko dreamed of being world champion.\nMarco Huck took the plunge into the heavyweight division but failed to win a title there. Time and again, Germany seemed close to having a new champion, but no one looked able to take that final step—until Kabayel came along.\nAlthough Lebanese-Syrian immigrant Manuel Charr was hailed as Schmeling's successor after his 2017 WBA world title victory, he later had to admit that he had never held a German passport.\nNext for Kabayel: Fights against the best\nFollowing his victory over Hysa, Kabayel wants to challenge the other world champions and unify all the major heavyweight belts. Daniel Dubois, Filip Hrgovic, Tyson Fury, and Anthony Joshua are considered potential opponents.\nKabayel himself makes no secret of what he wants: no mor",
-   "source": "DW",
-   "category": "World",
-   "url": "https://www.dw.com/en/kabayel-defends-title-but-wants-call-from-chancellor/a-80098784?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/80096933_6.jpg",
-   "time": "2026-11-30T15:12:00+00:00",
-   "buzz": 1,
-   "ts": 1796051520,
-   "hot": false
-  },
-  {
    "id": "bce8acca81d3",
    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a “speed limit” on using AI t",
@@ -2141,20 +2323,6 @@
    "time": "2026-11-30T15:10:04+00:00",
    "buzz": 1,
    "ts": 1796051404,
-   "hot": false
-  },
-  {
-   "id": "9b54d7c814cf",
-   "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-   "summary": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term\nNovember 30, 2026\nThe Paris Court of Appeals on Monday sentenced former French President Nicolas Sarkozy to five years in jail, though it stipulated that he would not start serving his sentence immediately.\nThe court upheld the crim",
-   "text": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term\nNovember 30, 2026\nThe Paris Court of Appeals on Monday sentenced former French President Nicolas Sarkozy to five years in jail, though it stipulated that he would not start serving his sentence immediately.\nThe court upheld the criminal conspiracy conviction against the 71-year-old , which was linked to attempts to raise campaign funds for the 2007 presidential election from Libya under its former dictator Moammar Gadhafi.\nSarkozy last year became France's first post-war president to be jailed with the original conviction, but he was released after serving 20 days pending the appeal.\nHe could still try to appeal once more at France's highest court, his last legal recourse in the country.\nPresiding judge Olivier Geron said that if Sarkozy elects to appeal in this manner, his prison sentence would only be enacted after this process is complete.\nWhat did the Paris Court of Appeals rule?\nThe appeals court upheld one of the convictions against Sarkozy, related to illegal campaing financing.\nBut, it threw out the other corruption conviction the conservative politician faced, saying that his presidential immunity shielded him from this crime at the time.\nNevertheless, the presiding judge upheld 2025's five-year jail term, saying a custodial sentence was warranted.\n\"The extreme seriousness of the offenses, unprecedented in the history of the Fifth Republic [founded in 1958], require a penalty of prison time,\" the judge said.\nSarkozy's conviction was the culmination of legal battles lasting years over the allegations of him seeking illegal funds from former Libyan strongman Moammar Gadhafi's regime, not long before it was topple following the public protests of the so-called Arab Spring and the subsequent military intervention. He has always denied wrongdoing.\nIf it hears the case, France's top court, the Court of Cassation, would not reexamine the evidence, only reexamine the case on its merits. This is typically a quicker process.",
-   "source": "DW",
-   "category": "World",
-   "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/80098973_6.jpg",
-   "time": "2026-11-30T15:07:00+00:00",
-   "buzz": 1,
-   "ts": 1796051220,
    "hot": false
   },
   {
@@ -2270,20 +2438,6 @@
    "hot": false
   },
   {
-   "id": "d0a64c968de7",
-   "title": "Spain's Sanchez resigns as Socialist Party leader after election loss",
-   "summary": "Spain's caretaker Prime Minister Pedro Sanchez stepped down on Monday as secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a televised address. \"Today, ‌I am taking the first step so that this great party, this century-old part",
-   "text": "Spain's caretaker Prime Minister Pedro Sanchez stepped down on Monday as secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a televised address. \"Today, ‌I am taking the first step so that this great party, this century-old party that has survived ‌dictatorships, exile and defeats far harsher than this one, can rise to its feet once again, as it always has, and embark on a new beginning,\" he said.",
-   "source": "France 24",
-   "category": "World",
-   "url": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
-   "image": "https://s.france24.com/media/display/6c3bfc74-ecca-11f1-8fe2-2196f73d5710/w:1280/p:16x9/EN-20261130-140523-141003-CS-01.jpg",
-   "time": "2026-11-30T14:53:54+00:00",
-   "buzz": 2,
-   "ts": 1796050434,
-   "hot": true
-  },
-  {
    "id": "1a1c93afcc85",
    "title": "Rescue teams finally begin search for 5-year-old who fell into Nairobi man-hole",
    "summary": "An exhauster truck was deployed on the site at around 4.55pm. The specialized vehicle equipped with a vacuum pump and a sealed holding tank was to be used to suck up and transport liquid waste, sludge, and sewage from the man hole.",
@@ -2295,20 +2449,6 @@
    "time": "2026-11-30T14:53:20+00:00",
    "buzz": 1,
    "ts": 1796050400,
-   "hot": false
-  },
-  {
-   "id": "10afd5ea8b9a",
-   "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
-   "summary": "Bulgaria opens attempted murder probe over football violence in Marseille\nA dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.\nBulgarian prosecutors say they have opened an investigation into “attempted murder” over violence at a Europa Leag",
-   "text": "Bulgaria opens attempted murder probe over football violence in Marseille\nA dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.\nBulgarian prosecutors say they have opened an investigation into “attempted murder” over violence at a Europa League match in Marseille that saw Bulgarian fans injured last week.\n“The Sofia Prosecutor’s Office has opened an investigation today into the attempted murder of two Bulgarian nationals, which took place on November 26, 2026, at the Velodrome Stadium in Marseille,” spokesman Nikolay Nikolaev told a news conference in Sofia on Monday.\nA dozen Bulgarian fans were injured after they were attacked by Marseille supporters shortly before kickoff in the match between Marseille and Levski Sofia.\n“At this stage, we have no information regarding the identities of the perpetrators, and we intend to seek the cooperation of the French authorities,” Nikolaev said.\nAs part of the investigation, information will also be gathered on the conduct of the stadium security personnel, he added.\n“The actions of those in charge of match security will also be examined, as will evidence suggesting that the attack may have been planned in advance,” prosecutors said in a news release.\nNikolaev did not rule out a separate legal procedure should evidence emerge on the conduct of the Bulgarian supporters accused of provocation.\nOn Friday, Marseille prosecutors announced they were investigating accusations that home fans committed “aggravated intentional violence” against Bulgarian supporters.\nThe local prosecutor’s office also said magistrates were probing allegations of “incitement to hatred after Nazi salutes and provocations from the Bulgarian fans”.\nUEFA has initiated disciplinary proceedings as well.\nOn Saturday, the Bulgarian Air Force repatriated two of those injured in a military transport plane.\nOne of the injured remains hospitalised in Marseille, where he underwent surgery following a head injury, according to Bulgarian media.\nMarseille coach Bruno Genesio on Saturday condemned both the violence and the “unacceptable provocations” that marred the match.\nFrench President Emmanuel Macron has also condemned “in the strongest possible terms … acts of violence targeting Bulgarian fans”, the Elysee Palace said.\nBulgarian President Iliana Iotova has called it “unacceptable” and “shocking”.",
-   "source": "Al Jazeera",
-   "category": "World",
-   "url": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0d88ab-1796049067.jpg?resize=1920%2C1440",
-   "time": "2026-11-30T14:50:50+00:00",
-   "buzz": 2,
-   "ts": 1796050250,
    "hot": false
   },
   {
@@ -2335,7 +2475,7 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg",
    "time": "2026-11-30T14:48:06+00:00",
-   "buzz": 2,
+   "buzz": 1,
    "ts": 1796050086,
    "hot": false
   },
@@ -2368,6 +2508,20 @@
    "hot": false
   },
   {
+   "id": "f687f1e6a2bb",
+   "title": "BAT opposes two proposed bills targeting to limit tobacco consumption",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWQ4c2R5QlY1TEkycTJHSTdSaTkySUJmYU1pc2FCMEZTU3h2REVNeEk2NmlHRUxYOU9RUVJPWXpjY0JnOU9mallGWlB3NkFOZnJvaUYwNnZsRVotT09xbEdUUnlLYmdoMlQ1ckNoaXNIc3hhOHViWk1GbE5hMC01WDFweVNPcUpSMzNKNkZBX2dCbGp2Y0VF?oc=5\" target=\"_blank\">BAT opposes two propose",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWQ4c2R5QlY1TEkycTJHSTdSaTkySUJmYU1pc2FCMEZTU3h2REVNeEk2NmlHRUxYOU9RUVJPWXpjY0JnOU9mallGWlB3NkFOZnJvaUYwNnZsRVotT09xbEdUUnlLYmdoMlQ1ckNoaXNIc3hhOHViWk1GbE5hMC01WDFweVNPcUpSMzNKNkZBX2dCbGp2Y0VF?oc=5\" target=\"_blank\">BAT opposes two proposed bills targeting to limit tobacco consumption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBC Digital</font>",
+   "source": "KBC Digital",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWQ4c2R5QlY1TEkycTJHSTdSaTkySUJmYU1pc2FCMEZTU3h2REVNeEk2NmlHRUxYOU9RUVJPWXpjY0JnOU9mallGWlB3NkFOZnJvaUYwNnZsRVotT09xbEdUUnlLYmdoMlQ1ckNoaXNIc3hhOHViWk1GbE5hMC01WDFweVNPcUpSMzNKNkZBX2dCbGp2Y0VF?oc=5",
+   "image": null,
+   "time": "2026-11-30T14:43:56+00:00",
+   "buzz": 1,
+   "ts": 1796049836,
+   "hot": false
+  },
+  {
    "id": "d10c83713104",
    "title": "Govt to Recover Illegal Firearms in Kerio Valley Through Intelligence-Led",
    "summary": "The development comes as President William Ruto is set to flag off the first trucks carrying crude oil from the Amosing 1 well in Turkana County's South Lokichar Basin to Mombasa, marking Kenya's move toward commercial oil production and exports.",
@@ -2376,20 +2530,6 @@
    "category": "Kenya",
    "url": "https://capitalfm.africa/govt-to-recover-illegal-firearms-in-kerio-valley-through-intelligence-led/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
    "image": null,
-   "time": "2026-11-30T14:40:00+00:00",
-   "buzz": 1,
-   "ts": 1796049600,
-   "hot": false
-  },
-  {
-   "id": "e0a896d4df38",
-   "title": "Baby boomers flood into retirement –  How to save Germany's pension system",
-   "summary": "Germany's pension system is cracking under its own weight\nNovember 30, 2026\n\"People will always have children.\" This sentence is attributed to Germany's first post-World War II Chancellor Konrad Adenauer, himself a father of 7, when the young Federal Republic of Germany was discussing which pension",
-   "text": "Germany's pension system is cracking under its own weight\nNovember 30, 2026\n\"People will always have children.\" This sentence is attributed to Germany's first post-World War II Chancellor Konrad Adenauer, himself a father of 7, when the young Federal Republic of Germany was discussing which pension system it should have. Under Adenauer's influence, the country decided upon an intergenerational contract. Current employees did not save for their own retirement; rather, they financed the pensioners of the day with a percentage of their earnings.\nThe system could only function if the birth rate stayed high, and life expectancy remained low. In 1955 the birth rate averaged 2.3 children per woman; later it was even higher. Combining the births in the then-Federal Republic of Germany (West Germany) and German Democratic Republic (East Germany), by the end of the 1960s there were more than a million children born annually. In 1964 it was 1.35 million. This generation became known as the \"baby boomers.\"\nDemographic change causes the system to falter\nAs the 1970s began, so did the so-called \"baby bust\", because effective contraception quickly became widely available. In 1975 there were only about 785,000 births in all Germany. Since then, the number of yearly births has not been significantly higher.\nNow people born in the 1960s are nearing retirement. The German Federal Statistical Office calculated that a third of the workforce will retire by 2039. \"Younger age groups will not be able to replace the baby boomers numerically,\" a statement from the office said.\nPolicymakers are facing the consequences of failing to adapt the pension system to lower birth rates in a timely manner. It is only since 2012 that the eligible pension age has been rising incrementally, from 65 to 67 years in the year 2031. In parallel, pension payments have been continuously reduced. In 1977, retirees still received about 60% of their previous earnings. Today it is 48%. Politicians have guaranteed this rate until 2031.\nReducing pensions for increasing numbers of elderly\nFundamentally, the pension a person receives is measured according to how long they worked and how much they earned. According to statistics, anyone who has worked full-time for at least 35 years receives on average about €1,760 ($1,922) pre-tax per month. However, health and nursing care insurance contributions must be paid from this, as well as taxes. Many pensioners will have to get by on a lot less — especially women who worked part-time and people who had poorly paid jobs. The average for those in these circumstances is about €1000 a month.\nBut even a pension level of 45% is no longer affordable. In 1962 there were 6 workers for every pensioner. Now there are 2, and that number is trending downwards. The intergenerational contract established by Konrad Adenauer no longer works.\nPension subsidies are the biggest item in the budget\nThe system is only still functioning because it is being highly subsidized by the government. In 2025, about €420 billion was spent on pensions. Of that, €127 billion was contributed by the state. In 2027, the subsidies are being cut because the federal government needs to save money. This means that pension insurance payments, which are split evenly between employers and employees, must be raised. They are projected to reach nearly 20% of gross pay.\nGermany's federal government, a coalition of the conservatives — Christian Social Union (CDU) and the Bavarian Christian Social Union (CSU) — and the center-left Social Democrats (SPD), has firmly committed to a major reform of the pension system.\nGovernment infighting on the horizon\nGerman Labor Minister Alexander Schweitzer of the center-left Social Democratic Party (SPD) on Friday (27.11) presented a corresponding draft bill, which political observers note is just in part based on a proposal which was presented by a commission of experts in June 2026. That proposal included 33 suggestions such as enlarging the pool of contributors, longer working years, stronger capital market financing, and more private/employer pensions.\nInfighting quickly began over a central point: the proposal to abolish the so-called \"pension at 63\". According to this rule, anyone who had worked for at least 45 years could enter retirement 2 years early without deductions. Each year about 250,000 to 280,000 take up this offer, which accounts for about 30% of all new pensions.\nNow Labor Minister Schweitzer's draft aims to protect the \"pension at 63\" at least in part. The SPD's conservative coalition partners are up in arms over the proposals and are feeling bypassed, and now there is talk of a widening rift within the government.\nThe German Institute for Economic Research (DIW Berlin) has calculated that if the possibility to receive early retirement after 45 years alone were dropped, the public purse would save about €9.5 billion for every yearly cohort of retirees. However, the SPD has vehemently opposed this.\nWhat do other countries do differently?\nCould Germany follow the example of one of its European neighbors? Other countries' pension systems are considered stable — and in some respects they differ massively from the German system.\nIn Germany, only dependent employees are required to give a portion of their income to the pension fund. Civil servants, the self-employed and certain other job categories are exempt from this duty. This means that only 79% of the total workforce is paying into the pension system.\nIn Austria there is a uniform compulsory system for almost all workers. Some 94% pay contributions, which at 22% of their income, are significantly higher than in Germany. Of that, employers pay 12% and workers 10%. The minimum contributions period for a pension is 15 years. Pensions are also fully taxed.\nFirst steps toward reform in Germany\nIn Germany, only about half of employees have an additional company pension secured. The federal government wants to change this and has been promoting com",
-   "source": "DW",
-   "category": "World",
-   "url": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/80067645_6.jpg",
    "time": "2026-11-30T14:40:00+00:00",
    "buzz": 1,
    "ts": 1796049600,
@@ -2421,20 +2561,6 @@
    "time": "2026-11-30T14:33:09+00:00",
    "buzz": 1,
    "ts": 1796049189,
-   "hot": false
-  },
-  {
-   "id": "bf540c1bb9dd",
-   "title": "'In Plural Form': Bravinsan's Tamil-language love letter to his roots",
-   "summary": "'In Plural Form': Bravinsan's Tamil-language love letter to his roots\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disab",
-   "text": "'In Plural Form': Bravinsan's Tamil-language love letter to his roots\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nIssued on:\nIn this arts24 music show, Jennifer Ben Brahim chats with multi-cultural and multi-hyphenate artist Bravinsan. The composer, pianist, producer and songwriter blends neoclassical and electronic influences with the atmospheric textures of film and television scores; something he knows all too well, having composed for film and TV, such as \"Singapura\" on Canal+. He has just released his debut solo EP, \"In Plural Form\", his most personal project to date.\nBravinsan was born in Germany to Sri Lankan parents, raised in London and has been based in Paris for several years. The EP is a love letter to his roots, with him even singing in Tamil.\nWe also hear from jazz and soul singer Myles Sanko, who is currently on tour with his seventh studio album \"I See My Light\".",
-   "source": "France 24",
-   "category": "World",
-   "url": "https://www.france24.com/en/tv-shows/arts24/20261130-in-plural-form-bravinsan-s-tamil-language-love-letter-to-his-roots",
-   "image": "https://s.france24.com/media/display/91e4d78c-ecc7-11f1-8694-f9cf020caef6/w:1280/p:16x9/CULTURE30-11-2026-11-00-ING26-CLEAN-A-frame-72550.jpg",
-   "time": "2026-11-30T14:33:00+00:00",
-   "buzz": 1,
-   "ts": 1796049180,
    "hot": false
   },
   {
@@ -2606,20 +2732,6 @@
    "hot": false
   },
   {
-   "id": "28b936fbafbb",
-   "title": "Ex-Philippines leader Duterte pleads not guilty at start of ICC trial",
-   "summary": "To display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nVideo content Video\nEx-Philippines leader Duterte",
-   "text": "To display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nVideo content Video\nEx-Philippines leader Duterte pleads not guilty at start of ICC trial\nIssued on:\nShare\nFormer Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court trial opened Monday over murders allegedly committed during his \"war on drugs\". France 24's Fernande Van Tets has the latest from The Hague.",
-   "source": "France 24",
-   "category": "World",
-   "url": "https://www.france24.com/en/video/20261130-ex-philippines-leader-duterte-pleads-not-guilty-at-start-of-icc-trial",
-   "image": "https://s.france24.com/media/display/46d7ad58-ecc4-11f1-a017-f3f429403790/w:1280/p:16x9/EN-20261130-131810-132027-CS.jpg",
-   "time": "2026-11-30T14:05:25+00:00",
-   "buzz": 1,
-   "ts": 1796047525,
-   "hot": false
-  },
-  {
    "id": "6583608044b4",
    "title": "JKIA, Wilson airports to close temporarily ahead of Jamhuri Day celebrations",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2VXY3hMZlVaVHh3UzY1bVlpaFVSYjU0Vnk4T3JTcVR5NjNJM0o1YmFmZlJQdzN3RXV2ZjgtTG8yQkhrcVIxNFVCY212SUVWZEU5X2FQSkdQR1J5WVFYbi12N01ETVNaUU92d2dsREtjSnUyVWRfRFhDYTBmdDhjQmlFWEN5WG9lNWJHMDFUbVZwLXNHNW5WeEZzYVAwa3FLUXdEVjZkSk1yTUFHeG9ObnZmUzQyUQ?oc=",
@@ -2788,6 +2900,20 @@
    "hot": false
   },
   {
+   "id": "e357eaaae9c8",
+   "title": "We Must Pace the Frontier, Part 2",
+   "summary": "We Must Pace the Frontier, Part 2\nI started my career as a biologist, hoping to find better treatments for major diseases, including those which had affected my family and me. I joined the field of AI in 2014 because progress I had seen at the time convinced me that AI would eventually be the most e",
+   "text": "We Must Pace the Frontier, Part 2\nI started my career as a biologist, hoping to find better treatments for major diseases, including those which had affected my family and me. I joined the field of AI in 2014 because progress I had seen at the time convinced me that AI would eventually be the most effective way to accelerate these biomedical efforts. But I quickly came to understand that while these benefits were going to be at least as incredible as I imagined — in medicine, science, poverty reduction, and the quality of human life — AI would also bring serious risks. I realized that AI would, by capturing the incredible power of cognition, be capable of bringing about great good and great ill (much like the human mind itself). As early as 2016, long before Anthropic was founded, I got involved in work trying to understand and address AI’s risks — but the lack of easy answers made more urgent the basic, haunting question of whether to work in the field at all.\nPart of the answer I came to is: the risks of AI depend heavily on the choices made by the people who build it, and the societies that govern it. As is the case today, people back then sometimes asked whether AI’s benefits were worth its risks, or imagined that building AI was like rolling a set of grim cosmic dice, with some fixed, random probability of disaster. I believed this was fundamentally the wrong way to look at the situation. The size of the risks was instead something we could change with our actions, so the question was not just whether to build AI, but also how we should do so.\nIn a world with a sizable number of actors that can build powerful AI, the “how” matters enormously. Whether an AI system can be misused to carry out a cyberattack or build a biological weapon depends on what safeguards its developers put in place, and how they test them. Whether we lose control of a model depends on how carefully it is trained, how well we can look inside it to see what it is actually doing, and whether its developers are willing (or required) to hold it back when something looks wrong. Not only that, but the same AI systems, pointed in the right direction, are likely to be among our best tools for defending against AI that’s built carelessly or used maliciously. As with anything in life, we can never reduce risks to precisely zero. But with the right choices, we can make them very small.\nThis view suggested to me a theory of change which ultimately led to the founding of Anthropic: that we could help the world realize AI’s extraordinary benefits and greatly reduce the risk, not just for the models built by our company but for everyone in the industry. We’d do so by building the technology carefully and making the right choices along the way — developing strong technical methods for shaping the AI’s behavior and strong safeguards for preventing its misuse, making thoughtful governance decisions to ensure we build it at the pace needed to get it right, and advocating carefully for appropriate societal guardrails. This would lead to what I’ve called a “Race to the Top” on safety: technical safety innovations, once published, could be adopted by other companies; responsible practices would inspire the best talent and encourage other companies to match us; and the sharing of detailed analyses of risks with the public would improve the quality of societal oversight. If our company operated in this way, we could reduce the overall risk from AI compared to what it would be if we didn’t exist.\nTo be clear, the Race to the Top does not mean rushing to build safe AI faster than others can build unsafe AI. It means showing by example that responsible practices are possible, and using market-like forces to induce them in the rest of the industry as well. Since founding Anthropic, we have recruited thousands of candidates, and many joined because we were known for some responsible or positive practice X. Whenever any such candidate accepts, I tell them “please tell the companies you turned down that you chose Anthropic because of X”. Almost without fail, once a few candidates have said this, other companies become much more interested in X. Sometimes there is also a similar dynamic for customers, or for media. Somewhat like Adam Smith’s invisible hand, these effects often happen implicitly and in a decentralized manner (and thus people underestimate them), but they are in fact very strong. Although commercial competition driving a race to the bottom is very real, the Race to the Top is a powerful way to counteract it.\nThere is a real tension here: the Race to the Top works better if you are the leading company1, because you can pull others upward with more force — but being ahead also accelerates the field. For six years Anthropic has tried as best it can to navigate this tension. We’ve surely done so imperfectly and made many mistakes, but in my view our track record validates the overall strategy. At many points we have given up revenue or substantial chunks of our commercial lead in order to make a choice aligned with our mission.\nOur theory of change remains the same today, but now everything is happening faster, and AI is surpassing human capabilities in domain after domain. This makes the central tradeoffs more acute and the path more tortuous. I continue to think that stopping or pausing AI development is both infeasible and undesirable — we must not allow authoritarian states to build AI first, there are great benefits to AI, and I believe it is possible to build AI safely (if we ever came to believe differently, we would stop). I am, however, convinced that at this most treacherous stretch of the journey, we need to not only steer in the right direction, but also slow down enough to navigate it safely.\nIt was in this spirit that I wrote my essay We Must Pace the Frontier earlier this fall, suggesting a three-step plan for building AI more carefully across the world: (1) that companies institute embedded evaluators with employee-l",
+   "source": "Hacker News",
+   "category": "AI",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "image": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+   "time": "2026-11-30T13:35:52+00:00",
+   "buzz": 1,
+   "ts": 1796045752,
+   "hot": false
+  },
+  {
    "id": "c1401fdf638a",
    "title": "West Ham's Bowen might face lengthy injury lay-off",
    "summary": "West Ham's Bowen might face lengthy injury lay-off\n- Published\nWest Ham United captain Jarrod Bowen is expected to have further scans on the injury he sustained in the win against Stoke City on Saturday, amid fears of an extended absence.\nBowen, 29, limped off 10 minutes into the game at London Stad",
@@ -2813,6 +2939,20 @@
    "time": "2026-11-30T13:34:00+00:00",
    "buzz": 1,
    "ts": 1796045640,
+   "hot": false
+  },
+  {
+   "id": "ccb475c12858",
+   "title": "Why I drew my pistol: Midiwo on Lang'ata hospital drama",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnhINi1Oc3hfWWUxMDJTUzhObWY0MlAyZkZEc3NBVWQtal9DWGlKdmY5NEhpSW5jYWdNMDJKMXZyNnhnVThHWENYR3Vkdi1GRjFGekp0dllHeGczWTFGSWNEUTdOWjV5azVQcXpBWkkxaHJxWEZGbWFGVENQY0VXUlF6WmFzWDk3S2phdzNqZmNXVmxUdzVWQlhVRVEtTWt0dFg0eXcyWXUxWnM?oc=5\" target=\"_bla",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnhINi1Oc3hfWWUxMDJTUzhObWY0MlAyZkZEc3NBVWQtal9DWGlKdmY5NEhpSW5jYWdNMDJKMXZyNnhnVThHWENYR3Vkdi1GRjFGekp0dllHeGczWTFGSWNEUTdOWjV5azVQcXpBWkkxaHJxWEZGbWFGVENQY0VXUlF6WmFzWDk3S2phdzNqZmNXVmxUdzVWQlhVRVEtTWt0dFg0eXcyWXUxWnM?oc=5\" target=\"_blank\">Why I drew my pistol: Midiwo on Lang'ata hospital drama</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Nation</font>",
+   "source": "Daily Nation",
+   "category": "Kenya",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnhINi1Oc3hfWWUxMDJTUzhObWY0MlAyZkZEc3NBVWQtal9DWGlKdmY5NEhpSW5jYWdNMDJKMXZyNnhnVThHWENYR3Vkdi1GRjFGekp0dllHeGczWTFGSWNEUTdOWjV5azVQcXpBWkkxaHJxWEZGbWFGVENQY0VXUlF6WmFzWDk3S2phdzNqZmNXVmxUdzVWQlhVRVEtTWt0dFg0eXcyWXUxWnM?oc=5",
+   "image": null,
+   "time": "2026-11-30T13:33:28+00:00",
+   "buzz": 1,
+   "ts": 1796045608,
    "hot": false
   },
   {
@@ -3427,51 +3567,9 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3Y3YWRnVHZjbW0xY1NnMWdpcy1XYmZaRjBpREJQc0dwRXV1RlRRWE1ocElZMGRGS0lHaWcyWVN4ME1Da0JVLTI1VnFKaThfWjQ3bW5sY1M5U2t6d1RnZm1HamZVUl9WemRvZ0RudDFlbWs2MFR0dEJXcW9vU0JUWHo4b2F1aWVvQVRLVHBn?oc=5",
    "image": null,
    "time": "2026-11-30T11:26:15+00:00",
-   "buzz": 5,
+   "buzz": 3,
    "ts": 1796037975,
    "hot": true
-  },
-  {
-   "id": "376b6431e524",
-   "title": "KCAA Issues New Advisory Ahead of Temporary Closure of 2 Airports",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3pZTzZnOE5jMkVUcE50blJMS1poc3lBRVBVcVNLZm8yeE5IOXlDbHBScGdlSU9Ld2k3X2Y2dk16dXFsQUVMUm5rSHd1cGxxYUkzR0FsbEZZMWUyOWd0VjMzdzdpWTllM2k2c1RNTEhzLVgzejlwTHNWR0ZKdUwxMlFrZlItaGZRLVFJdnpqN0hwbzVJRTh0Uk5vTmJfSXRIdUNEbA?oc=5\" target=\"_blank\">KCAA",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3pZTzZnOE5jMkVUcE50blJMS1poc3lBRVBVcVNLZm8yeE5IOXlDbHBScGdlSU9Ld2k3X2Y2dk16dXFsQUVMUm5rSHd1cGxxYUkzR0FsbEZZMWUyOWd0VjMzdzdpWTllM2k2c1RNTEhzLVgzejlwTHNWR0ZKdUwxMlFrZlItaGZRLVFJdnpqN0hwbzVJRTh0Uk5vTmJfSXRIdUNEbA?oc=5\" target=\"_blank\">KCAA Issues New Advisory Ahead of Temporary Closure of 2 Airports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kenyans.co.ke</font>",
-   "source": "Kenyans.co.ke",
-   "category": "Kenya",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3pZTzZnOE5jMkVUcE50blJMS1poc3lBRVBVcVNLZm8yeE5IOXlDbHBScGdlSU9Ld2k3X2Y2dk16dXFsQUVMUm5rSHd1cGxxYUkzR0FsbEZZMWUyOWd0VjMzdzdpWTllM2k2c1RNTEhzLVgzejlwTHNWR0ZKdUwxMlFrZlItaGZRLVFJdnpqN0hwbzVJRTh0Uk5vTmJfSXRIdUNEbA?oc=5",
-   "image": null,
-   "time": "2026-11-30T11:23:54+00:00",
-   "buzz": 1,
-   "ts": 1796037834,
-   "hot": false
-  },
-  {
-   "id": "005dbe1b68ee",
-   "title": "Cwinyaai delight after clinching NCBA Golf Series overall title",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNUk40U2lXNGZTQXN2SmJEUVJJVmhPbS14TUVubktWQUxxcXVfZ25DSzVKbDVxVVhubm5CVXYwU3BzY1RkVUNWRVVXdTJaM1pKaWtldTl3Sk5OUUJ0Nkl3Nzc2UWY0Ukp1NWJGaHNGOENvbGl1UWdWcGRLQkJ0M0d5bTdYaExiNzU3ZmMxMXNSYjczeFpjWkdJcngwVUhZX1BZem5sQjNYbXh1d0FodGt0bDB6TQ?oc=5\" t",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNUk40U2lXNGZTQXN2SmJEUVJJVmhPbS14TUVubktWQUxxcXVfZ25DSzVKbDVxVVhubm5CVXYwU3BzY1RkVUNWRVVXdTJaM1pKaWtldTl3Sk5OUUJ0Nkl3Nzc2UWY0Ukp1NWJGaHNGOENvbGl1UWdWcGRLQkJ0M0d5bTdYaExiNzU3ZmMxMXNSYjczeFpjWkdJcngwVUhZX1BZem5sQjNYbXh1d0FodGt0bDB6TQ?oc=5\" target=\"_blank\">Cwinyaai delight after clinching NCBA Golf Series overall title</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Star, Kenya</font>",
-   "source": "The Star, Kenya",
-   "category": "Kenya",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUk40U2lXNGZTQXN2SmJEUVJJVmhPbS14TUVubktWQUxxcXVfZ25DSzVKbDVxVVhubm5CVXYwU3BzY1RkVUNWRVVXdTJaM1pKaWtldTl3Sk5OUUJ0Nkl3Nzc2UWY0Ukp1NWJGaHNGOENvbGl1UWdWcGRLQkJ0M0d5bTdYaExiNzU3ZmMxMXNSYjczeFpjWkdJcngwVUhZX1BZem5sQjNYbXh1d0FodGt0bDB6TQ?oc=5",
-   "image": null,
-   "time": "2026-11-30T11:21:00+00:00",
-   "buzz": 1,
-   "ts": 1796037660,
-   "hot": false
-  },
-  {
-   "id": "a367dc712c1f",
-   "title": "Iran Claims US Building Military Base in Kenya as Middle East Tensions Escalate",
-   "summary": "Islamic Revolutionary Guard Corps spokesman Brigadier General Hossein Mohebbi made the remarks on Sunday, claiming Washington was expanding its military presence in the region because its existing bases in the Middle East were within Iran's striking range.",
-   "text": "Islamic Revolutionary Guard Corps spokesman Brigadier General Hossein Mohebbi made the remarks on Sunday, claiming Washington was expanding its military presence in the region because its existing bases in the Middle East were within Iran's striking range.",
-   "source": "Capital FM",
-   "category": "Kenya",
-   "url": "https://capitalfm.africa/iran-claims-us-building-military-base-in-kenya-as-middle-east-tensions-escalate/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "image": null,
-   "time": "2026-11-30T11:20:38+00:00",
-   "buzz": 1,
-   "ts": 1796037638,
-   "hot": false
   },
   {
    "id": "b15a864646e7",
@@ -3497,9 +3595,9 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGJRM0VjUkkzRHJkYUhna2JQRWwtekotSG55T0xueGxJVXFvckpwekthVlpnWVlRbGRCU2dOc3lBMnJVd2tQTTFPZ205LWdTOUFjODF0RGFac3FjeUpLeUJ5c0hJNS1JcDhnekItQmY0UDI2MjIwNnVBVC00dWNvbmo4NmxpSHd4VFV2YlhRZGlTQmNqcVRkUnVLOXVSeHZseUQtWUR3?oc=5",
    "image": null,
    "time": "2026-11-30T11:19:11+00:00",
-   "buzz": 2,
+   "buzz": 3,
    "ts": 1796037551,
-   "hot": false
+   "hot": true
   },
   {
    "id": "eb612793fd99",
@@ -3651,9 +3749,9 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQREVRQW5WdzNsOS1uQWl4TmRZcUU1Z0xVVVlXVGNiZ2JmU3kwSjJ0WWloNXRydjFGNkw3eS1USFBxWmZkVDFtNVZXYnQzanNFSG5RYzZadXdxZUVVNFpZcThCZWdrbmVXOXJFYW5QYXR1bUdVdUZOUVh6ZlBoTllKN2FIdDBFVVdiRFlYaXZLY2pzQlZQU2xXa0s2SVRHSEhSbjczd1lmdkFVVHd3U1hjSDFmX2FfMjZVamVONko1RXFaeTc4SzhzR1Rn?oc=5",
    "image": null,
    "time": "2026-11-30T10:13:10+00:00",
-   "buzz": 2,
+   "buzz": 3,
    "ts": 1796033590,
-   "hot": false
+   "hot": true
   },
   {
    "id": "bfe3752ffaed",
@@ -3696,90 +3794,6 @@
    "buzz": 1,
    "ts": 1796032655,
    "hot": false
-  },
-  {
-   "id": "81be5fa7d864",
-   "title": "Anthropic Launches Claude \"Advisor Tool\": Small Models Do the Work, Big Models Check It, Cutting Cost per Task by 11.9%",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE0xcmN4eU1lck5mbXpBOHBxOVJwS21lQ2RScXIxcW42WWk2X1ZBOWFQUVplZ0NHZU42NXdpUDBPRUhTRUQ4MURRRXhzdEtpenRVT3V1S3NTOERkQWhSeTVkcDlobWNvVzF2WjJFLVd5NTN0XzY1ZUE?oc=5\" target=\"_blank\">Anthropic Launches Claude \"Advisor Tool\": Small Models Do the Work,",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE0xcmN4eU1lck5mbXpBOHBxOVJwS21lQ2RScXIxcW42WWk2X1ZBOWFQUVplZ0NHZU42NXdpUDBPRUhTRUQ4MURRRXhzdEtpenRVT3V1S3NTOERkQWhSeTVkcDlobWNvVzF2WjJFLVd5NTN0XzY1ZUE?oc=5\" target=\"_blank\">Anthropic Launches Claude \"Advisor Tool\": Small Models Do the Work, Big Models Check It, Cutting Cost per Task by 11.9%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
-   "source": "BigGo Finance",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xcmN4eU1lck5mbXpBOHBxOVJwS21lQ2RScXIxcW42WWk2X1ZBOWFQUVplZ0NHZU42NXdpUDBPRUhTRUQ4MURRRXhzdEtpenRVT3V1S3NTOERkQWhSeTVkcDlobWNvVzF2WjJFLVd5NTN0XzY1ZUE?oc=5",
-   "image": null,
-   "time": "2026-11-30T09:56:00+00:00",
-   "buzz": 1,
-   "ts": 1796032560,
-   "hot": false
-  },
-  {
-   "id": "9c61265eec58",
-   "title": "Google DeepMind chief says AI models are now helping build better AI",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF9hOGhja0R5VmI4WkhQdFd3cndHR1RxV0pxTzZuUnhaWFE2QlVJTkIwbnc2c29RVTAtazln0gHzAUFVX3lxTFBCMEt2elg0S2VFXzZCV2d5ZHVXeHRERFp1enBhT0lzQnh4TG04cUE1ZUN3VHVUQkZ5eHhpTGhQU1VtdTZBb1VsdWdndDQ0Q0hoTFVaZ3A0X1p0V2tpeVVEMURPeFFTdk9zVVRFNGxOeERrQWZaMzhuMjk2bjJ6NS1UbEd2MUxlMlpVOS1fUWtaNE1ZdGlNOEV2VnFWOTRSMXBwVmlTdklRODJxdEpUNjk0OHFBOFBPZGh3bmtHaXY3YmxrUGxXLUYwRHdvbE1yTTBjTk91bWx1ZXhUaUZFMF9uX1RDZ1ZpRFFTV2VCcmVPYWJHNA?oc=5\" target=\"_blank\">Google DeepMind chief says AI models are now helping build better AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Standard</font>",
-   "source": "Business Standard",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF9hOGhja0R5VmI4WkhQdFd3cndHR1RxV0pxTzZuUnhaWFE2QlVJTkIwbnc2c29RVTAtazln0gHzAUFVX3lxTFBCMEt2elg0S2VFXzZCV2d5ZHVXeHRERFp1enBhT0lzQnh4TG04cUE1ZUN3VHVUQkZ5eHhpTGhQU1VtdTZBb1VsdWdndDQ0Q0hoTFVaZ3A0X1p0V2tpeVVEMURPeFFTdk9zVVRFNGxOeERrQWZaMzhuMjk2bjJ6NS1UbEd2MUxlMlpVOS1fUWtaNE1ZdGlNOEV2VnFWOTRSMXBwVmlTdklRODJxdEpUNjk0OHFBOFBPZGh3bmtHaXY3YmxrUGxXLUYwRHdvbE1yTTBjTk91bWx1ZXhUaUZFMF9uX1RDZ1ZpRFFTV2VCcmVPYWJHNA?oc=5",
-   "image": null,
-   "time": "2026-11-30T09:31:01+00:00",
-   "buzz": 3,
-   "ts": 1796031061,
-   "hot": true
-  },
-  {
-   "id": "34fff0329706",
-   "title": "Artificial intelligence is improving itself: Google DeepMind chief explains recent advances",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkE2NDA5SGJhXzNoUGptbmM2UW5vdUlJQ1BMVnhiRVFCcEJZRlF6ajBPWXFjeUZPYVNzRHowa19Vc3k1NTYxM196U0lLRVp0bE0xMFpGRHMwU0JWSUdqTlNuWW12cFFmM2Fsem5HcXI5blh1SXVISFhSWl9DUXBHdWxIUkdzT0FFaFU1S0o5cGFQaEdlOVR4aUVlMHVZdmVEc1E?oc=5\" target=\"_blank\">Artifici",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkE2NDA5SGJhXzNoUGptbmM2UW5vdUlJQ1BMVnhiRVFCcEJZRlF6ajBPWXFjeUZPYVNzRHowa19Vc3k1NTYxM196U0lLRVp0bE0xMFpGRHMwU0JWSUdqTlNuWW12cFFmM2Fsem5HcXI5blh1SXVISFhSWl9DUXBHdWxIUkdzT0FFaFU1S0o5cGFQaEdlOVR4aUVlMHVZdmVEc1E?oc=5\" target=\"_blank\">Artificial intelligence is improving itself: Google DeepMind chief explains recent advances</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
-   "source": "Nacionale",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkE2NDA5SGJhXzNoUGptbmM2UW5vdUlJQ1BMVnhiRVFCcEJZRlF6ajBPWXFjeUZPYVNzRHowa19Vc3k1NTYxM196U0lLRVp0bE0xMFpGRHMwU0JWSUdqTlNuWW12cFFmM2Fsem5HcXI5blh1SXVISFhSWl9DUXBHdWxIUkdzT0FFaFU1S0o5cGFQaEdlOVR4aUVlMHVZdmVEc1E?oc=5",
-   "image": null,
-   "time": "2026-11-30T09:31:01+00:00",
-   "buzz": 1,
-   "ts": 1796031061,
-   "hot": false
-  },
-  {
-   "id": "2dbd708d310e",
-   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-   "summary": "Both points are wrong:\n- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.\n- I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian docume",
-   "text": "Both points are wrong:\n- My app shows public exchange rates (including USDT) for exchange points in Argentina. It does not hold, trade, exchange or advise on any digital assets.\n- I'm an Argentine citizen with residence in Argentina. My account was originally registered years ago with Russian documents, which I believe is what an automated screening flagged.\nThe same day I sent everything Apple asked for: written confirmation, Argentine ID, tax registration, citizenship certificate.\nSince then:\n- 0 decisions, 0 explanations, 0 named contacts\n- a formal notice under the Developer Program License Agreement, by email and registered mail: no reply after the 14-day deadline\n- several support cases: only auto-replies\n- phone support is now \"unavailable\" for my account, even during business hours\n- a GDPR / data access request: only an auto-reply so far\nI'm not asking for special treatment. I'm asking Apple to look at the documents it requested and make a decision. Instead, a developer's livelihood can be switched off by an automated flag, with no human, no timeline and no way to appeal.\nI'm honestly very disappointed. I've built for Apple platforms for years, and I didn't expect a company that talks so much about developers to leave one in limbo for more than two months.\nIf anyone at Apple sees this: Team ID 5XJCC23FML. I'm ready to re-verify my identity today.\nHas anyone gone through something similar and actually got it resolved?",
-   "source": "Hacker News",
-   "category": "AI",
-   "url": "https://news.ycombinator.com/item?id=50697631",
-   "image": null,
-   "time": "2026-11-30T09:28:41+00:00",
-   "buzz": 1,
-   "ts": 1796030921,
-   "hot": false
-  },
-  {
-   "id": "4f63453fe32a",
-   "title": "Bittensor teams launch three Grok-style AI agents after 1,000 TAO challenge",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE0wdGhVSTVpWDdtUVVnY3dWUVJnaU9BcS12dnJWN0lwajd2R2I0ZUxxWm95dlVid1JxY2pwRWotNWtqM2VnRFZqVFpzWFJkNFExaEx5OXAySWVoV2RDdGZJN3V4eDNha0FLdk9GTFZCeElYdFRTR1lVNWQyWQ?oc=5\" target=\"_blank\">Bittensor teams launch three Grok-style AI agents after 1,000",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE0wdGhVSTVpWDdtUVVnY3dWUVJnaU9BcS12dnJWN0lwajd2R2I0ZUxxWm95dlVid1JxY2pwRWotNWtqM2VnRFZqVFpzWFJkNFExaEx5OXAySWVoV2RDdGZJN3V4eDNha0FLdk9GTFZCeElYdFRTR1lVNWQyWQ?oc=5\" target=\"_blank\">Bittensor teams launch three Grok-style AI agents after 1,000 TAO challenge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto Briefing</font>",
-   "source": "Crypto Briefing",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wdGhVSTVpWDdtUVVnY3dWUVJnaU9BcS12dnJWN0lwajd2R2I0ZUxxWm95dlVid1JxY2pwRWotNWtqM2VnRFZqVFpzWFJkNFExaEx5OXAySWVoV2RDdGZJN3V4eDNha0FLdk9GTFZCeElYdFRTR1lVNWQyWQ?oc=5",
-   "image": null,
-   "time": "2026-11-30T09:25:20+00:00",
-   "buzz": 1,
-   "ts": 1796030720,
-   "hot": false
-  },
-  {
-   "id": "33257ecb5e66",
-   "title": "RSI: DeepMind Chief Says Its AI Now Helps Build Better Gemini Models",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPLU5nOVVfblRmc2lwZG5VeHUyd2NJamFCeFBLNnJSSWNYd1hwWE9lcEZCcUhqNEhSZ2RvSWRDcmE2dldOT05uVXhpeGJSbnNlSGJtbC13VVZWUG1iVTRnbVZzMXJjSGpPcnVhQUlXYU9CdlNzWU1GZ3BPbFZYN1psaG5XV0I3UXRZYVVodmlDUnF5UWFNcGlGOU12R2JPZw?oc=5\" target=\"_blank\">RSI: DeepMind",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPLU5nOVVfblRmc2lwZG5VeHUyd2NJamFCeFBLNnJSSWNYd1hwWE9lcEZCcUhqNEhSZ2RvSWRDcmE2dldOT05uVXhpeGJSbnNlSGJtbC13VVZWUG1iVTRnbVZzMXJjSGpPcnVhQUlXYU9CdlNzWU1GZ3BPbFZYN1psaG5XV0I3UXRZYVVodmlDUnF5UWFNcGlGOU12R2JPZw?oc=5\" target=\"_blank\">RSI: DeepMind Chief Says Its AI Now Helps Build Better Gemini Models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WinBuzzer</font>",
-   "source": "WinBuzzer",
-   "category": "AI",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLU5nOVVfblRmc2lwZG5VeHUyd2NJamFCeFBLNnJSSWNYd1hwWE9lcEZCcUhqNEhSZ2RvSWRDcmE2dldOT05uVXhpeGJSbnNlSGJtbC13VVZWUG1iVTRnbVZzMXJjSGpPcnVhQUlXYU9CdlNzWU1GZ3BPbFZYN1psaG5XV0I3UXRZYVVodmlDUnF5UWFNcGlGOU12R2JPZw?oc=5",
-   "image": null,
-   "time": "2026-11-30T09:03:24+00:00",
-   "buzz": 3,
-   "ts": 1796029404,
-   "hot": true
   },
   {
    "id": "fa7a1602bad1",
@@ -4001,7 +4015,7 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWtRcFhUVG1JMGRJdi00X2ZjOENWTk5NMUlNRGRScFJMd1NNVUFiY2NfVVVoZmpka2UyVTJEb3MwYXVHaTN5R1JiSThFQkx6cVdPU1lJMnNYamdmeGJobzZWWF9zUmJtdlA0Y3dOZDhybFJtUkJxUk1UN1A5bTN5RDlPX0RaQkNaVDZFc2owaGplQkU5SGV3U1F0bDJtTDE5NmdOd3g1eDA1M0Qzc1ZKa1QtVGxjTFdl?oc=5",
    "image": null,
    "time": "2026-11-30T06:16:38+00:00",
-   "buzz": 2,
+   "buzz": 3,
    "ts": 1796019398,
    "hot": false
   },
@@ -4244,20 +4258,6 @@
    "hot": false
   },
   {
-   "id": "9a90acfce948",
-   "title": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
-   "summary": "Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with Elliot Anderson claiming that the Premier League champions are being “protected” by the officials.\nKai Havertz cancelled out Erl",
-   "text": "Manchester City have demanded a “full explanation” from Pro Ref for several “key decisions” after they were denied a late penalty in a pulsating draw against Arsenal, with Elliot Anderson claiming that the Premier League champions are being “protected” by the officials.\nKai Havertz cancelled out Erling Haaland’s opener in a bad-tempered first half before Enzo Fernández restored City’s advantage three minutes after the break. There was controversy over Arsenal’s second equaliser from Jurriën Timber when Gabriel Magalhães appeared to impede Gianluigi Donnarumma with his elbow, only for the video assistant referee (VAR) to rule there had been no foul. City’s anger turned to rage in the last minute of added time when Josko Gvardiol’s goalbound header was blocked by a Viktor Gyökeres arm. The referee, John Brooks, waved play on before the VAR decided it wasn’t deliberate because his arm was “tucked in”.\n“We should have won today, they’ve really been protected today by a few things. But it’s football,” Anderson told Sky Sports.\nOn the handball decision, the England midfielder added: “I think they said normal position, but his hands are up here. It’s not a normal position. Obviously not a normal position. I didn’t see it at the time. Obviously there was a lot going on but I’ve just seen it back and it’s blatant.”\nDonnarumma had to be dragged down the tunnel by a City staff member as he vented his frustration after the final whistle, while Enzo Maresca also confronted Brooks and had to be calmed down by his opposite number, Mikel Arteta.\nOn Sunday night City released a statement that read: “The club will be writing formally to Pro Ref on Monday to request a full explanation of the key decisions in the game, including both the on-field decision-making processes and the application of VAR.\n“We expect a detailed response, and we will continue to represent and defend the interests of the club, our players and our supporters.”\nMaresca had earlier said he was also disappointed with the referee’s failure to send off Timber for pulling Jérémy Doku’s hair in the first half and questioned whether Pro Ref will now apologise for the penalty error like they did after City’s win over Manchester United in September.\n“The reason why, if you remember, at the end of the game, I ran inside the pitch, close to the referee, is just because I’ve been a player for 20 years,” said Maresca. “When you make the effort that the players have done tonight, and you see some decisions that you do not agree with, you are frustrated.\n“So I understand Elliot, I completely agree with him. But again, we need to feel that we have been unlucky. In the future, we are more lucky. Can I say, we’re going to wait for them to apologise now, because if you remember, after the Man United game, they apologised, and we’ll see if they apologise.”\nThe result means Arsenal maintain a six-point lead at the top of the Premier League despite back-to-back league draws. Arteta was booked in the first half for brandishing an imaginary yellow card after a foul by a City player and he will serve a touchline ban for Wednesday’s trip to Brentford.\n“It’s very difficult to assess the situation with the penalty,” he said. “I was obviously super worried because there was no time left after that, and I hope the referee has made the right decision.”\nArteta also defended Gyökeres after the striker spurned two late chances and remains without a league goal this season. “He had those two big chances, and for me that’s the most important thing,” he said. “[In the Champions League] he scored a beautiful goal, should have scored another, and that’s what we need: our front players generating chances, opportunities, and then obviously we’re going to put them in the back of the net.”",
-   "source": "Guardian Football",
-   "category": "Football",
-   "url": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-   "image": "https://i.guim.co.uk/img/media/1c3b2c6a7b44663cce564110bcf356e8214bb8d8/255_0_2546_2037/master/2546.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=faa470f0c38a2e8751b9bc8963c9844c",
-   "time": "2026-11-29T21:20:44+00:00",
-   "buzz": 1,
-   "ts": 1795987244,
-   "hot": false
-  },
-  {
    "id": "88b5df2f746d",
    "title": "France beat Springboks to win Nations Championship in all-time classic",
    "summary": "France beat Springboks to win Nations Championship in all-time classic\n- Published\nSouth Africa (3) 34\nTries: Feinberg-Mngomezulu, De Allende, Hooker, Etzebeth Cons: Feinberg-Mngomezulu (4) Pens: Feinburg-Mngomezulu, Libbok\nFrance (20) 40\nTries: Attissogbe (2), Gailleton, Ollivon Cons: Ramos (4) Pen",
@@ -4281,7 +4281,7 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSndKUDczQnFIT1dOSWtzc3lKTHlIZGs1bVVfV1NpNTJieDlIYnNaTzJzbUs2enk1X01zdFNyajBpZGJjbGFHazh6Mng4dmJUc21YQTd0aC1CbjlzdVpfU3AxN2hvbktuak5ZckNoV0Z0UDdhTHY5MG1sSHVLTDZHeEhvRnhodERQNmFQdzQwM0tlM1hxOW9TSlNDUkQxQnBmM1liel9ZSG1CY0dVVThJUXk2TEhob2IzdVR6cEZ2d0dvenhROHMtRl93?oc=5",
    "image": null,
    "time": "2026-11-29T19:15:37+00:00",
-   "buzz": 4,
+   "buzz": 5,
    "ts": 1795979737,
    "hot": false
   },
@@ -4297,6 +4297,20 @@
    "time": "2026-11-29T16:30:00+00:00",
    "buzz": 2,
    "ts": 1795969800,
+   "hot": false
+  },
+  {
+   "id": "a92500fea038",
+   "title": "Kenyans Seeking Jobs Abroad to Pay KSh3,000 as Government Announces Recruitment Drive",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUREVEtrUDljTDVqS1o4NTFYbTVIdGtZb2NqelpCUUltVXlueEIwT0dMU2JZb3B4ZDk5X2Y1b0N1NzJNcDNBbjVrQktuQl9BUVFBQkNlTUZtWGJIaVhoWHozNW1YQXhsWGdfTnQ3YS1IS3lmQTJXbF9HaWJDcDFUb2xmcno3bF9XNC05ckdCRExXM3o5NF9INS1ncnVzQ3JYektwY0taOGpvQ0RRdUhiczBRZ1dfNkRY?o",
+   "text": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUREVEtrUDljTDVqS1o4NTFYbTVIdGtZb2NqelpCUUltVXlueEIwT0dMU2JZb3B4ZDk5X2Y1b0N1NzJNcDNBbjVrQktuQl9BUVFBQkNlTUZtWGJIaVhoWHozNW1YQXhsWGdfTnQ3YS1IS3lmQTJXbF9HaWJDcDFUb2xmcno3bF9XNC05ckdCRExXM3o5NF9INS1ncnVzQ3JYektwY0taOGpvQ0RRdUhiczBRZ1dfNkRY?oc=5\" target=\"_blank\">Kenyans Seeking Jobs Abroad to Pay KSh3,000 as Government Announces Recruitment Drive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mwakilishi.com</font>",
+   "source": "Mwakilishi.com",
+   "category": "Jobs",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUREVEtrUDljTDVqS1o4NTFYbTVIdGtZb2NqelpCUUltVXlueEIwT0dMU2JZb3B4ZDk5X2Y1b0N1NzJNcDNBbjVrQktuQl9BUVFBQkNlTUZtWGJIaVhoWHozNW1YQXhsWGdfTnQ3YS1IS3lmQTJXbF9HaWJDcDFUb2xmcno3bF9XNC05ckdCRExXM3o5NF9INS1ncnVzQ3JYektwY0taOGpvQ0RRdUhiczBRZ1dfNkRY?oc=5",
+   "image": null,
+   "time": "2026-11-29T15:28:04+00:00",
+   "buzz": 4,
+   "ts": 1795966084,
    "hot": false
   },
   {
@@ -4323,7 +4337,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTY0Z3RCSXFxMmRraERIaEI1VnkwNk1lUER0OHlMSVNhX1Z6TzNhS1RuNW8yN3E3QWZpUkNkcnNCdXlxRkhhVjhPZklvc1NJUVBvd0JxUTVLYkdhZUhDeFVzNXUzVXpxbEFPSlVfVFFmSmxWcmxCVjZ0ZGhrQ1J1eXV4T3U0c0ZCNFF0ekhXSXQydnVDZFFqNTNlSHMzZzlxallQcXVZOU1wQQ?oc=5",
    "image": null,
    "time": "2026-11-29T14:37:30+00:00",
-   "buzz": 3,
+   "buzz": 4,
    "ts": 1795963050,
    "hot": false
   },
@@ -5095,20 +5109,6 @@
    "time": "2026-11-26T16:33:06+00:00",
    "buzz": 1,
    "ts": 1795710786,
-   "hot": false
-  },
-  {
-   "id": "0b10d7b6b7a8",
-   "title": "East Africa Operations Manager Job 2026 in Nairobi, Kenya | Refugee-Led Research Hub Recruitment",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9SVk00TzRnVXN6eVgtTDdhWElveHdTRG9Oc21uclBvTHRCLWxBV2FlcF9oX3hoNGFMNDR6VndLS0Q5c3dreC1qbmZSVmFQWEdiX1lRRzlxaFd1STNvMEN3V2NmcDcxXzgxdnJzTVA2NUs?oc=5\" target=\"_blank\">East Africa Operations Manager Job 2026 in Nairobi, Kenya | Refugee-Led Rese",
-   "text": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9SVk00TzRnVXN6eVgtTDdhWElveHdTRG9Oc21uclBvTHRCLWxBV2FlcF9oX3hoNGFMNDR6VndLS0Q5c3dreC1qbmZSVmFQWEdiX1lRRzlxaFd1STNvMEN3V2NmcDcxXzgxdnJzTVA2NUs?oc=5\" target=\"_blank\">East Africa Operations Manager Job 2026 in Nairobi, Kenya | Refugee-Led Research Hub Recruitment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global South Opportunities</font>",
-   "source": "Global South Opportunities",
-   "category": "Jobs",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SVk00TzRnVXN6eVgtTDdhWElveHdTRG9Oc21uclBvTHRCLWxBV2FlcF9oX3hoNGFMNDR6VndLS0Q5c3dreC1qbmZSVmFQWEdiX1lRRzlxaFd1STNvMEN3V2NmcDcxXzgxdnJzTVA2NUs?oc=5",
-   "image": null,
-   "time": "2026-11-26T16:26:27+00:00",
-   "buzz": 1,
-   "ts": 1795710387,
    "hot": false
   },
   {
